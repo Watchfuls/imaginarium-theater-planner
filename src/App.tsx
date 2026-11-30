@@ -805,5 +805,8 @@ return <main><SiteHeader stickyHeaderRef={stickyHeaderRef} step={step} canContin
   setPendingTeamRecruitment(null);
 }}/>}
 {assignmentNotice&&<div key={assignmentNotice.id} className="assignment-notice" role="status">{assignmentNotice.message}</div>}
-<footer><span>Unofficial fan-made planning tool. {storageUnavailable?<span role="status">Browser saving is unavailable. Changes will last only until this page closes.</span>:'All settings are saved in this browser.'} <a href="./privacy.html">Privacy policy</a></span><Feedback/></footer></main>
+<footer><div className="footer-info"><span>Unofficial fan-made planning tool. {storageUnavailable?<span role="status">Browser saving is unavailable. Changes will last only until this page closes.</span>:'All settings are saved in this browser.'} <a href="./privacy.html">Privacy policy</a></span>
+  <p className="site-authorship">All gameplay information, including enemy descriptions, encounter details, and tips, is written and curated by me, a real person. AI assistance was used to build the site's UI and code.</p>
+  <p className="site-authorship">I'm not a web developer, and I'd love help from developers who'd like to contribute. The <a href="https://github.com/Watchfuls/imaginarium-theater-planner" target="_blank" rel="noreferrer">source code is publicly available on GitHub</a>.</p>
+</div><Feedback/></footer></main>
 }
