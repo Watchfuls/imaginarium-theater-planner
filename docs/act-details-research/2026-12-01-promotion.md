@@ -16,6 +16,10 @@ reset). The site treats Season 30 as current beginning November 30, while
 retaining Season 29's curated details and existing archive snapshot.
 
 Enemy portrait URLs come from the previously prepared Fandom image audit.
-Direct downloads returned HTTP 403 during publication, so new catalog entries
-use those Fandom-hosted image URLs through the existing remote portrait support.
-No unofficial image hosts are published.
+Direct downloads returned HTTP 403 during initial publication. The user then
+explicitly authorized alternate portrait providers and requested local assets.
+All 44 new enemy entries now have bundled PNG portraits, downloaded from
+GenshinWikiMap's game-asset mirror or Alioth. The per-entry download audit is
+`2026-12-01-portrait-downloads.json`. This changes portrait sourcing only; no
+gameplay claims were taken from those providers. Prepared Fandom URLs remain
+in the catalog as remote fallbacks.

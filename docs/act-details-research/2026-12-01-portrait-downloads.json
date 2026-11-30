@@ -1,0 +1,314 @@
+{
+  "checkedOn": "2026-11-30",
+  "purpose": "User-authorized alternate portrait downloads only; no gameplay claims taken from these sources.",
+  "portraits": [
+    {
+      "id": "108",
+      "name": "Cryo Slime",
+      "icon": "UI_MonsterIcon_Slime_Ice_02.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Slime_Ice_02.png",
+      "bytes": 45305
+    },
+    {
+      "id": "109",
+      "name": "Large Cryo Slime",
+      "icon": "UI_MonsterIcon_Slime_Ice_03.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Slime_Ice_03.png",
+      "bytes": 87924
+    },
+    {
+      "id": "110",
+      "name": "Hydro Slime",
+      "icon": "UI_MonsterIcon_Slime_Water_02.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Slime_Water_02.png",
+      "bytes": 50293
+    },
+    {
+      "id": "111",
+      "name": "Large Hydro Slime",
+      "icon": "UI_MonsterIcon_Slime_Water_03.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Slime_Water_03.png",
+      "bytes": 60009
+    },
+    {
+      "id": "113",
+      "name": "Large Pyro Slime",
+      "icon": "UI_MonsterIcon_Slime_Fire_03.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Slime_Fire_03.png",
+      "bytes": 53172
+    },
+    {
+      "id": "510",
+      "name": "Tainted Water-Splitting Phantasm",
+      "icon": "UI_MonsterIcon_Necalevia_Normal.png",
+      "url": "https://transform.alioth.wiki/i/gi/MonsterIcon/UI_MonsterIcon_Necalevia_Normal.png?w=256&f=png",
+      "bytes": 27513
+    },
+    {
+      "id": "511",
+      "name": "Tainted Water-Spouting Phantasm",
+      "icon": "UI_MonsterIcon_Necalevia_Big.png",
+      "url": "https://transform.alioth.wiki/i/gi/MonsterIcon/UI_MonsterIcon_Necalevia_Big.png?w=256&f=png",
+      "bytes": 24743
+    },
+    {
+      "id": "901",
+      "name": "Icebound Reflection",
+      "icon": "UI_MonsterIcon_Crystalian_01.png",
+      "url": "https://transform.alioth.wiki/i/gi/MonsterIcon/UI_MonsterIcon_Crystalian_01.png?w=256&f=png",
+      "bytes": 34162
+    },
+    {
+      "id": "10109",
+      "name": "Cryo Hilichurl Shooter",
+      "icon": "UI_MonsterIcon_Hili_Ice_Range.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Hili_Ice_Range.png",
+      "bytes": 87125
+    },
+    {
+      "id": "10112",
+      "name": "Rock Shield Hilichurl Guard",
+      "icon": "UI_MonsterIcon_Hili_None_01.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Hili_None_01.png",
+      "bytes": 71233
+    },
+    {
+      "id": "10113",
+      "name": "Cryo Hilichurl Grenadier",
+      "icon": "UI_MonsterIcon_Hili_Ice_Range.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Hili_Ice_Range.png",
+      "bytes": 87125
+    },
+    {
+      "id": "10202",
+      "name": "Blazing Axe Mitachurl",
+      "icon": "UI_MonsterIcon_Brute_None_01.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Brute_None_01.png",
+      "bytes": 80160
+    },
+    {
+      "id": "10203",
+      "name": "Rock Shieldwall Mitachurl",
+      "icon": "UI_MonsterIcon_Brute_None_01.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Brute_None_01.png",
+      "bytes": 80160
+    },
+    {
+      "id": "10204",
+      "name": "Frostarm Lawachurl",
+      "icon": "UI_MonsterIcon_Brute_Ice_01.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Brute_Ice_01.png",
+      "bytes": 84885
+    },
+    {
+      "id": "10207",
+      "name": "Crackling Axe Mitachurl",
+      "icon": "UI_MonsterIcon_Brute_None_01.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Brute_None_01.png",
+      "bytes": 80160
+    },
+    {
+      "id": "10208",
+      "name": "Thunderhelm Lawachurl",
+      "icon": "UI_MonsterIcon_Brute_Electric_01.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Brute_Electric_01.png",
+      "bytes": 97839
+    },
+    {
+      "id": "10301",
+      "name": "Hydro Samachurl",
+      "icon": "UI_MonsterIcon_Shaman_Water_01.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Shaman_Water_01.png",
+      "bytes": 89515
+    },
+    {
+      "id": "10302",
+      "name": "Dendro Samachurl",
+      "icon": "UI_MonsterIcon_Shaman_Grass_01.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Shaman_Grass_01.png",
+      "bytes": 89425
+    },
+    {
+      "id": "10303",
+      "name": "Anemo Samachurl",
+      "icon": "UI_MonsterIcon_Shaman_Wind_01.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Shaman_Wind_01.png",
+      "bytes": 89371
+    },
+    {
+      "id": "10401",
+      "name": "Anemo Hilichurl Rogue",
+      "icon": "UI_MonsterIcon_Hilistray_Wind.png",
+      "url": "https://transform.alioth.wiki/i/gi/MonsterIcon/UI_MonsterIcon_Hilistray_Wind.png?w=256&f=png",
+      "bytes": 34286
+    },
+    {
+      "id": "10402",
+      "name": "Hydro Hilichurl Rogue",
+      "icon": "UI_MonsterIcon_Hilistray_Water.png",
+      "url": "https://transform.alioth.wiki/i/gi/MonsterIcon/UI_MonsterIcon_Hilistray_Water.png?w=256&f=png",
+      "bytes": 35448
+    },
+    {
+      "id": "20302",
+      "name": "Abyss Lector: Fathomless Flames",
+      "icon": "UI_MonsterIcon_Invoker_Deacon_Fire.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Invoker_Deacon_Fire.png",
+      "bytes": 87249
+    },
+    {
+      "id": "20402",
+      "name": "Thundercraven Rifthound Whelp",
+      "icon": "UI_MonsterIcon_Hound_Kanis_Electric.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Hound_Kanis_Electric.png",
+      "bytes": 79900
+    },
+    {
+      "id": "20502",
+      "name": "Thundercraven Rifthound",
+      "icon": "UI_MonsterIcon_Hound_Riftstalker_Electric.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Hound_Riftstalker_Electric.png",
+      "bytes": 97883
+    },
+    {
+      "id": "20701",
+      "name": "Shadowy Husk: Standard Bearer",
+      "icon": "UI_MonsterIcon_ForlornVessel_Strong_Warbanner_Fire.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_ForlornVessel_Strong_Warbanner_Fire.png",
+      "bytes": 66264
+    },
+    {
+      "id": "20702",
+      "name": "Shadowy Husk: Line Breaker",
+      "icon": "UI_MonsterIcon_ForlornVessel_Strong_Lance_Water.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_ForlornVessel_Strong_Lance_Water.png",
+      "bytes": 64102
+    },
+    {
+      "id": "20703",
+      "name": "Shadowy Husk: Defender",
+      "icon": "UI_MonsterIcon_ForlornVessel_Strong_Chargebow_Ice.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_ForlornVessel_Strong_Chargebow_Ice.png",
+      "bytes": 65146
+    },
+    {
+      "id": "21101",
+      "name": "Large Shatterstone Breacher Primus",
+      "icon": "UI_MonsterIcon_Ovacua_Order_01.png",
+      "url": "https://transform.alioth.wiki/i/gi/MonsterIcon/UI_MonsterIcon_Ovacua_Order_01.png?w=256&f=png",
+      "bytes": 25166
+    },
+    {
+      "id": "21102",
+      "name": "Shatterstone Breacher Primus",
+      "icon": "UI_MonsterIcon_Ovacua_Order_02.png",
+      "url": "https://transform.alioth.wiki/i/gi/MonsterIcon/UI_MonsterIcon_Ovacua_Order_02.png?w=256&f=png",
+      "bytes": 17027
+    },
+    {
+      "id": "40102",
+      "name": "Ruin Hunter",
+      "icon": "UI_MonsterIcon_Formathr_None.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Formathr_None.png",
+      "bytes": 100922
+    },
+    {
+      "id": "40301",
+      "name": "Ruin Drake: Skywatch",
+      "icon": "UI_MonsterIcon_Gargoyle.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Gargoyle.png",
+      "bytes": 105219
+    },
+    {
+      "id": "40613",
+      "name": "Veteran Arithmetic Enhancer Mek",
+      "icon": "UI_MonsterIcon_MachinaIustitia_Pylon.png",
+      "url": "https://transform.alioth.wiki/i/gi/MonsterIcon/UI_MonsterIcon_MachinaIustitia_Pylon.png?w=256&f=png",
+      "bytes": 20055
+    },
+    {
+      "id": "40651",
+      "name": "Recon Log Mek - Pneuma",
+      "icon": "UI_MonsterIcon_MachinaIustitia_Sentry.png",
+      "url": "https://transform.alioth.wiki/i/gi/MonsterIcon/UI_MonsterIcon_MachinaIustitia_Sentry.png?w=256&f=png",
+      "bytes": 22209
+    },
+    {
+      "id": "40654",
+      "name": "Geological Survey Mek - Pneuma",
+      "icon": "UI_MonsterIcon_MachinaIustitia_Probe.png",
+      "url": "https://transform.alioth.wiki/i/gi/MonsterIcon/UI_MonsterIcon_MachinaIustitia_Probe.png?w=256&f=png",
+      "bytes": 27949
+    },
+    {
+      "id": "40662",
+      "name": "Construction Specialist Mek - Pneuma",
+      "icon": "UI_MonsterIcon_MachinaIustitia_Excavator.png",
+      "url": "https://transform.alioth.wiki/i/gi/MonsterIcon/UI_MonsterIcon_MachinaIustitia_Excavator.png?w=256&f=png",
+      "bytes": 23599
+    },
+    {
+      "id": "40801",
+      "name": "Experimental Field Generator",
+      "icon": "UI_MonsterIcon_MachinaIustitia_Gravitas.png",
+      "url": "https://transform.alioth.wiki/i/gi/MonsterIcon/UI_MonsterIcon_MachinaIustitia_Gravitas.png?w=256&f=png",
+      "bytes": 32699
+    },
+    {
+      "id": "50801",
+      "name": "Nobushi: Jintouban",
+      "icon": "UI_MonsterIcon_Samurai_Ronin_01.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Samurai_Ronin_01.png",
+      "bytes": 80711
+    },
+    {
+      "id": "60101",
+      "name": "Cryo Whopperflower",
+      "icon": "UI_MonsterIcon_Mimik_Ice.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Mimik_Ice.png",
+      "bytes": 76096
+    },
+    {
+      "id": "60103",
+      "name": "Electro Whopperflower",
+      "icon": "UI_MonsterIcon_Mimik_Electric.png",
+      "url": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Mimik_Electric.png",
+      "bytes": 75376
+    },
+    {
+      "id": "61402",
+      "name": "Praetorian Golem",
+      "icon": "UI_MonsterIcon_Golem_Legion.png",
+      "url": "https://transform.alioth.wiki/i/gi/MonsterIcon/UI_MonsterIcon_Golem_Legion.png?w=256&f=png",
+      "bytes": 32087
+    },
+    {
+      "id": "62203",
+      "name": "Gluttonous Yumkasaur Mountain King",
+      "icon": "UI_MonsterIcon_Natsaurus_Hookwalker_Primo.png",
+      "url": "https://transform.alioth.wiki/i/gi/MonsterIcon/UI_MonsterIcon_Natsaurus_Hookwalker_Primo.png?w=256&f=png",
+      "bytes": 28037
+    },
+    {
+      "id": "62702",
+      "name": "Eroding Avatar of Lava",
+      "icon": "UI_MonsterIcon_Lava_Solid.png",
+      "url": "https://transform.alioth.wiki/i/gi/MonsterIcon/UI_MonsterIcon_Lava_Solid.png?w=256&f=png",
+      "bytes": 38180
+    },
+    {
+      "id": "63001",
+      "name": "Radiant Antelope",
+      "icon": "UI_MonsterIcon_Magbeast_Argali.png",
+      "url": "https://transform.alioth.wiki/i/gi/MonsterIcon/UI_MonsterIcon_Magbeast_Argali.png?w=256&f=png",
+      "bytes": 26976
+    },
+    {
+      "id": "63021",
+      "name": "Radiant Moongecko",
+      "icon": "UI_MonsterIcon_Magbeast_Gecko.png",
+      "url": "https://transform.alioth.wiki/i/gi/MonsterIcon/UI_MonsterIcon_Magbeast_Gecko.png?w=256&f=png",
+      "bytes": 32951
+    }
+  ]
+}

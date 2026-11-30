@@ -146,6 +146,19 @@ test('every listed enemy has a bundled PNG portrait and repeated source links do
   assert.deepEqual(encounterEnemyIds({...encounter,sources:[...encounter.sources,...encounter.sources]}),['61101']);
 });
 
+test('every Season 30 enemy has a bundled PNG portrait',()=>{
+  const used=new Set();
+  for(const acts of Object.values(data.seasons[30]))for(const act of Object.values(acts))for(const encounter of act.encounters){
+    for(const id of encounterEnemyIds(encounter))used.add(id);
+  }
+  assert.ok(used.size>0);
+  for(const id of used){
+    assert.ok(catalog[id]?.icon,`Missing local Season 30 portrait ${id}`);
+    const png=readFileSync(new URL('./assets/enemies/'+catalog[id].icon,import.meta.url));
+    assert.equal(png.subarray(0,8).toString('hex'),'89504e470d0a1a0a',`Invalid portrait ${id}`);
+  }
+});
+
 test('shipped act data contains gameplay and enemy IDs without source links or research metadata',()=>{
   // Published gameplay text can include personal edits made after research.
   // Check its structure and sanitization without overwriting those edits.

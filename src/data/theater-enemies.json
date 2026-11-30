@@ -2,27 +2,32 @@
   "108": {
     "name": "Cryo Slime",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/5/5b/Cryo_Slime_Icon.png/revision/latest?cb=20240505155530",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Cryo_Slime"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Cryo_Slime",
+    "icon": "UI_MonsterIcon_Slime_Ice_02.png"
   },
   "109": {
     "name": "Large Cryo Slime",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/a/ab/Large_Cryo_Slime_Icon.png/revision/latest?cb=20240505155329",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Large_Cryo_Slime"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Large_Cryo_Slime",
+    "icon": "UI_MonsterIcon_Slime_Ice_03.png"
   },
   "110": {
     "name": "Hydro Slime",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/d/da/Hydro_Slime_Icon.png/revision/latest?cb=20210314160911",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Hydro_Slime"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Hydro_Slime",
+    "icon": "UI_MonsterIcon_Slime_Water_02.png"
   },
   "111": {
     "name": "Large Hydro Slime",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/4/4f/Large_Hydro_Slime_Icon.png/revision/latest?cb=20240505153115",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Large_Hydro_Slime"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Large_Hydro_Slime",
+    "icon": "UI_MonsterIcon_Slime_Water_03.png"
   },
   "113": {
     "name": "Large Pyro Slime",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/3/3f/Large_Pyro_Slime_Icon.png/revision/latest?cb=20230412030521",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Large_Pyro_Slime"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Large_Pyro_Slime",
+    "icon": "UI_MonsterIcon_Slime_Fire_03.png"
   },
   "502": {
     "name": "Hydro Mimic Boar",
@@ -132,17 +137,20 @@
   "510": {
     "name": "Tainted Water-Splitting Phantasm",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/1/1a/Tainted_Water-Splitting_Phantasm_Icon.png/revision/latest?cb=20230816022811",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Tainted_Water-Splitting_Phantasm"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Tainted_Water-Splitting_Phantasm",
+    "icon": "UI_MonsterIcon_Necalevia_Normal.png"
   },
   "511": {
     "name": "Tainted Water-Spouting Phantasm",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/b/bc/Tainted_Water-Spouting_Phantasm_Icon.png/revision/latest?cb=20230816022813",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Tainted_Water-Spouting_Phantasm"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Tainted_Water-Spouting_Phantasm",
+    "icon": "UI_MonsterIcon_Necalevia_Big.png"
   },
   "901": {
     "name": "Icebound Reflection",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/d/d3/Icebound_Reflection_Icon.png/revision/latest?cb=20261105101117",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Icebound_Reflection"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Icebound_Reflection",
+    "icon": "UI_MonsterIcon_Crystalian_01.png"
   },
   "10102": {
     "name": "Hilichurl Fighter",
@@ -207,7 +215,8 @@
   "10109": {
     "name": "Cryo Hilichurl Shooter",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/f/f4/Cryo_Hilichurl_Shooter_Icon.png/revision/latest?cb=20200724111632",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Cryo_Hilichurl_Shooter"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Cryo_Hilichurl_Shooter",
+    "icon": "UI_MonsterIcon_Hili_Ice_Range.png"
   },
   "10110": {
     "name": "Electro Hilichurl Shooter",
@@ -227,12 +236,14 @@
   "10112": {
     "name": "Rock Shield Hilichurl Guard",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/7/71/Hilichurl_Icon.png/revision/latest?cb=20200724110949",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Rock_Shield_Hilichurl_Guard"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Rock_Shield_Hilichurl_Guard",
+    "icon": "UI_MonsterIcon_Hili_None_01.png"
   },
   "10113": {
     "name": "Cryo Hilichurl Grenadier",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/f/f4/Cryo_Hilichurl_Shooter_Icon.png/revision/latest?cb=20200724111632",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Cryo_Hilichurl_Grenadier"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Cryo_Hilichurl_Grenadier",
+    "icon": "UI_MonsterIcon_Hili_Ice_Range.png"
   },
   "10116": {
     "name": "Electro Hilichurl Grenadier",
@@ -252,12 +263,14 @@
   "10202": {
     "name": "Blazing Axe Mitachurl",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/4/47/Mitachurl_Icon.png/revision/latest?cb=20200724112619",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Blazing_Axe_Mitachurl"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Blazing_Axe_Mitachurl",
+    "icon": "UI_MonsterIcon_Brute_None_01.png"
   },
   "10203": {
     "name": "Rock Shieldwall Mitachurl",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/4/47/Mitachurl_Icon.png/revision/latest?cb=20200724112619",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Rock_Shieldwall_Mitachurl"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Rock_Shieldwall_Mitachurl",
+    "icon": "UI_MonsterIcon_Brute_None_01.png"
   },
   "10204": {
     "name": "Frostarm Lawachurl",
@@ -272,7 +285,8 @@
       "Dendro": 10,
       "Anemo": 10,
       "Geo": 10
-    }
+    },
+    "icon": "UI_MonsterIcon_Brute_Ice_01.png"
   },
   "10205": {
     "name": "Stonehide Lawachurl",
@@ -292,7 +306,8 @@
   "10207": {
     "name": "Crackling Axe Mitachurl",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/4/47/Mitachurl_Icon.png/revision/latest?cb=20200724112619",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Crackling_Axe_Mitachurl"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Crackling_Axe_Mitachurl",
+    "icon": "UI_MonsterIcon_Brute_None_01.png"
   },
   "10208": {
     "name": "Thunderhelm Lawachurl",
@@ -307,22 +322,26 @@
       "Dendro": 10,
       "Anemo": 10,
       "Geo": 10
-    }
+    },
+    "icon": "UI_MonsterIcon_Brute_Electric_01.png"
   },
   "10301": {
     "name": "Hydro Samachurl",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/3/31/Hydro_Samachurl_Icon.png/revision/latest?cb=20200724112057",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Hydro_Samachurl"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Hydro_Samachurl",
+    "icon": "UI_MonsterIcon_Shaman_Water_01.png"
   },
   "10302": {
     "name": "Dendro Samachurl",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/f/fd/Dendro_Samachurl_Icon.png/revision/latest?cb=20200724112340",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Dendro_Samachurl"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Dendro_Samachurl",
+    "icon": "UI_MonsterIcon_Shaman_Grass_01.png"
   },
   "10303": {
     "name": "Anemo Samachurl",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/0/07/Anemo_Samachurl_Icon.png/revision/latest?cb=20200724112254",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Anemo_Samachurl"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Anemo_Samachurl",
+    "icon": "UI_MonsterIcon_Shaman_Wind_01.png"
   },
   "10308": {
     "name": "Battle-Hardened Samachurl",
@@ -352,7 +371,8 @@
       "Dendro": 10,
       "Anemo": 50,
       "Geo": 10
-    }
+    },
+    "icon": "UI_MonsterIcon_Hilistray_Wind.png"
   },
   "10402": {
     "name": "Hydro Hilichurl Rogue",
@@ -367,47 +387,56 @@
       "Dendro": 10,
       "Anemo": 10,
       "Geo": 10
-    }
+    },
+    "icon": "UI_MonsterIcon_Hilistray_Water.png"
   },
   "20302": {
     "name": "Abyss Lector: Fathomless Flames",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/e/eb/Abyss_Lector_Fathomless_Flames_Icon.png/revision/latest?cb=20220105193619",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Abyss_Lector%3A_Fathomless_Flames"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Abyss_Lector%3A_Fathomless_Flames",
+    "icon": "UI_MonsterIcon_Invoker_Deacon_Fire.png"
   },
   "20402": {
     "name": "Thundercraven Rifthound Whelp",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/7/76/Thundercraven_Rifthound_Whelp_Icon.png/revision/latest?cb=20230412030503",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Thundercraven_Rifthound_Whelp"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Thundercraven_Rifthound_Whelp",
+    "icon": "UI_MonsterIcon_Hound_Kanis_Electric.png"
   },
   "20502": {
     "name": "Thundercraven Rifthound",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/9/94/Thundercraven_Rifthound_Icon.png/revision/latest?cb=20230412030500",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Thundercraven_Rifthound"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Thundercraven_Rifthound",
+    "icon": "UI_MonsterIcon_Hound_Riftstalker_Electric.png"
   },
   "20701": {
     "name": "Shadowy Husk: Standard Bearer",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/a/a1/Shadowy_Husk_Standard_Bearer_Icon.png/revision/latest?cb=20220218193138",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Shadowy_Husk%3A_Standard_Bearer"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Shadowy_Husk%3A_Standard_Bearer",
+    "icon": "UI_MonsterIcon_ForlornVessel_Strong_Warbanner_Fire.png"
   },
   "20702": {
     "name": "Shadowy Husk: Line Breaker",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/2/28/Shadowy_Husk_Line_Breaker_Icon.png/revision/latest?cb=20220218193101",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Shadowy_Husk%3A_Line_Breaker"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Shadowy_Husk%3A_Line_Breaker",
+    "icon": "UI_MonsterIcon_ForlornVessel_Strong_Lance_Water.png"
   },
   "20703": {
     "name": "Shadowy Husk: Defender",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/6/64/Shadowy_Husk_Defender_Icon.png/revision/latest?cb=20220218193027",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Shadowy_Husk%3A_Defender"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Shadowy_Husk%3A_Defender",
+    "icon": "UI_MonsterIcon_ForlornVessel_Strong_Chargebow_Ice.png"
   },
   "21101": {
     "name": "Large Shatterstone Breacher Primus",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/2/2b/Large_Shatterstone_Breacher_Primus_Icon.png/revision/latest?cb=20230816022758",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Large_Shatterstone_Breacher_Primus"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Large_Shatterstone_Breacher_Primus",
+    "icon": "UI_MonsterIcon_Ovacua_Order_01.png"
   },
   "21102": {
     "name": "Shatterstone Breacher Primus",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/e/e7/Shatterstone_Breacher_Primus_Icon.png/revision/latest?cb=20230816022805",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Shatterstone_Breacher_Primus"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Shatterstone_Breacher_Primus",
+    "icon": "UI_MonsterIcon_Ovacua_Order_02.png"
   },
   "21310": {
     "name": "Wilderness Hunter",
@@ -632,7 +661,8 @@
       "Dendro": 10,
       "Anemo": 10,
       "Geo": 10
-    }
+    },
+    "icon": "UI_MonsterIcon_Formathr_None.png"
   },
   "40103": {
     "name": "Ruin Grader",
@@ -722,37 +752,44 @@
       "Dendro": 10,
       "Anemo": 10,
       "Geo": 10
-    }
+    },
+    "icon": "UI_MonsterIcon_Gargoyle.png"
   },
   "40613": {
     "name": "Veteran Arithmetic Enhancer Mek",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/a/a5/Arithmetic_Enhancer_Mek_Icon.png/revision/latest?cb=20230816022723",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Veteran_Arithmetic_Enhancer_Mek"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Veteran_Arithmetic_Enhancer_Mek",
+    "icon": "UI_MonsterIcon_MachinaIustitia_Pylon.png"
   },
   "40651": {
     "name": "Recon Log Mek - Pneuma",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/0/0a/Recon_Log_Mek_Icon.png/revision/latest?cb=20230816022803",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Recon_Log_Mek_-_Pneuma"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Recon_Log_Mek_-_Pneuma",
+    "icon": "UI_MonsterIcon_MachinaIustitia_Sentry.png"
   },
   "40654": {
     "name": "Geological Survey Mek - Pneuma",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/5/58/Geological_Survey_Mek_Icon.png/revision/latest?cb=20230816022745",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Geological_Survey_Mek_-_Pneuma"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Geological_Survey_Mek_-_Pneuma",
+    "icon": "UI_MonsterIcon_MachinaIustitia_Probe.png"
   },
   "40662": {
     "name": "Construction Specialist Mek - Pneuma",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/2/2f/Construction_Specialist_Mek_Icon.png/revision/latest?cb=20230816022741",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Construction_Specialist_Mek_-_Pneuma"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Construction_Specialist_Mek_-_Pneuma",
+    "icon": "UI_MonsterIcon_MachinaIustitia_Excavator.png"
   },
   "40801": {
     "name": "Experimental Field Generator",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/a/a9/Prototype_Cal._Breguet_Icon.png/revision/latest?cb=20230927021140",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Experimental_Field_Generator"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Experimental_Field_Generator",
+    "icon": "UI_MonsterIcon_MachinaIustitia_Gravitas.png"
   },
   "50801": {
     "name": "Nobushi: Jintouban",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/2/25/Nobushi_Jintouban_Icon.png/revision/latest?cb=20210721055426",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Nobushi%3A_Jintouban"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Nobushi%3A_Jintouban",
+    "icon": "UI_MonsterIcon_Samurai_Ronin_01.png"
   },
   "50802": {
     "name": "Nobushi: Hitsukeban",
@@ -967,12 +1004,14 @@
   "60101": {
     "name": "Cryo Whopperflower",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/a/ab/Cryo_Whopperflower_Icon.png/revision/latest?cb=20201120070253",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Cryo_Whopperflower"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Cryo_Whopperflower",
+    "icon": "UI_MonsterIcon_Mimik_Ice.png"
   },
   "60103": {
     "name": "Electro Whopperflower",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/1/1f/Electro_Whopperflower_Icon.png/revision/latest?cb=20210721055410",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Electro_Whopperflower"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Electro_Whopperflower",
+    "icon": "UI_MonsterIcon_Mimik_Electric.png"
   },
   "60401": {
     "name": "Geovishap",
@@ -1082,7 +1121,8 @@
   "61402": {
     "name": "Praetorian Golem",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/f/f2/Praetorian_Golem_Icon.png/revision/latest?cb=20240424020344",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Praetorian_Golem"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Praetorian_Golem",
+    "icon": "UI_MonsterIcon_Golem_Legion.png"
   },
   "62002": {
     "name": "Tepetlisaurus",
@@ -1102,7 +1142,8 @@
   "62203": {
     "name": "Gluttonous Yumkasaur Mountain King",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/c/c2/Kongamato_Icon.png/revision/latest?cb=20240828020122",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Gluttonous_Yumkasaur_Mountain_King"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Gluttonous_Yumkasaur_Mountain_King",
+    "icon": "UI_MonsterIcon_Natsaurus_Hookwalker_Primo.png"
   },
   "62302": {
     "name": "Qucusaurus",
@@ -1182,7 +1223,8 @@
   "62702": {
     "name": "Eroding Avatar of Lava",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/8/8c/Eroding_Avatar_of_Lava_Icon.png/revision/latest?cb=20240828020051",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Eroding_Avatar_of_Lava"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Eroding_Avatar_of_Lava",
+    "icon": "UI_MonsterIcon_Lava_Solid.png"
   },
   "63001": {
     "name": "Radiant Antelope",
@@ -1197,7 +1239,8 @@
       "Dendro": 10,
       "Anemo": 10,
       "Geo": 10
-    }
+    },
+    "icon": "UI_MonsterIcon_Magbeast_Argali.png"
   },
   "63011": {
     "name": "Radiant Moonfly",
@@ -1217,6 +1260,7 @@
   "63021": {
     "name": "Radiant Moongecko",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/2/20/Radiant_Moongecko_Icon.png/revision/latest?cb=20260225052747",
-    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Radiant_Moongecko"
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Radiant_Moongecko",
+    "icon": "UI_MonsterIcon_Magbeast_Gecko.png"
   }
 }
