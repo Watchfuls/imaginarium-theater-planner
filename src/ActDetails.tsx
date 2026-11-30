@@ -12,6 +12,7 @@ import {KeyRecommendations} from './KeyRecommendations';
 import {mechanicStateDescription} from './mechanicStates';
 import {isEliteAssault,encounterEnemyIds,enemyResistanceDetails,groupedResistances,playerActRequirements,playerDetailText,playerEnemyNotes,resistanceExceptions,siteActDetails,splitChallengeRequirements} from './actDetailsPresentation';
 import {storedText} from './browserStorage';
+import {ActJumpNav} from './ActJumpNav';
 
 const enemyIcons=import.meta.glob('./assets/enemies/*.png',{eager:true,query:'?url',import:'default'}) as Record<string,string>;
 const abilityIcons=import.meta.glob('./assets/abilities/*.png',{eager:true,query:'?url',import:'default'}) as Record<string,string>;
@@ -198,6 +199,14 @@ export function ActDetails({seasons,now,bossesForAct,difficulty,onDifficultyChan
     : value?<div className="act-detail-field"><strong>{label}</strong><p>{label==='Enemies / waves'?<EnemyWaveText value={value} enemiesByIdMap={visibleEnemiesById}/>:label==='Challenge'?value:<ElementalText text={value} values={label==='Resistance notes'}/>}</p></div>:null;
   const actOrder=difficulty==='Lunar'?[1,2,3,11,4,5,6,12,7,8,9,10]:Array.from({length:modes[difficulty]},(_,index)=>index+1);
   return <section className="act-details">
+    {season&&<ActJumpNav acts={actOrder} onNavigate={act=>{
+      setCollapsedActs(current=>({...current,[`${season.season}-${difficulty}-${act}`]:false}));
+      requestAnimationFrame(()=>{
+        const card=document.getElementById(`act-details-act-${act}`);
+        card?.scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+        card?.focus({preventScroll:true});
+      });
+    }}/>}
     <div className="sectionhead"><div><h2>Act Details</h2><p>{localOnlySelection?'Private local preview; this season is excluded from downloads.':'Enemy choices, resistances, clear requirements, and notes for the currently released theater.'}</p>{import.meta.env.DEV&&privateDraftStatus&&<p role="status">{privateDraftStatus}</p>}</div>
       {import.meta.env.DEV&&!localCustomSelection&&<div className="actions"><button onClick={()=>setEditing(!editing)}>{editing?'Finish editing':'Edit act details'}</button><button disabled={localOnlySelection} title={localOnlySelection?'This season is marked local-only and cannot be exported.':''} onClick={download}>Download act details JSON</button></div>}
     </div>
