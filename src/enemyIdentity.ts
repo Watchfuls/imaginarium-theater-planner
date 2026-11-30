@@ -7,5 +7,5 @@ const aliases:Record<string,string>={
 
 export const canonicalEnemyName=(name:string)=>aliases[name]??name;
 
-const portraits=new Map(Object.values(catalog).map(enemy=>[enemy.name,enemy.icon]));
+const portraits=new Map(Object.values(catalog).map(enemy=>[enemy.name,'icon' in enemy?enemy.icon:undefined]));
 export const enemyPortraitFile=(name:string)=>portraits.get(canonicalEnemyName(name));

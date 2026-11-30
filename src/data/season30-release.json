@@ -1,0 +1,67 @@
+{
+  "availableFrom": "2026-11-30T00:00:00.000Z",
+  "season": {
+    "id": "2026-12-01",
+    "season": 30,
+    "startsAt": "2026-12-01T04:00:00.000Z",
+    "endsAt": "2027-01-01T03:59:59.000Z",
+    "elements": [
+      "Pyro",
+      "Hydro",
+      "Geo"
+    ],
+    "openingCharacters": [
+      "Arlecchino",
+      "Bennett",
+      "Furina",
+      "Xingqiu",
+      "Navia",
+      "Illuga"
+    ],
+    "specialGuests": [
+      "Chasca",
+      "Varesa",
+      "Kinich",
+      "Iansan"
+    ],
+    "bossStages": [
+      {
+        "act": 3,
+        "bosses": [
+          {
+            "name": "Experimental Field Generator",
+            "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/a/a9/Prototype_Cal._Breguet_Icon.png/revision/latest?cb=20230927021140"
+          }
+        ]
+      },
+      {
+        "act": 6,
+        "bosses": [
+          {
+            "name": "Veteran Arithmetic Enhancer Mek",
+            "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/a/a5/Arithmetic_Enhancer_Mek_Icon.png/revision/latest?cb=20230816022723"
+          }
+        ]
+      },
+      {
+        "act": 8,
+        "bosses": [
+          {
+            "name": "Radiant Moongecko",
+            "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/2/20/Radiant_Moongecko_Icon.png/revision/latest?cb=20260225052747"
+          }
+        ]
+      },
+      {
+        "act": 10,
+        "bosses": [
+          {
+            "name": "Gluttonous Yumkasaur Mountain King",
+            "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/c/c2/Kongamato_Icon.png/revision/latest?cb=20240828020122"
+          }
+        ]
+      }
+    ],
+    "sourceUrl": ""
+  }
+}

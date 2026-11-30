@@ -22,3 +22,14 @@ test('expired bundled data does not claim that a season is current',()=>{
   assert.ok(seasons.every(season=>seasonStatus(season,after)==='Past'));
   assert.equal(currentSeason(seasons,after),null);
 });
+
+test('Season 30 is current for early publication and remains current at reset',()=>{
+  const november={startsAt:'2026-11-01T04:00:00.000Z',endsAt:'2026-12-01T03:59:59.000Z'};
+  const december={startsAt:'2026-12-01T04:00:00.000Z',endsAt:'2027-01-01T03:59:59.000Z'};
+  assert.equal(currentSeason([november,december],Date.parse('2026-11-29T23:59:59Z')),november);
+  for(const time of ['2026-11-30T00:00:00Z','2026-12-01T04:00:00Z']){
+    assert.equal(currentSeason([november,december],Date.parse(time)),december);
+    assert.equal(seasonStatus(november,Date.parse(time)),'Past');
+  }
+  assert.equal(currentSeason([november,december],Date.parse('2027-01-01T04:00:00Z')),null);
+});

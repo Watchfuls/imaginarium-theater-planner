@@ -126,7 +126,8 @@ test('all curated gameplay fields are free from research attribution in player v
   for(const modes of Object.values(data.seasons))for(const acts of Object.values(modes))for(const act of Object.values(acts))for(const encounter of act.encounters){
     const visible=[playerActRequirements(act.requirements),playerDetailText(encounter.name),playerEnemyNotes(encounter.enemies),playerDetailText(encounter.requirements),playerDetailText(encounter.stageEffects??''),playerDetailText(encounter.mechanics??'')].join('\n');
     assert.doesNotMatch(visible,/\b(?:Alioth|Fandom|graphic|historical|inference|reference|confidence|artwork|caption)\b/i);
-    assert.doesNotMatch(resistanceExceptions(encounter.resistances),/(?<![\d.-])10%/);
+    // Conditional changes back to 10% remain useful; omit static base values.
+    assert.doesNotMatch(resistanceExceptions(encounter.resistances),/\b(?:Physical|Pyro|Hydro|Electro|Cryo|Dendro|Anemo|Geo)\s+10%/);
   }
 });
 

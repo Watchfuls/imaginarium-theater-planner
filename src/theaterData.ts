@@ -2,6 +2,7 @@ import {CHARACTERS,ELEMENTS,type Element} from './characters.ts';
 import type {TheaterBossStage,TheaterSeason,TheaterLineupData,TheaterBossData,TheaterBoss,BossCatalogEntry,BossOverrideSlot} from './plannerTypes';
 import rawLineupData from './data/theater-lineups.json' with {type:'json'};
 import rawBossData from './data/theater-bosses.json' with {type:'json'};
+import releasedSeason from './data/season30-release.json' with {type:'json'};
 
 export function parseSeason(value:unknown):TheaterSeason|null {
   if(value===null)return null;
@@ -36,7 +37,7 @@ export function parseBossData(value:unknown):TheaterBossData {
 }
 export const theaterLineups=parseLineupData(rawLineupData);
 export const theaterBosses=parseBossData(rawBossData);
-export const availableSeasons=[theaterLineups.current,theaterLineups.next].filter((season):season is TheaterSeason=>season!==null);
+export const availableSeasons=[theaterLineups.current,theaterLineups.next].filter((season):season is TheaterSeason=>season!==null).map(season=>season.season===releasedSeason.season.season?parseSeason(releasedSeason.season)!:season);
 export function getDefaultBossesForSlot(season:TheaterSeason,slot:BossOverrideSlot):TheaterBoss[]{
   const act=slot==='boss1'?3:slot==='boss2'?6:slot==='boss3'?8:slot==='boss4'?10:12;
   const stage=season.bossStages.find(candidate=>candidate.act===act)
