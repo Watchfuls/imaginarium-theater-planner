@@ -1679,7 +1679,7 @@
                 "50802",
                 "50803"
               ],
-              "enemies": "Wave 1: 1 x Rock Shieldwall Mitachurl + 2 x Rock Shield Hilichurl Guard.\nWave 2: 1 x Rock Shieldwall Mitachurl + 2 x Rock Shield Hilichurl Guard.\nWave 3: 1 x Rock Shieldwall Mitachurl + 2 x Rock Shield Hilichurl Guard.\nWave 4: 1 x Kairagi: Dancing Thunder + 1 each Nobushi: Jintouban, Hitsukeban, and Kikouban.\nWave 5: 1 x Kairagi: Fiery Might + 1 each Nobushi: Jintouban, Hitsukeban, and Kikouban.",
+              "enemies": "Wave 1: 1 x Rock Shieldwall Mitachurl + 2 x Rock Shield Hilichurl Guard.\nWave 2: 1 x Rock Shieldwall Mitachurl + 2 x Rock Shield Hilichurl Guard.\nWave 3: 1 x Rock Shieldwall Mitachurl + 2 x Rock Shield Hilichurl Guard.\nWave 4: 1 x Kairagi: Dancing Thunder + 1 each Nobushi: Jintouban, Hitsukeban, and Kikouban.\nWave 5: 1 x Kairagi: Fiery Might + 1 each Nobushi: Jintouban, Hitsukeban, and Kikouban.\nAfter Wave 5, the five-wave sequence repeats.",
               "battleType": "Elite Assault",
               "resistances": "Kairagi: Dancing Thunder: Physical -20%.\nKairagi: Fiery Might: Physical -20%.\nNobushi: Jintouban: Physical -20%.\nNobushi: Hitsukeban: Physical -20%.\nNobushi: Kikouban: Physical -20%.\nRock Shieldwall Mitachurl: Physical 30%.",
               "requirements": "Clear: Defeat at least 17 opponents within 2m.\nStar Challenge: Defeat 24 opponents.",
