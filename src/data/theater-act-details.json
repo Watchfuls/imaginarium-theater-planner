@@ -2062,7 +2062,7 @@
               "enemies": "",
               "battleType": "Elite Assault",
               "resistances": "Ruin Grader: Physical 70%.\nRuin Guard: Physical 70%.\nRuin Scout: Physical 50%.\nRuin Defender: Physical 50%.\nRuin Cruiser: Physical 30%.\nRuin Destroyer: Physical 30%.",
-              "requirements": "Clear: Defeat 3 Bounties within 1m 40s.\nStar Challenge: Complete the main objective within 1m 5s.",
+              "requirements": "Clear: Defeat 3 Bounties within 1m 40s.\nStar Challenge: Complete the main objective within 1m 5s.\nActive enemies: 4.",
               "notes": "",
               "mechanics": "Ruin Grader: Hitting an exposed leg or eye weak point interrupts its current attack. Hitting a weak point twice disables it for about 20s; disabling both weak points fully paralyzes the Grader until one system recovers.\nRuin Defender: Its frontal Ward cannot be broken. Its core is briefly exposed as it raises the Ward; afterward, attack from behind or use AoE damage to hit it.",
               "stageEffects": "Thrilling Duel increases DMG by 40% inside an elite opponent's Duel Zone and deals damage every 2s outside it."

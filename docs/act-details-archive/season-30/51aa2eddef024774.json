@@ -1,0 +1,2207 @@
+{
+  "format": "imaginarium-theater-act-archive-v1",
+  "season": 30,
+  "seasonId": "2026-12-01",
+  "startsAt": "2026-12-01T04:00:00.000Z",
+  "endsAt": "2027-01-01T03:59:59.000Z",
+  "seasons": {
+    "30": {
+      "Easy": {
+        "1": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "40662",
+                "40651",
+                "40654"
+              ],
+              "enemies": "Wave 1: 5 x Recon Log Mek - Pneuma.\nWave 2: 1 x Construction Specialist Mek - Pneuma + 3 x Geological Survey Mek - Pneuma.",
+              "resistances": "",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 5s.",
+              "notes": "",
+              "mechanics": "Construction Specialist Mek - Pneuma: Is Pneuma-aligned; two Ousia Arkhe hits disrupt its attacks.\nRecon Log Mek - Pneuma: Is Pneuma-aligned; one Ousia Arkhe hit disrupts its attacks.\nGeological Survey Mek - Pneuma: Is Pneuma-aligned; one Ousia Arkhe hit disrupts its attacks.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "901"
+              ],
+              "enemies": "Wave 1: 2 x Icebound Reflection.",
+              "keyRecommendations": [
+                {
+                  "label": "Stellar Glimmer",
+                  "icon": "stellarGlimmer"
+                }
+              ],
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Icebound Reflection: Innate Cryo: Cryo Immune.\nIcebound Reflection: After Stellar Glimmer: Cryo 30%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 25s.\nActive enemies: 2.",
+              "notes": "",
+              "mechanics": "Icebound Reflection: Stellar Glimmer removes its innate Cryo status.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "40202",
+                "40102",
+                "40301"
+              ],
+              "enemies": "Wave 1: 2 x Ruin Destroyer.\nWave 2: 1 x Ruin Hunter.\nWave 3: 1 x Ruin Drake: Skywatch.",
+              "battleType": "Elite Assault",
+              "resistances": "Ruin Destroyer: Physical 30%.\nRuin Hunter: Physical 70%.\nRuin Drake: Skywatch: Physical 70%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 20s.",
+              "notes": "",
+              "mechanics": "Ruin Destroyer: Hitting its exposed weak point twice paralyzes it for roughly 15s.\nRuin Hunter: While airborne, hit its exposed core with a single attack dealing at least 80 Poise DMG to knock it down and paralyze it; the duration is unconfirmed.\nRuin Drake: Skywatch: Hitting its head during Energy Surge, its chest during Missile Barrage, or both wing weak points paralyzes it; the duration is unconfirmed. Absorbing an element grants 40% RES to that element until it is paralyzed.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters.\nPerformance Restricted Zone deals True DMG for every 2s a character remains in a moving danger zone."
+            }
+          ]
+        },
+        "2": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "511",
+                "61402"
+              ],
+              "enemies": "Wave 1: 1 x Tainted Water-Spouting Phantasm.\nWave 2: 3 x Praetorian Golem.",
+              "keyRecommendations": [
+                {
+                  "label": "Blunt"
+                },
+                {
+                  "label": "Hydro",
+                  "avoid": true
+                }
+              ],
+              "recommendedElements": [
+                "Pyro",
+                "Geo"
+              ],
+              "resistances": "Tainted Water-Spouting Phantasm: Hydro Immune.\nPraetorian Golem: Geo Ward active: all damage types 60%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 15s.",
+              "notes": "",
+              "mechanics": "Praetorian Golem: Its Ward has 12U of Geo gauge. Breaking it paralyzes the Golem for about 8 seconds.\nTainted Water-Spouting Phantasm: After being Frozen for over 8 seconds, it enters Enraged State and becomes Immune to Freeze for that state.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "62701"
+              ],
+              "enemies": "2 x Fluid Avatar of Lava.",
+              "keyRecommendations": [
+                {
+                  "label": "Vaporize"
+                },
+                {
+                  "label": "Pyro",
+                  "avoid": true
+                }
+              ],
+              "recommendedElements": [
+                "Hydro"
+              ],
+              "resistances": "Fluid Avatar of Lava: Pyro 70%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 5s.",
+              "notes": "",
+              "mechanics": "Fluid Avatar of Lava: Always has Pyro status, making it a consistent target for reactions such as Vaporize.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "10204",
+                "10402",
+                "10401"
+              ],
+              "enemies": "Wave 1: 1 x Hydro Hilichurl Rogue + 1 x Anemo Hilichurl Rogue.\nWave 2: 1 x Frostarm Lawachurl.",
+              "battleType": "Elite Assault",
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Frostarm Lawachurl: Cryo 50%.\nHydro Hilichurl Rogue: Hydro 50%.\nAnemo Hilichurl Rogue: Anemo 50%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 15s.",
+              "notes": "",
+              "mechanics": "Frostarm Lawachurl: Its Ward has 30U of Cryo gauge, enters Frost Force, and grants 80% damage reduction while active. The Ward also degrades over 1m 30s.\nHydro Hilichurl Rogue: During Bubble Cannon, hitting its Hydro Slime applies Hydro to the Rogue; defeating the Slime also knocks the Rogue down.\nAnemo Hilichurl Rogue: Hit its Anemo Slime while it floats to knock the Rogue down.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            }
+          ]
+        },
+        "3": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Experimental Field Generator",
+              "enemyIds": [
+                "40801"
+              ],
+              "enemies": "1 x Experimental Field Generator.",
+              "resistances": "Experimental Field Generator: Geo 70%.",
+              "requirements": "Clear: Defeat the Experimental Field Generator within 1m 50s.\nStar Challenge: Finish within 1m 15s.",
+              "notes": "",
+              "mechanics": "Experimental Field Generator: Gravity Reduction Field lets characters jump higher, and its stronger Geo attacks can be avoided by jumping. Hit it with 3 Pneuma-aligned attacks while the field is active to end the field.",
+              "stageEffects": ""
+            }
+          ]
+        }
+      },
+      "Normal": {
+        "1": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "40662",
+                "40651",
+                "40654"
+              ],
+              "enemies": "Wave 1: 5 x Recon Log Mek - Pneuma.\nWave 2: 1 x Construction Specialist Mek - Pneuma + 3 x Geological Survey Mek - Pneuma.",
+              "resistances": "",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 5s.",
+              "notes": "",
+              "mechanics": "Construction Specialist Mek - Pneuma: Is Pneuma-aligned; two Ousia Arkhe hits disrupt its attacks.\nRecon Log Mek - Pneuma: Is Pneuma-aligned; one Ousia Arkhe hit disrupts its attacks.\nGeological Survey Mek - Pneuma: Is Pneuma-aligned; one Ousia Arkhe hit disrupts its attacks.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "901"
+              ],
+              "enemies": "Wave 1: 2 x Icebound Reflection.",
+              "keyRecommendations": [
+                {
+                  "label": "Stellar Glimmer",
+                  "icon": "stellarGlimmer"
+                }
+              ],
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Icebound Reflection: Innate Cryo: Cryo Immune.\nIcebound Reflection: After Stellar Glimmer: Cryo 30%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 25s.\nActive enemies: 2.",
+              "notes": "",
+              "mechanics": "Icebound Reflection: Stellar Glimmer removes its innate Cryo status.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "40202",
+                "40102",
+                "40301"
+              ],
+              "enemies": "Wave 1: 2 x Ruin Destroyer.\nWave 2: 1 x Ruin Hunter.\nWave 3: 1 x Ruin Drake: Skywatch.",
+              "battleType": "Elite Assault",
+              "resistances": "Ruin Destroyer: Physical 30%.\nRuin Hunter: Physical 70%.\nRuin Drake: Skywatch: Physical 70%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 20s.",
+              "notes": "",
+              "mechanics": "Ruin Destroyer: Hitting its exposed weak point twice paralyzes it for roughly 15s.\nRuin Hunter: While airborne, hit its exposed core with a single attack dealing at least 80 Poise DMG to knock it down and paralyze it; the duration is unconfirmed.\nRuin Drake: Skywatch: Hitting its head during Energy Surge, its chest during Missile Barrage, or both wing weak points paralyzes it; the duration is unconfirmed. Absorbing an element grants 40% RES to that element until it is paralyzed.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters.\nPerformance Restricted Zone deals True DMG for every 2s a character remains in a moving danger zone."
+            }
+          ]
+        },
+        "2": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "511",
+                "61402"
+              ],
+              "enemies": "Wave 1: 1 x Tainted Water-Spouting Phantasm.\nWave 2: 3 x Praetorian Golem.",
+              "keyRecommendations": [
+                {
+                  "label": "Blunt"
+                },
+                {
+                  "label": "Hydro",
+                  "avoid": true
+                }
+              ],
+              "recommendedElements": [
+                "Pyro",
+                "Geo"
+              ],
+              "resistances": "Tainted Water-Spouting Phantasm: Hydro Immune.\nPraetorian Golem: Geo Ward active: all damage types 60%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 15s.",
+              "notes": "",
+              "mechanics": "Praetorian Golem: Its Ward has 12U of Geo gauge. Breaking it paralyzes the Golem for about 8 seconds.\nTainted Water-Spouting Phantasm: After being Frozen for over 8 seconds, it enters Enraged State and becomes Immune to Freeze for that state.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "62701"
+              ],
+              "enemies": "2 x Fluid Avatar of Lava.",
+              "keyRecommendations": [
+                {
+                  "label": "Vaporize"
+                },
+                {
+                  "label": "Pyro",
+                  "avoid": true
+                }
+              ],
+              "recommendedElements": [
+                "Hydro"
+              ],
+              "resistances": "Fluid Avatar of Lava: Pyro 70%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 5s.",
+              "notes": "",
+              "mechanics": "Fluid Avatar of Lava: Always has Pyro status, making it a consistent target for reactions such as Vaporize.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "10204",
+                "10402",
+                "10401"
+              ],
+              "enemies": "Wave 1: 1 x Hydro Hilichurl Rogue + 1 x Anemo Hilichurl Rogue.\nWave 2: 1 x Frostarm Lawachurl.",
+              "battleType": "Elite Assault",
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Frostarm Lawachurl: Cryo 50%.\nHydro Hilichurl Rogue: Hydro 50%.\nAnemo Hilichurl Rogue: Anemo 50%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 15s.",
+              "notes": "",
+              "mechanics": "Frostarm Lawachurl: Its Ward has 30U of Cryo gauge, enters Frost Force, and grants 80% damage reduction while active. The Ward also degrades over 1m 30s.\nHydro Hilichurl Rogue: During Bubble Cannon, hitting its Hydro Slime applies Hydro to the Rogue; defeating the Slime also knocks the Rogue down.\nAnemo Hilichurl Rogue: Hit its Anemo Slime while it floats to knock the Rogue down.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            }
+          ]
+        },
+        "3": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Experimental Field Generator",
+              "enemyIds": [
+                "40801"
+              ],
+              "enemies": "1 x Experimental Field Generator.",
+              "resistances": "Experimental Field Generator: Geo 70%.",
+              "requirements": "Clear: Defeat the Experimental Field Generator within 1m 50s.\nStar Challenge: Finish within 1m 15s.",
+              "notes": "",
+              "mechanics": "Experimental Field Generator: Gravity Reduction Field lets characters jump higher, and its stronger Geo attacks can be avoided by jumping. Hit it with 3 Pneuma-aligned attacks while the field is active to end the field.",
+              "stageEffects": ""
+            }
+          ]
+        },
+        "4": {
+          "keyRecommendations": [
+            {
+              "label": "Taunts"
+            }
+          ],
+          "notableCharacters": [
+            {
+              "name": "Amber",
+              "reason": "Elemental Skill: Baron Bunny taunts nearby enemies."
+            },
+            {
+              "name": "Lyney",
+              "reason": "Elemental Skill: Grin-Malkin Hat taunts nearby enemies."
+            },
+            {
+              "name": "Mona",
+              "reason": "Elemental Skill: the Phantom taunts nearby enemies.",
+              "ability": {
+                "name": "Mirror Reflection of Doom",
+                "icon": "Mona_Skill.png"
+              }
+            },
+            {
+              "name": "Itto",
+              "reason": "Elemental Skill: Ushi taunts nearby enemies.",
+              "ability": {
+                "name": "Masatsu Zetsugi: Akaushi Burst!",
+                "icon": "Itto_Skill.png"
+              }
+            }
+          ],
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "10208",
+                "10204",
+                "10202",
+                "10207"
+              ],
+              "enemies": "",
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Thunderhelm Lawachurl: Electro 50%.\nFrostarm Lawachurl: Cryo 50%.\nBlazing Axe Mitachurl: Physical 30%.\nCrackling Axe Mitachurl: Physical 30%.",
+              "requirements": "Clear: Defend the Ley Line Monolith through a 3m 20s countdown; each defeat removes 15s.\nStar Challenge: Keep the Monolith at or above 35% HP.\nActive enemies: 3",
+              "notes": "Monolith tip: Taunts can redirect tauntable enemies away from the monolith. Season-eligible options, if owned and selected: Amber (Baron Bunny, 8s), Mona (Mirror Reflection of Doom, 5s), and Lyney (Grin-Malkin Hat, 4s).",
+              "mechanics": "Frostarm Lawachurl: Its Ward has 30U of Cryo gauge and grants 80% damage reduction while active. The Ward degrades over 1m 30s.\nThunderhelm Lawachurl: Its Ward has 18U of Electro gauge and degrades over 1m 30s.",
+              "stageEffects": ""
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "62701",
+                "113"
+              ],
+              "enemies": "",
+              "keyRecommendations": [
+                {
+                  "label": "Vaporize"
+                }
+              ],
+              "recommendedElements": [
+                "Hydro"
+              ],
+              "resistances": "Fluid Avatar of Lava: Pyro 70%.\nLarge Pyro Slime: Pyro Immune.",
+              "requirements": "Clear: Defend the Ley Line Monolith through a 3m 20s countdown; each defeat removes 10s.\nStar Challenge: Keep the Monolith at or above 35% HP.\nActive enemies: 3",
+              "notes": "Monolith tip: Taunts can redirect tauntable enemies away from the monolith. Season-eligible options, if owned and selected: Amber (Baron Bunny, 8s), Mona (Mirror Reflection of Doom, 5s), and Lyney (Grin-Malkin Hat, 4s).",
+              "mechanics": "Fluid Avatar of Lava: Maintains a constant Pyro status.",
+              "stageEffects": ""
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "62702",
+                "109",
+                "111",
+                "108",
+                "110"
+              ],
+              "enemies": "",
+              "keyRecommendations": [
+                {
+                  "label": "Hydro",
+                  "avoid": true
+                }
+              ],
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Large Cryo Slime: Cryo Immune.\nCryo Slime: Cryo Immune.\nLarge Hydro Slime: Hydro Immune.\nHydro Slime: Hydro Immune.",
+              "requirements": "Clear: Defend the Ley Line Monolith; defeat opponents to deplete a 4m timer; each defeat removes 3s.\nStar Challenge: Keep the Monolith at or above 35% HP.\nActive enemies: 5",
+              "notes": "Monolith tip: Taunts can redirect tauntable enemies away from the monolith. Season-eligible options, if owned and selected: Amber (Baron Bunny, 8s), Mona (Mirror Reflection of Doom, 5s), and Lyney (Grin-Malkin Hat, 4s).",
+              "mechanics": "Eroding Avatar of Lava: Gains 1% Fury per 1U of Pyro gauge applied. At 20%, 40%, and 60% Fury, it takes True DMG equal to 11.25%, 9%, and 6.75% of its Max HP, respectively; reaching 100% Fury instantly defeats the normal version.\nLarge Cryo Slime: Its Ward has 8U of Cryo gauge and blocks incoming damage.",
+              "stageEffects": "",
+              "battleType": "Elite Assault"
+            }
+          ]
+        },
+        "5": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "511",
+                "510"
+              ],
+              "enemies": "",
+              "keyRecommendations": [
+                {
+                  "label": "Vaporize"
+                },
+                {
+                  "label": "Hydro",
+                  "avoid": true
+                }
+              ],
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Tainted Water-Spouting Phantasm: Hydro Immune.\nTainted Water-Splitting Phantasm: Hydro Immune.",
+              "requirements": "Clear: Defeat at least 3 opponents within 2m.\nStar Challenge: Defeat 5 opponents.\nActive enemies: 1.",
+              "notes": "",
+              "mechanics": "Tainted Water-Spouting Phantasm: Periodically enters Enraged State, using enhanced attacks and becoming Immune to Freeze. Being Frozen for over 8s also triggers the state.\nTainted Water-Splitting Phantasm: Periodically enters Enraged State, using enhanced attacks and becoming Immune to Freeze. Being Frozen for over 8s also triggers the state.",
+              "stageEffects": ""
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "20502",
+                "20402"
+              ],
+              "enemies": "Wave 1: 6 x Thundercraven Rifthound Whelp.\nWave 2: 6 x Thundercraven Rifthound Whelp.\nWave 3: 2 x Thundercraven Rifthound.",
+              "resistances": "Thundercraven Rifthound: all damage types 25%. Elemental Devourer: Electro -40%.\nThundercraven Rifthound Whelp: all damage types 20%. Elemental Devourer: Electro -10%.",
+              "requirements": "Clear: Defeat at least 8 opponents within 2m.\nStar Challenge: Defeat 14 opponents.",
+              "notes": "",
+              "mechanics": "Thundercraven Rifthound: All attacks apply Corrosion, which ticks for 0.5% of Max HP per second for 9.5s, ignores shields, DEF, and RES, and can defeat the active character; off-field characters stop losing HP below 15%. Electro DMG (excluding Electro-Charged) grants 20% Fury; at full Fury, it enters Elemental Devourer.\nThundercraven Rifthound Whelp: All attacks apply Corrosion, which ticks for 0.5% of Max HP per second for 9.5s, ignores shields, DEF, and RES, and can defeat the active character; off-field characters stop losing HP below 15%. Electro DMG (excluding Electro-Charged) grants 34% Fury; at full Fury, it enters Elemental Devourer, attacks more frequently.",
+              "stageEffects": ""
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "51002",
+                "51001",
+                "10203",
+                "10112",
+                "50801",
+                "50802",
+                "50803"
+              ],
+              "enemies": "Wave 1: 1 x Rock Shieldwall Mitachurl + 2 x Rock Shield Hilichurl Guard.\nWave 2: 1 x Rock Shieldwall Mitachurl + 2 x Rock Shield Hilichurl Guard.\nWave 3: 1 x Rock Shieldwall Mitachurl + 2 x Rock Shield Hilichurl Guard.\nWave 4: 1 x Kairagi: Dancing Thunder + 1 each Nobushi: Jintouban, Hitsukeban, and Kikouban.\nWave 5: 1 x Kairagi: Fiery Might + 1 each Nobushi: Jintouban, Hitsukeban, and Kikouban.\nAfter Wave 5, the five-wave sequence repeats.",
+              "battleType": "Elite Assault",
+              "resistances": "Kairagi: Dancing Thunder: Physical -20%.\nKairagi: Fiery Might: Physical -20%.\nNobushi: Jintouban: Physical -20%.\nNobushi: Hitsukeban: Physical -20%.\nNobushi: Kikouban: Physical -20%.\nRock Shieldwall Mitachurl: Physical 30%.",
+              "requirements": "Clear: Defeat at least 17 opponents within 2m.\nStar Challenge: Defeat 24 opponents.",
+              "notes": "",
+              "mechanics": "Kairagi: Fiery Might: If defeated while Kairagi: Dancing Thunder remains, the survivor heals 50% of its Max HP, gains a 30s Pyro infusion, and becomes Immune to Freeze and other immobilization effects.\nKairagi: Dancing Thunder: If defeated while Kairagi: Fiery Might remains, the survivor heals 50% of its Max HP, gains a 30s Electro infusion, and becomes Immune to Freeze and other immobilization effects.",
+              "stageEffects": "Attendants increase elite ATK and RES by 10% and restore 5% HP every 10s; these benefits end when no Attendants remain."
+            }
+          ]
+        },
+        "6": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Veteran Arithmetic Enhancer Mek",
+              "enemyIds": [
+                "40613"
+              ],
+              "enemies": "1 x Veteran Arithmetic Enhancer Mek.",
+              "keyRecommendations": [
+                {
+                  "label": "Blunt"
+                }
+              ],
+              "recommendedElements": [
+                "Geo"
+              ],
+              "resistances": "Veteran Arithmetic Enhancer Mek: Geo Ward active: all damage types 210%.",
+              "requirements": "Clear: Defeat the Veteran Arithmetic Enhancer Mek within 1m 40s.\nStar Challenge: Finish within 1m 5s.",
+              "notes": "",
+              "mechanics": "Veteran Arithmetic Enhancer Mek: Its Ward has 20U of Geo gauge and prevents Arkhe annihilation. Break the Ward, then hit the exposed core with Pneuma to shut down the Gravity Reduction Field.",
+              "stageEffects": ""
+            }
+          ]
+        }
+      },
+      "Hard": {
+        "1": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "40662",
+                "40651",
+                "40654"
+              ],
+              "enemies": "Wave 1: 5 x Recon Log Mek - Pneuma.\nWave 2: 1 x Construction Specialist Mek - Pneuma + 3 x Geological Survey Mek - Pneuma.",
+              "resistances": "",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 5s.",
+              "notes": "",
+              "mechanics": "Construction Specialist Mek - Pneuma: Is Pneuma-aligned; two Ousia Arkhe hits disrupt its attacks.\nRecon Log Mek - Pneuma: Is Pneuma-aligned; one Ousia Arkhe hit disrupts its attacks.\nGeological Survey Mek - Pneuma: Is Pneuma-aligned; one Ousia Arkhe hit disrupts its attacks.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "901"
+              ],
+              "enemies": "Wave 1: 2 x Icebound Reflection.",
+              "keyRecommendations": [
+                {
+                  "label": "Stellar Glimmer",
+                  "icon": "stellarGlimmer"
+                }
+              ],
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Icebound Reflection: Innate Cryo: Cryo Immune.\nIcebound Reflection: After Stellar Glimmer: Cryo 30%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 25s.\nActive enemies: 2.",
+              "notes": "",
+              "mechanics": "Icebound Reflection: Stellar Glimmer removes its innate Cryo status.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "40202",
+                "40102",
+                "40301"
+              ],
+              "enemies": "Wave 1: 2 x Ruin Destroyer.\nWave 2: 1 x Ruin Hunter.\nWave 3: 1 x Ruin Drake: Skywatch.",
+              "battleType": "Elite Assault",
+              "resistances": "Ruin Destroyer: Physical 30%.\nRuin Hunter: Physical 70%.\nRuin Drake: Skywatch: Physical 70%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 20s.",
+              "notes": "",
+              "mechanics": "Ruin Destroyer: Hitting its exposed weak point twice paralyzes it for roughly 15s.\nRuin Hunter: While airborne, hit its exposed core with a single attack dealing at least 80 Poise DMG to knock it down and paralyze it; the duration is unconfirmed.\nRuin Drake: Skywatch: Hitting its head during Energy Surge, its chest during Missile Barrage, or both wing weak points paralyzes it; the duration is unconfirmed. Absorbing an element grants 40% RES to that element until it is paralyzed.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters.\nPerformance Restricted Zone deals True DMG for every 2s a character remains in a moving danger zone."
+            }
+          ]
+        },
+        "2": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "511",
+                "61402"
+              ],
+              "enemies": "Wave 1: 1 x Tainted Water-Spouting Phantasm.\nWave 2: 3 x Praetorian Golem.",
+              "keyRecommendations": [
+                {
+                  "label": "Blunt"
+                },
+                {
+                  "label": "Hydro",
+                  "avoid": true
+                }
+              ],
+              "recommendedElements": [
+                "Pyro",
+                "Geo"
+              ],
+              "resistances": "Tainted Water-Spouting Phantasm: Hydro Immune.\nPraetorian Golem: Geo Ward active: all damage types 60%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 15s.",
+              "notes": "",
+              "mechanics": "Praetorian Golem: Its Ward has 12U of Geo gauge. Breaking it paralyzes the Golem for about 8 seconds.\nTainted Water-Spouting Phantasm: After being Frozen for over 8 seconds, it enters Enraged State and becomes Immune to Freeze for that state.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "62701"
+              ],
+              "enemies": "2 x Fluid Avatar of Lava.",
+              "keyRecommendations": [
+                {
+                  "label": "Vaporize"
+                },
+                {
+                  "label": "Pyro",
+                  "avoid": true
+                }
+              ],
+              "recommendedElements": [
+                "Hydro"
+              ],
+              "resistances": "Fluid Avatar of Lava: Pyro 70%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 5s.",
+              "notes": "",
+              "mechanics": "Fluid Avatar of Lava: Always has Pyro status, making it a consistent target for reactions such as Vaporize.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "10204",
+                "10402",
+                "10401"
+              ],
+              "enemies": "Wave 1: 1 x Hydro Hilichurl Rogue + 1 x Anemo Hilichurl Rogue.\nWave 2: 1 x Frostarm Lawachurl.",
+              "battleType": "Elite Assault",
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Frostarm Lawachurl: Cryo 50%.\nHydro Hilichurl Rogue: Hydro 50%.\nAnemo Hilichurl Rogue: Anemo 50%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 15s.",
+              "notes": "",
+              "mechanics": "Frostarm Lawachurl: Its Ward has 30U of Cryo gauge, enters Frost Force, and grants 80% damage reduction while active. The Ward also degrades over 1m 30s.\nHydro Hilichurl Rogue: During Bubble Cannon, hitting its Hydro Slime applies Hydro to the Rogue; defeating the Slime also knocks the Rogue down.\nAnemo Hilichurl Rogue: Hit its Anemo Slime while it floats to knock the Rogue down.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            }
+          ]
+        },
+        "3": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Experimental Field Generator",
+              "enemyIds": [
+                "40801"
+              ],
+              "enemies": "1 x Experimental Field Generator.",
+              "resistances": "Experimental Field Generator: Geo 70%.",
+              "requirements": "Clear: Defeat the Experimental Field Generator within 1m 50s.\nStar Challenge: Finish within 1m 15s.",
+              "notes": "",
+              "mechanics": "Experimental Field Generator: Gravity Reduction Field lets characters jump higher, and its stronger Geo attacks can be avoided by jumping. Hit it with 3 Pneuma-aligned attacks while the field is active to end the field.",
+              "stageEffects": ""
+            }
+          ]
+        },
+        "4": {
+          "keyRecommendations": [
+            {
+              "label": "Taunts"
+            }
+          ],
+          "notableCharacters": [
+            {
+              "name": "Amber",
+              "reason": "Elemental Skill: Baron Bunny taunts nearby enemies."
+            },
+            {
+              "name": "Lyney",
+              "reason": "Elemental Skill: Grin-Malkin Hat taunts nearby enemies."
+            },
+            {
+              "name": "Mona",
+              "reason": "Elemental Skill: the Phantom taunts nearby enemies.",
+              "ability": {
+                "name": "Mirror Reflection of Doom",
+                "icon": "Mona_Skill.png"
+              }
+            },
+            {
+              "name": "Itto",
+              "reason": "Elemental Skill: Ushi taunts nearby enemies.",
+              "ability": {
+                "name": "Masatsu Zetsugi: Akaushi Burst!",
+                "icon": "Itto_Skill.png"
+              }
+            }
+          ],
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "10208",
+                "10204",
+                "10202",
+                "10207"
+              ],
+              "enemies": "",
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Thunderhelm Lawachurl: Electro 50%.\nFrostarm Lawachurl: Cryo 50%.\nBlazing Axe Mitachurl: Physical 30%.\nCrackling Axe Mitachurl: Physical 30%.",
+              "requirements": "Clear: Defend the Ley Line Monolith through a ? countdown; each defeat removes ?s.\nStar Challenge: Keep the Monolith above 35% HP.\nActive enemies: ?",
+              "notes": "",
+              "mechanics": "Frostarm Lawachurl: Its Ward has 30U of Cryo gauge and grants 80% damage reduction while active. The Ward degrades over 1m 30s.\nThunderhelm Lawachurl: Its Ward has 18U of Electro gauge and degrades over 1m 30s.",
+              "stageEffects": ""
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "62701",
+                "113"
+              ],
+              "enemies": "",
+              "keyRecommendations": [
+                {
+                  "label": "Vaporize"
+                }
+              ],
+              "recommendedElements": [
+                "Hydro"
+              ],
+              "resistances": "Fluid Avatar of Lava: Pyro 70%.\nLarge Pyro Slime: Pyro Immune.",
+              "requirements": "Clear: Defend the Ley Line Monolith; defeat opponents to deplete a 3m 20s timer; each defeat removes ?s.\nStar Challenge: Keep the Monolith above 35% HP.\nActive enemies: ?",
+              "notes": "",
+              "mechanics": "Fluid Avatar of Lava: Maintains a constant Pyro status.",
+              "stageEffects": ""
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "62702",
+                "109",
+                "111",
+                "108",
+                "110"
+              ],
+              "enemies": "",
+              "keyRecommendations": [
+                {
+                  "label": "Hydro",
+                  "avoid": true
+                }
+              ],
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Large Cryo Slime: Cryo Immune.\nCryo Slime: Cryo Immune.\nLarge Hydro Slime: Hydro Immune.\nHydro Slime: Hydro Immune.",
+              "requirements": "Clear: Defend the Ley Line Monolith; defeat opponents to deplete a 4m timer; each defeat removes 3s.\nStar Challenge: Keep the Monolith above 35% HP.\nActive enemies: 5",
+              "notes": "",
+              "mechanics": "Eroding Avatar of Lava: Gains 1% Fury per 1U of Pyro gauge applied. At 20%, 40%, and 60% Fury, it takes True DMG equal to 11.25%, 9%, and 6.75% of its Max HP, respectively; reaching 100% Fury instantly defeats the normal version.\nLarge Cryo Slime: Its Ward has 8U of Cryo gauge and blocks incoming damage.",
+              "stageEffects": ""
+            }
+          ]
+        },
+        "5": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "511",
+                "510"
+              ],
+              "enemies": "",
+              "keyRecommendations": [
+                {
+                  "label": "Vaporize"
+                },
+                {
+                  "label": "Hydro",
+                  "avoid": true
+                }
+              ],
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Tainted Water-Spouting Phantasm: Hydro Immune.\nTainted Water-Splitting Phantasm: Hydro Immune.",
+              "requirements": "Clear: Defeat at least 3 opponents within 2m.\nStar Challenge: Defeat 5 opponents.\nActive enemies: 1.",
+              "notes": "",
+              "mechanics": "Tainted Water-Spouting Phantasm: Periodically enters Enraged State, using enhanced attacks and becoming Immune to Freeze. Being Frozen for over 8s also triggers the state.\nTainted Water-Splitting Phantasm: Periodically enters Enraged State, using enhanced attacks and becoming Immune to Freeze. Being Frozen for over 8s also triggers the state.",
+              "stageEffects": ""
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "20502",
+                "20402"
+              ],
+              "enemies": "Wave 1: 6 x Thundercraven Rifthound Whelp.\nWave 2: 6 x Thundercraven Rifthound Whelp.\nWave 3: 2 x Thundercraven Rifthound.",
+              "resistances": "Thundercraven Rifthound: all damage types 25%. Elemental Devourer: Electro -40%.\nThundercraven Rifthound Whelp: all damage types 20%. Elemental Devourer: Electro -10%.",
+              "requirements": "Clear: Defeat at least 8 opponents within 2m.\nStar Challenge: Defeat 14 opponents.",
+              "notes": "",
+              "mechanics": "Thundercraven Rifthound: All attacks apply Corrosion, which ticks for 0.5% of Max HP per second for 9.5s, ignores shields, DEF, and RES, and can defeat the active character; off-field characters stop losing HP below 15%. Electro DMG (excluding Electro-Charged) grants 20% Fury; at full Fury, it enters Elemental Devourer.\nThundercraven Rifthound Whelp: All attacks apply Corrosion, which ticks for 0.5% of Max HP per second for 9.5s, ignores shields, DEF, and RES, and can defeat the active character; off-field characters stop losing HP below 15%. Electro DMG (excluding Electro-Charged) grants 34% Fury; at full Fury, it enters Elemental Devourer, attacks more frequently.",
+              "stageEffects": ""
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "51002",
+                "51001",
+                "10203",
+                "10112",
+                "50801",
+                "50802",
+                "50803"
+              ],
+              "enemies": "Wave 1: 1 x Rock Shieldwall Mitachurl + 2 x Rock Shield Hilichurl Guard.\nWave 2: 1 x Rock Shieldwall Mitachurl + 2 x Rock Shield Hilichurl Guard.\nWave 3: 1 x Rock Shieldwall Mitachurl + 2 x Rock Shield Hilichurl Guard.\nWave 4: 1 x Kairagi: Dancing Thunder + 1 each Nobushi: Jintouban, Hitsukeban, and Kikouban.\nWave 5: 1 x Kairagi: Fiery Might + 1 each Nobushi: Jintouban, Hitsukeban, and Kikouban.\nAfter Wave 5, the five-wave sequence repeats.",
+              "battleType": "Elite Assault",
+              "resistances": "Kairagi: Dancing Thunder: Physical -20%.\nKairagi: Fiery Might: Physical -20%.\nNobushi: Jintouban: Physical -20%.\nNobushi: Hitsukeban: Physical -20%.\nNobushi: Kikouban: Physical -20%.\nRock Shieldwall Mitachurl: Physical 30%.",
+              "requirements": "Clear: Defeat at least 17 opponents within 2m.\nStar Challenge: Defeat 24 opponents.",
+              "notes": "",
+              "mechanics": "Kairagi: Fiery Might: If defeated while Kairagi: Dancing Thunder remains, the survivor heals 50% of its Max HP, gains a 30s Pyro infusion, and becomes Immune to Freeze and other immobilization effects.\nKairagi: Dancing Thunder: If defeated while Kairagi: Fiery Might remains, the survivor heals 50% of its Max HP, gains a 30s Electro infusion, and becomes Immune to Freeze and other immobilization effects.",
+              "stageEffects": "Attendants increase elite ATK and RES by 10% and restore 5% HP every 10s; these benefits end when no Attendants remain."
+            }
+          ]
+        },
+        "6": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Veteran Arithmetic Enhancer Mek",
+              "enemyIds": [
+                "40613"
+              ],
+              "enemies": "1 x Veteran Arithmetic Enhancer Mek.",
+              "keyRecommendations": [
+                {
+                  "label": "Blunt"
+                }
+              ],
+              "recommendedElements": [
+                "Geo"
+              ],
+              "resistances": "Veteran Arithmetic Enhancer Mek: Geo Ward active: all damage types 210%.",
+              "requirements": "Clear: Defeat the Veteran Arithmetic Enhancer Mek within 1m 40s.\nStar Challenge: Finish within 1m 5s.",
+              "notes": "",
+              "mechanics": "Veteran Arithmetic Enhancer Mek: Its Ward has 20U of Geo gauge and prevents Arkhe annihilation. Break the Ward, then hit the exposed core with Pneuma to shut down the Gravity Reduction Field.",
+              "stageEffects": ""
+            }
+          ]
+        },
+        "7": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "63001"
+              ],
+              "enemies": "1 x Radiant Antelope.",
+              "keyRecommendations": [
+                {
+                  "label": "Healing"
+                }
+              ],
+              "notableCharacters": [
+                {
+                  "name": "Barbara",
+                  "reason": "Elemental Burst heals the entire party."
+                },
+                {
+                  "name": "Sangonomiya Kokomi",
+                  "reason": "Elemental Burst lets her heal the party while attacking on-field."
+                },
+                {
+                  "name": "Sigewinne",
+                  "reason": "Elemental Skill heals the party; she restores her own HP separately."
+                },
+                {
+                  "name": "Noelle",
+                  "reason": "Her Elemental Skill lets her attacks heal the entire party."
+                }
+              ],
+              "resistances": "Radiant Antelope: Electro 50%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 15s.\nActive enemies: 1.",
+              "notes": "",
+              "mechanics": "Radiant Antelope: Radiant Cocoon first removes HP equal to 18% of Max HP plus 1,000 from every party member. While cocooned, the character loses 10% CRIT Rate, DMG Bonus, and Incoming Healing Bonus. Heal them to full HP to free them and grant +15% CRIT Rate and +50% DMG Bonus.",
+              "stageEffects": "",
+              "battleType": "Normal"
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "20302"
+              ],
+              "enemies": "Wave 1: 2 x Abyss Lector: Fathomless Flames (spawn together).",
+              "recommendedElements": [
+                "Hydro"
+              ],
+              "resistances": "Abyss Lector: Fathomless Flames: Pyro 70%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 35s.",
+              "notes": "",
+              "mechanics": "Brand: Some attacks apply a delayed Brand that, on expiry, drains each party member by 13.3% of the Lector's ATK plus 15% of that character's Max HP. Off-field characters cannot be reduced below 15% Max HP; Burst invulnerability protects only the on-field character from the delayed loss.\nPyro Ward: At 20% HP, the Lector gains a Ward with 72U of Pyro gauge; breaking it defeats the Lector. It summons a Darkfire Furnace protected by its own Ward with 6U of Pyro gauge; breaking that Ward destroys the Furnace, knocks the Lector back, and removes about 12U from the Lector's Ward.\nGrouping: Before either Lector reaches its Pyro Ward phase, move to one side of the arena to group them. Once its normal HP bar is depleted and the Ward phase begins, it can no longer be crowd-controlled.",
+              "stageEffects": "Survival Pressure continuously drains small amounts of HP from party members."
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "10205",
+                "21101",
+                "40101",
+                "40202",
+                "10203",
+                "21102"
+              ],
+              "enemies": "Wave 1: 1 x Stonehide Lawachurl + 2 x Rock Shieldwall Mitachurl.\nWave 2: 2 x Shatterstone Breacher Primus + 1 x Large Shatterstone Breacher Primus.\nWave 3: 1 x Ruin Guard + 2 x Ruin Destroyer.",
+              "keyRecommendations": [
+                {
+                  "label": "Blunt"
+                },
+                {
+                  "label": "Arkhe"
+                }
+              ],
+              "recommendedElements": [
+                "Geo"
+              ],
+              "resistances": "Stonehide Lawachurl: Physical 50%; Geo 70%.\nRuin Guard: Physical 70%.\nRuin Destroyer: Physical 30%.\nLarge Shatterstone Breacher Primus: Geo 50%.\nShatterstone Breacher Primus: Geo 30%.\nRock Shieldwall Mitachurl: Physical 30%.",
+              "requirements": "Clear: Defeat all 9 opponents.\nStar Challenge: Finish within 1m 25s.",
+              "notes": "",
+              "mechanics": "Stonehide Lawachurl: Its Ward with 20U of Geo gauge enters Stone Force, degrades over 1m 30s, and is most effectively damaged by blunt attacks or Poise DMG.\nRuin Guard: Hitting its exposed weak point twice with attacks dealing more than 80 Poise DMG paralyzes it; the duration is unconfirmed.\nRock Shieldwall Mitachurl: Its Ward with 20U of Geo gauge blocks frontal damage and is weakest to blunt attacks.\nLarge Shatterstone Breacher Primus: During Stressed State, its 6U Geo Ward is weakest to blunt attacks; one Arkhe hit instantly breaks it, paralyzing the Primus and exposing its core; the paralysis duration is unconfirmed.\nShatterstone Breacher Primus: During Stressed State, its 2U Geo Ward is weakest to blunt attacks; one Arkhe hit instantly breaks it, paralyzing the Primus and exposing its core; the paralysis duration is unconfirmed.",
+              "stageEffects": "",
+              "battleType": "Elite Assault"
+            }
+          ]
+        },
+        "8": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Radiant Moongecko",
+              "enemyIds": [
+                "63021"
+              ],
+              "enemies": "1 x Radiant Moongecko.",
+              "keyRecommendations": [
+                {
+                  "label": "Blunt"
+                },
+                {
+                  "label": "Healing"
+                }
+              ],
+              "recommendedElements": [
+                "Geo"
+              ],
+              "notableCharacters": [
+                {
+                  "name": "Barbara",
+                  "reason": "Elemental Burst heals the entire party."
+                },
+                {
+                  "name": "Sangonomiya Kokomi",
+                  "reason": "Elemental Burst lets her heal the party while attacking on-field."
+                },
+                {
+                  "name": "Sigewinne",
+                  "reason": "Elemental Skill heals the party; she restores her own HP separately."
+                },
+                {
+                  "name": "Noelle",
+                  "reason": "Her Elemental Skill lets her attacks heal the entire party."
+                },
+                {
+                  "name": "Linnea",
+                  "reason": "Elemental Burst heals the entire party, then continues healing the active character."
+                }
+              ],
+              "resistances": "Radiant Moongecko: Geo 70%.\nRadiant Cocoon: After an affected character is healed to full HP, the Moongecko loses 60% Geo RES, falling to 10% until Radiant Cocoon is applied again.",
+              "requirements": "Clear: Defeat the Radiant Moongecko within 2m.\nStar Challenge: Finish within 1m 20s.",
+              "notes": "",
+              "mechanics": "Radiant Cocoon: At the start of battle and after Voidstep Reverberation, the Moongecko drains each nearby character by 10% of Max HP plus 1,800 and applies Radiant Cocoon. Cocoon reduces CRIT Rate by 100%, DMG Bonus by 50%, and Incoming Healing Bonus by 40%. Heal an affected character to full HP to free them; this grants +15% CRIT Rate and +50% DMG Bonus for 15s, makes the Moongecko stumble for 1s.\nVoidstep Reverberation: The Moongecko creates a dome and a Moonstone Anchor with a 9-segment Ward (2.8U per segment); later segments cannot be depleted before the current one. Destroying the third and sixth segments removes 6% of the boss's Max HP each; breaking all nine removes 18% and paralyzes it for about 7s. If the Ward is not broken within 25s, the Anchor releases a wide-area Geo blast dealing 200% ATK.",
+              "stageEffects": ""
+            }
+          ]
+        }
+      },
+      "Visionary": {
+        "1": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "40662",
+                "40651",
+                "40654"
+              ],
+              "enemies": "Wave 1: 5 x Recon Log Mek - Pneuma.\nWave 2: 1 x Construction Specialist Mek - Pneuma + 3 x Geological Survey Mek - Pneuma.",
+              "resistances": "",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 5s.",
+              "notes": "",
+              "mechanics": "Construction Specialist Mek - Pneuma: Is Pneuma-aligned; two Ousia Arkhe hits disrupt its attacks.\nRecon Log Mek - Pneuma: Is Pneuma-aligned; one Ousia Arkhe hit disrupts its attacks.\nGeological Survey Mek - Pneuma: Is Pneuma-aligned; one Ousia Arkhe hit disrupts its attacks.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "901"
+              ],
+              "enemies": "Wave 1: 2 x Icebound Reflection.",
+              "keyRecommendations": [
+                {
+                  "label": "Stellar Glimmer",
+                  "icon": "stellarGlimmer"
+                }
+              ],
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Icebound Reflection: Innate Cryo: Cryo Immune.\nIcebound Reflection: After Stellar Glimmer: Cryo 30%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 25s.\nActive enemies: 2.",
+              "notes": "",
+              "mechanics": "Icebound Reflection: Stellar Glimmer removes its innate Cryo status.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "40202",
+                "40102",
+                "40301"
+              ],
+              "enemies": "Wave 1: 2 x Ruin Destroyer.\nWave 2: 1 x Ruin Hunter.\nWave 3: 1 x Ruin Drake: Skywatch.",
+              "battleType": "Elite Assault",
+              "resistances": "Ruin Destroyer: Physical 30%.\nRuin Hunter: Physical 70%.\nRuin Drake: Skywatch: Physical 70%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 20s.",
+              "notes": "",
+              "mechanics": "Ruin Destroyer: Hitting its exposed weak point twice paralyzes it for roughly 15s.\nRuin Hunter: While airborne, hit its exposed core with a single attack dealing at least 80 Poise DMG to knock it down and paralyze it; the duration is unconfirmed.\nRuin Drake: Skywatch: Hitting its head during Energy Surge, its chest during Missile Barrage, or both wing weak points paralyzes it; the duration is unconfirmed. Absorbing an element grants 40% RES to that element until it is paralyzed.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters.\nPerformance Restricted Zone deals True DMG for every 2s a character remains in a moving danger zone."
+            }
+          ]
+        },
+        "2": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "511",
+                "61402"
+              ],
+              "enemies": "Wave 1: 1 x Tainted Water-Spouting Phantasm.\nWave 2: 3 x Praetorian Golem.",
+              "keyRecommendations": [
+                {
+                  "label": "Blunt"
+                },
+                {
+                  "label": "Hydro",
+                  "avoid": true
+                }
+              ],
+              "recommendedElements": [
+                "Pyro",
+                "Geo"
+              ],
+              "resistances": "Tainted Water-Spouting Phantasm: Hydro Immune.\nPraetorian Golem: Geo Ward active: all damage types 60%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 15s.",
+              "notes": "",
+              "mechanics": "Praetorian Golem: Its Ward has 12U of Geo gauge. Breaking it paralyzes the Golem for about 8 seconds.\nTainted Water-Spouting Phantasm: After being Frozen for over 8 seconds, it enters Enraged State and becomes Immune to Freeze for that state.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "62701"
+              ],
+              "enemies": "2 x Fluid Avatar of Lava.",
+              "keyRecommendations": [
+                {
+                  "label": "Vaporize"
+                },
+                {
+                  "label": "Pyro",
+                  "avoid": true
+                }
+              ],
+              "recommendedElements": [
+                "Hydro"
+              ],
+              "resistances": "Fluid Avatar of Lava: Pyro 70%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 5s.",
+              "notes": "",
+              "mechanics": "Fluid Avatar of Lava: Always has Pyro status, making it a consistent target for reactions such as Vaporize.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "10204",
+                "10402",
+                "10401"
+              ],
+              "enemies": "Wave 1: 1 x Hydro Hilichurl Rogue + 1 x Anemo Hilichurl Rogue.\nWave 2: 1 x Frostarm Lawachurl.",
+              "battleType": "Elite Assault",
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Frostarm Lawachurl: Cryo 50%.\nHydro Hilichurl Rogue: Hydro 50%.\nAnemo Hilichurl Rogue: Anemo 50%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 15s.",
+              "notes": "",
+              "mechanics": "Frostarm Lawachurl: Its Ward has 30U of Cryo gauge, enters Frost Force, and grants 80% damage reduction while active. The Ward also degrades over 1m 30s.\nHydro Hilichurl Rogue: During Bubble Cannon, hitting its Hydro Slime applies Hydro to the Rogue; defeating the Slime also knocks the Rogue down.\nAnemo Hilichurl Rogue: Hit its Anemo Slime while it floats to knock the Rogue down.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            }
+          ]
+        },
+        "3": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Experimental Field Generator",
+              "enemyIds": [
+                "40801"
+              ],
+              "enemies": "1 x Experimental Field Generator.",
+              "resistances": "Experimental Field Generator: Geo 70%.",
+              "requirements": "Clear: Defeat the Experimental Field Generator within 1m 50s.\nStar Challenge: Finish within 1m 15s.",
+              "notes": "",
+              "mechanics": "Experimental Field Generator: Gravity Reduction Field lets characters jump higher, and its stronger Geo attacks can be avoided by jumping. Hit it with 3 Pneuma-aligned attacks while the field is active to end the field.",
+              "stageEffects": ""
+            }
+          ]
+        },
+        "4": {
+          "keyRecommendations": [
+            {
+              "label": "Taunts"
+            }
+          ],
+          "notableCharacters": [
+            {
+              "name": "Amber",
+              "reason": "Elemental Skill: Baron Bunny taunts nearby enemies."
+            },
+            {
+              "name": "Lyney",
+              "reason": "Elemental Skill: Grin-Malkin Hat taunts nearby enemies."
+            },
+            {
+              "name": "Mona",
+              "reason": "Elemental Skill: the Phantom taunts nearby enemies.",
+              "ability": {
+                "name": "Mirror Reflection of Doom",
+                "icon": "Mona_Skill.png"
+              }
+            },
+            {
+              "name": "Itto",
+              "reason": "Elemental Skill: Ushi taunts nearby enemies.",
+              "ability": {
+                "name": "Masatsu Zetsugi: Akaushi Burst!",
+                "icon": "Itto_Skill.png"
+              }
+            }
+          ],
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "10208",
+                "10204",
+                "10202",
+                "10207"
+              ],
+              "enemies": "",
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Thunderhelm Lawachurl: Electro 50%.\nFrostarm Lawachurl: Cryo 50%.\nBlazing Axe Mitachurl: Physical 30%.\nCrackling Axe Mitachurl: Physical 30%.",
+              "requirements": "Clear: Defend the Ley Line Monolith through a ? countdown; each defeat removes ?s.\nStar Challenge: Keep the Monolith above 35% HP.\nActive enemies: ?",
+              "notes": "",
+              "mechanics": "Frostarm Lawachurl: Its Ward has 30U of Cryo gauge and grants 80% damage reduction while active. The Ward degrades over 1m 30s.\nThunderhelm Lawachurl: Its Ward has 18U of Electro gauge and degrades over 1m 30s.",
+              "stageEffects": ""
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "62701",
+                "113"
+              ],
+              "enemies": "",
+              "keyRecommendations": [
+                {
+                  "label": "Vaporize"
+                }
+              ],
+              "recommendedElements": [
+                "Hydro"
+              ],
+              "resistances": "Fluid Avatar of Lava: Pyro 70%.\nLarge Pyro Slime: Pyro Immune.",
+              "requirements": "Clear: Defend the Ley Line Monolith; defeat opponents to deplete a 3m 20s timer; each defeat removes ?s.\nStar Challenge: Keep the Monolith above 35% HP.\nActive enemies: ?",
+              "notes": "",
+              "mechanics": "Fluid Avatar of Lava: Maintains a constant Pyro status.",
+              "stageEffects": ""
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "62702",
+                "109",
+                "111",
+                "108",
+                "110"
+              ],
+              "enemies": "",
+              "keyRecommendations": [
+                {
+                  "label": "Hydro",
+                  "avoid": true
+                }
+              ],
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Large Cryo Slime: Cryo Immune.\nCryo Slime: Cryo Immune.\nLarge Hydro Slime: Hydro Immune.\nHydro Slime: Hydro Immune.",
+              "requirements": "Clear: Defend the Ley Line Monolith; defeat opponents to deplete a 4m timer; each defeat removes 3s.\nStar Challenge: Keep the Monolith above 35% HP.\nActive enemies: 5",
+              "notes": "",
+              "mechanics": "Eroding Avatar of Lava: Gains 1% Fury per 1U of Pyro gauge applied. At 20%, 40%, and 60% Fury, it takes True DMG equal to 11.25%, 9%, and 6.75% of its Max HP, respectively; reaching 100% Fury instantly defeats the normal version.\nLarge Cryo Slime: Its Ward has 8U of Cryo gauge and blocks incoming damage.",
+              "stageEffects": ""
+            }
+          ]
+        },
+        "5": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "511",
+                "510"
+              ],
+              "enemies": "",
+              "keyRecommendations": [
+                {
+                  "label": "Vaporize"
+                },
+                {
+                  "label": "Hydro",
+                  "avoid": true
+                }
+              ],
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Tainted Water-Spouting Phantasm: Hydro Immune.\nTainted Water-Splitting Phantasm: Hydro Immune.",
+              "requirements": "Clear: Defeat at least 3 opponents within 2m.\nStar Challenge: Defeat 5 opponents.\nActive enemies: 1.",
+              "notes": "",
+              "mechanics": "Tainted Water-Spouting Phantasm: Periodically enters Enraged State, using enhanced attacks and becoming Immune to Freeze. Being Frozen for over 8s also triggers the state.\nTainted Water-Splitting Phantasm: Periodically enters Enraged State, using enhanced attacks and becoming Immune to Freeze. Being Frozen for over 8s also triggers the state.",
+              "stageEffects": ""
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "20502",
+                "20402"
+              ],
+              "enemies": "Wave 1: 6 x Thundercraven Rifthound Whelp.\nWave 2: 6 x Thundercraven Rifthound Whelp.\nWave 3: 2 x Thundercraven Rifthound.",
+              "resistances": "Thundercraven Rifthound: all damage types 25%. Elemental Devourer: Electro -40%.\nThundercraven Rifthound Whelp: all damage types 20%. Elemental Devourer: Electro -10%.",
+              "requirements": "Clear: Defeat at least 8 opponents within 2m.\nStar Challenge: Defeat 14 opponents.",
+              "notes": "",
+              "mechanics": "Thundercraven Rifthound: All attacks apply Corrosion, which ticks for 0.5% of Max HP per second for 9.5s, ignores shields, DEF, and RES, and can defeat the active character; off-field characters stop losing HP below 15%. Electro DMG (excluding Electro-Charged) grants 20% Fury; at full Fury, it enters Elemental Devourer.\nThundercraven Rifthound Whelp: All attacks apply Corrosion, which ticks for 0.5% of Max HP per second for 9.5s, ignores shields, DEF, and RES, and can defeat the active character; off-field characters stop losing HP below 15%. Electro DMG (excluding Electro-Charged) grants 34% Fury; at full Fury, it enters Elemental Devourer, attacks more frequently.",
+              "stageEffects": ""
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "51002",
+                "51001",
+                "10203",
+                "10112",
+                "50801",
+                "50802",
+                "50803"
+              ],
+              "enemies": "Wave 1: 1 x Rock Shieldwall Mitachurl + 2 x Rock Shield Hilichurl Guard.\nWave 2: 1 x Rock Shieldwall Mitachurl + 2 x Rock Shield Hilichurl Guard.\nWave 3: 1 x Rock Shieldwall Mitachurl + 2 x Rock Shield Hilichurl Guard.\nWave 4: 1 x Kairagi: Dancing Thunder + 1 each Nobushi: Jintouban, Hitsukeban, and Kikouban.\nWave 5: 1 x Kairagi: Fiery Might + 1 each Nobushi: Jintouban, Hitsukeban, and Kikouban.\nAfter Wave 5, the five-wave sequence repeats.",
+              "battleType": "Elite Assault",
+              "resistances": "Kairagi: Dancing Thunder: Physical -20%.\nKairagi: Fiery Might: Physical -20%.\nNobushi: Jintouban: Physical -20%.\nNobushi: Hitsukeban: Physical -20%.\nNobushi: Kikouban: Physical -20%.\nRock Shieldwall Mitachurl: Physical 30%.",
+              "requirements": "Clear: Defeat at least 17 opponents within 2m.\nStar Challenge: Defeat 24 opponents.",
+              "notes": "",
+              "mechanics": "Kairagi: Fiery Might: If defeated while Kairagi: Dancing Thunder remains, the survivor heals 50% of its Max HP, gains a 30s Pyro infusion, and becomes Immune to Freeze and other immobilization effects.\nKairagi: Dancing Thunder: If defeated while Kairagi: Fiery Might remains, the survivor heals 50% of its Max HP, gains a 30s Electro infusion, and becomes Immune to Freeze and other immobilization effects.",
+              "stageEffects": "Attendants increase elite ATK and RES by 10% and restore 5% HP every 10s; these benefits end when no Attendants remain."
+            }
+          ]
+        },
+        "6": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Veteran Arithmetic Enhancer Mek",
+              "enemyIds": [
+                "40613"
+              ],
+              "enemies": "1 x Veteran Arithmetic Enhancer Mek.",
+              "keyRecommendations": [
+                {
+                  "label": "Blunt"
+                }
+              ],
+              "recommendedElements": [
+                "Geo"
+              ],
+              "resistances": "Veteran Arithmetic Enhancer Mek: Geo Ward active: all damage types 210%.",
+              "requirements": "Clear: Defeat the Veteran Arithmetic Enhancer Mek within 1m 40s.\nStar Challenge: Finish within 1m 5s.",
+              "notes": "",
+              "mechanics": "Veteran Arithmetic Enhancer Mek: Its Ward has 20U of Geo gauge and prevents Arkhe annihilation. Break the Ward, then hit the exposed core with Pneuma to shut down the Gravity Reduction Field.",
+              "stageEffects": ""
+            }
+          ]
+        },
+        "7": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "63001"
+              ],
+              "enemies": "1 x Radiant Antelope.",
+              "keyRecommendations": [
+                {
+                  "label": "Healing"
+                }
+              ],
+              "notableCharacters": [
+                {
+                  "name": "Barbara",
+                  "reason": "Elemental Burst heals the entire party."
+                },
+                {
+                  "name": "Sangonomiya Kokomi",
+                  "reason": "Elemental Burst lets her heal the party while attacking on-field."
+                },
+                {
+                  "name": "Sigewinne",
+                  "reason": "Elemental Skill heals the party; she restores her own HP separately."
+                },
+                {
+                  "name": "Noelle",
+                  "reason": "Her Elemental Skill lets her attacks heal the entire party."
+                }
+              ],
+              "resistances": "Radiant Antelope: Electro 50%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 15s.\nActive enemies: 1.",
+              "notes": "",
+              "mechanics": "Radiant Antelope: Radiant Cocoon first removes HP equal to 18% of Max HP plus 1,000 from every party member. While cocooned, the character loses 10% CRIT Rate, DMG Bonus, and Incoming Healing Bonus. Heal them to full HP to free them and grant +15% CRIT Rate and +50% DMG Bonus.",
+              "stageEffects": "",
+              "battleType": "Normal"
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "20302"
+              ],
+              "enemies": "Wave 1: 2 x Abyss Lector: Fathomless Flames (spawn together).",
+              "recommendedElements": [
+                "Hydro"
+              ],
+              "resistances": "Abyss Lector: Fathomless Flames: Pyro 70%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 35s.",
+              "notes": "",
+              "mechanics": "Brand: Some attacks apply a delayed Brand that, on expiry, drains each party member by 13.3% of the Lector's ATK plus 15% of that character's Max HP. Off-field characters cannot be reduced below 15% Max HP; Burst invulnerability protects only the on-field character from the delayed loss.\nPyro Ward: At 20% HP, the Lector gains a Ward with 72U of Pyro gauge; breaking it defeats the Lector. It summons a Darkfire Furnace protected by its own Ward with 6U of Pyro gauge; breaking that Ward destroys the Furnace, knocks the Lector back, and removes about 12U from the Lector's Ward.\nGrouping: Before either Lector reaches its Pyro Ward phase, move to one side of the arena to group them. Once its normal HP bar is depleted and the Ward phase begins, it can no longer be crowd-controlled.",
+              "stageEffects": "Survival Pressure continuously drains small amounts of HP from party members."
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "10205",
+                "21101",
+                "40101",
+                "40202",
+                "10203",
+                "21102"
+              ],
+              "enemies": "Wave 1: 1 x Stonehide Lawachurl + 2 x Rock Shieldwall Mitachurl.\nWave 2: 2 x Shatterstone Breacher Primus + 1 x Large Shatterstone Breacher Primus.\nWave 3: 1 x Ruin Guard + 2 x Ruin Destroyer.",
+              "keyRecommendations": [
+                {
+                  "label": "Blunt"
+                },
+                {
+                  "label": "Arkhe"
+                }
+              ],
+              "recommendedElements": [
+                "Geo"
+              ],
+              "resistances": "Stonehide Lawachurl: Physical 50%; Geo 70%.\nRuin Guard: Physical 70%.\nRuin Destroyer: Physical 30%.\nLarge Shatterstone Breacher Primus: Geo 50%.\nShatterstone Breacher Primus: Geo 30%.\nRock Shieldwall Mitachurl: Physical 30%.",
+              "requirements": "Clear: Defeat all 9 opponents.\nStar Challenge: Finish within 1m 25s.",
+              "notes": "",
+              "mechanics": "Stonehide Lawachurl: Its Ward with 20U of Geo gauge enters Stone Force, degrades over 1m 30s, and is most effectively damaged by blunt attacks or Poise DMG.\nRuin Guard: Hitting its exposed weak point twice with attacks dealing more than 80 Poise DMG paralyzes it; the duration is unconfirmed.\nRock Shieldwall Mitachurl: Its Ward with 20U of Geo gauge blocks frontal damage and is weakest to blunt attacks.\nLarge Shatterstone Breacher Primus: During Stressed State, its 6U Geo Ward is weakest to blunt attacks; one Arkhe hit instantly breaks it, paralyzing the Primus and exposing its core; the paralysis duration is unconfirmed.\nShatterstone Breacher Primus: During Stressed State, its 2U Geo Ward is weakest to blunt attacks; one Arkhe hit instantly breaks it, paralyzing the Primus and exposing its core; the paralysis duration is unconfirmed.",
+              "stageEffects": "",
+              "battleType": "Elite Assault"
+            }
+          ]
+        },
+        "8": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Radiant Moongecko",
+              "enemyIds": [
+                "63021"
+              ],
+              "enemies": "1 x Radiant Moongecko.",
+              "keyRecommendations": [
+                {
+                  "label": "Blunt"
+                },
+                {
+                  "label": "Healing"
+                }
+              ],
+              "recommendedElements": [
+                "Geo"
+              ],
+              "notableCharacters": [
+                {
+                  "name": "Barbara",
+                  "reason": "Elemental Burst heals the entire party."
+                },
+                {
+                  "name": "Sangonomiya Kokomi",
+                  "reason": "Elemental Burst lets her heal the party while attacking on-field."
+                },
+                {
+                  "name": "Sigewinne",
+                  "reason": "Elemental Skill heals the party; she restores her own HP separately."
+                },
+                {
+                  "name": "Noelle",
+                  "reason": "Her Elemental Skill lets her attacks heal the entire party."
+                },
+                {
+                  "name": "Linnea",
+                  "reason": "Elemental Burst heals the entire party, then continues healing the active character."
+                }
+              ],
+              "resistances": "Radiant Moongecko: Geo 70%.\nRadiant Cocoon: After an affected character is healed to full HP, the Moongecko loses 60% Geo RES, falling to 10% until Radiant Cocoon is applied again.",
+              "requirements": "Clear: Defeat the Radiant Moongecko within 2m.\nStar Challenge: Finish within 1m 20s.",
+              "notes": "",
+              "mechanics": "Radiant Cocoon: At the start of battle and after Voidstep Reverberation, the Moongecko drains each nearby character by 10% of Max HP plus 1,800 and applies Radiant Cocoon. Cocoon reduces CRIT Rate by 100%, DMG Bonus by 50%, and Incoming Healing Bonus by 40%. Heal an affected character to full HP to free them; this grants +15% CRIT Rate and +50% DMG Bonus for 15s, makes the Moongecko stumble for 1s.\nVoidstep Reverberation: The Moongecko creates a dome and a Moonstone Anchor with a 9-segment Ward (2.8U per segment); later segments cannot be depleted before the current one. Destroying the third and sixth segments removes 6% of the boss's Max HP each; breaking all nine removes 18% and paralyzes it for about 7s. If the Ward is not broken within 25s, the Anchor releases a wide-area Geo blast dealing 200% ATK.",
+              "stageEffects": ""
+            }
+          ]
+        },
+        "9": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "10401",
+                "10402",
+                "10106",
+                "10116",
+                "10301",
+                "10113",
+                "10303",
+                "10302",
+                "10105",
+                "10110",
+                "10109"
+              ],
+              "enemies": "",
+              "keyRecommendations": [
+                {
+                  "label": "Hydro",
+                  "avoid": true
+                }
+              ],
+              "bountyEnemyIds": [
+                "10401",
+                "10402"
+              ],
+              "resistances": "Hydro Hilichurl Rogue: Hydro 50%.\nHydro Samachurl: Hydro 50%.\nAnemo Hilichurl Rogue: Anemo 50%.\nAnemo Samachurl: Anemo 50%.\nDendro Samachurl: Dendro 50%.",
+              "requirements": "Clear: Defeat 3 Bounties within 1m 50s.\nStar Challenge: Finish within 1m 15s.\nActive enemies: 4.",
+              "notes": "",
+              "mechanics": "Hydro Samachurl: Its rain heals nearby allies by up to about 60% of their Max HP.\nHydro Hilichurl Rogue: During Bubble Cannon, hitting its Hydro Slime applies Hydro to the Rogue; defeating the Slime also knocks the Rogue down.\nAnemo Hilichurl Rogue: Hit its Anemo Slime while it floats to knock the Rogue down.",
+              "stageEffects": ""
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "62702",
+                "60101",
+                "60103"
+              ],
+              "enemies": "",
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Cryo Whopperflower: all damage types 35%; Cryo 75%. Paralyzed: Cryo 50%.\nElectro Whopperflower: all damage types 35%; Electro 75%. Paralyzed: Electro 50%.",
+              "requirements": "Clear: Defeat 2 Bounties within 2m.\nStar Challenge: Complete the main objective within 1m 20s.",
+              "notes": "",
+              "mechanics": "Eroding Avatar of Lava: Gains 1% Fury per 1U of Pyro gauge applied. At 20%, 40%, and 60% Fury, it takes True DMG equal to 11.25%, 9%, and 6.75% of its Max HP, respectively; reaching 100% Fury instantly defeats the normal version.\nCryo Whopperflower: Breaking its Ward during its charged attack interrupts it and paralyzes it for about 15s.\nElectro Whopperflower: Breaking its Ward during its charged attack interrupts it and paralyzes it for about 15s.",
+              "stageEffects": ""
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "40103",
+                "40101",
+                "40204",
+                "40202",
+                "40203",
+                "40201"
+              ],
+              "enemies": "",
+              "battleType": "Elite Assault",
+              "resistances": "Ruin Grader: Physical 70%.\nRuin Guard: Physical 70%.\nRuin Scout: Physical 50%.\nRuin Defender: Physical 50%.\nRuin Cruiser: Physical 30%.\nRuin Destroyer: Physical 30%.",
+              "requirements": "Clear: Defeat 3 Bounties within 1m 40s.\nStar Challenge: Complete the main objective within 1m 5s.",
+              "notes": "",
+              "mechanics": "Ruin Grader: Hitting an exposed leg or eye weak point interrupts its current attack. Hitting a weak point twice disables it for about 20s; disabling both weak points fully paralyzes the Grader until one system recovers.\nRuin Defender: Its frontal Ward cannot be broken. Its core is briefly exposed as it raises the Ward; afterward, attack from behind or use AoE damage to hit it.",
+              "stageEffects": "Thrilling Duel increases DMG by 40% inside an elite opponent's Duel Zone and deals damage every 2s outside it."
+            }
+          ]
+        },
+        "10": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Gluttonous Yumkasaur Mountain King",
+              "enemyIds": [
+                "62203"
+              ],
+              "enemies": "1 x Gluttonous Yumkasaur Mountain King.",
+              "keyRecommendations": [
+                {
+                  "label": "Vaporize"
+                }
+              ],
+              "recommendedElements": [
+                "Pyro",
+                "Hydro"
+              ],
+              "resistances": "Gluttonous Yumkasaur Mountain King: Dendro 70%.",
+              "requirements": "Clear: Defeat the boss within 1m 50s.\nStar Challenge: Defeat all opponents within 1m 15s.",
+              "notes": "",
+              "mechanics": "Flamegranates: The boss spits three Flamegranates. Hitting a fruit with Pyro as it appears makes it explode, dealing Pyro DMG to the boss and some DMG to nearby characters. If the boss has Hydro applied, the explosion can trigger Vaporize. Hitting a fruit with Pyro just before the boss eats it instead deals True Pyro DMG equal to 5% of the boss's Max HP. Igniting all three during the triple spit paralyzes it for longer (duration unconfirmed); if fewer than two are ignited, it performs the empowered opening attack.\nSpin Attack: Standing behind the boss makes it turn to face you, which can delay its spin attack.",
+              "stageEffects": ""
+            }
+          ]
+        }
+      },
+      "Lunar": {
+        "1": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "40662",
+                "40651",
+                "40654"
+              ],
+              "enemies": "Wave 1: 5 x Recon Log Mek - Pneuma.\nWave 2: 1 x Construction Specialist Mek - Pneuma + 3 x Geological Survey Mek - Pneuma.",
+              "resistances": "",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 5s.",
+              "notes": "",
+              "mechanics": "Construction Specialist Mek - Pneuma: Is Pneuma-aligned; two Ousia Arkhe hits disrupt its attacks.\nRecon Log Mek - Pneuma: Is Pneuma-aligned; one Ousia Arkhe hit disrupts its attacks.\nGeological Survey Mek - Pneuma: Is Pneuma-aligned; one Ousia Arkhe hit disrupts its attacks.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "901"
+              ],
+              "enemies": "Wave 1: 2 x Icebound Reflection.",
+              "keyRecommendations": [
+                {
+                  "label": "Stellar Glimmer",
+                  "icon": "stellarGlimmer"
+                }
+              ],
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Icebound Reflection: Innate Cryo: Cryo Immune.\nIcebound Reflection: After Stellar Glimmer: Cryo 30%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 25s.\nActive enemies: 2.",
+              "notes": "",
+              "mechanics": "Icebound Reflection: Stellar Glimmer removes its innate Cryo status.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "40202",
+                "40102",
+                "40301"
+              ],
+              "enemies": "Wave 1: 2 x Ruin Destroyer.\nWave 2: 1 x Ruin Hunter.\nWave 3: 1 x Ruin Drake: Skywatch.",
+              "battleType": "Elite Assault",
+              "resistances": "Ruin Destroyer: Physical 30%.\nRuin Hunter: Physical 70%.\nRuin Drake: Skywatch: Physical 70%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 20s.",
+              "notes": "",
+              "mechanics": "Ruin Destroyer: Hitting its exposed weak point twice paralyzes it for roughly 15s.\nRuin Hunter: While airborne, hit its exposed core with a single attack dealing at least 80 Poise DMG to knock it down and paralyze it; the duration is unconfirmed.\nRuin Drake: Skywatch: Hitting its head during Energy Surge, its chest during Missile Barrage, or both wing weak points paralyzes it; the duration is unconfirmed. Absorbing an element grants 40% RES to that element until it is paralyzed.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters.\nPerformance Restricted Zone deals True DMG for every 2s a character remains in a moving danger zone."
+            }
+          ]
+        },
+        "2": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "511",
+                "61402"
+              ],
+              "enemies": "Wave 1: 1 x Tainted Water-Spouting Phantasm.\nWave 2: 3 x Praetorian Golem.",
+              "keyRecommendations": [
+                {
+                  "label": "Blunt"
+                },
+                {
+                  "label": "Hydro",
+                  "avoid": true
+                }
+              ],
+              "recommendedElements": [
+                "Pyro",
+                "Geo"
+              ],
+              "resistances": "Tainted Water-Spouting Phantasm: Hydro Immune.\nPraetorian Golem: Geo Ward active: all damage types 60%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 15s.",
+              "notes": "",
+              "mechanics": "Praetorian Golem: Its Ward has 12U of Geo gauge. Breaking it paralyzes the Golem for about 8 seconds.\nTainted Water-Spouting Phantasm: After being Frozen for over 8 seconds, it enters Enraged State and becomes Immune to Freeze for that state.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "62701"
+              ],
+              "enemies": "2 x Fluid Avatar of Lava.",
+              "keyRecommendations": [
+                {
+                  "label": "Vaporize"
+                },
+                {
+                  "label": "Pyro",
+                  "avoid": true
+                }
+              ],
+              "recommendedElements": [
+                "Hydro"
+              ],
+              "resistances": "Fluid Avatar of Lava: Pyro 70%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 5s.",
+              "notes": "",
+              "mechanics": "Fluid Avatar of Lava: Always has Pyro status, making it a consistent target for reactions such as Vaporize.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "10204",
+                "10402",
+                "10401"
+              ],
+              "enemies": "Wave 1: 1 x Hydro Hilichurl Rogue + 1 x Anemo Hilichurl Rogue.\nWave 2: 1 x Frostarm Lawachurl.",
+              "battleType": "Elite Assault",
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Frostarm Lawachurl: Cryo 50%.\nHydro Hilichurl Rogue: Hydro 50%.\nAnemo Hilichurl Rogue: Anemo 50%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 15s.",
+              "notes": "",
+              "mechanics": "Frostarm Lawachurl: Its Ward has 30U of Cryo gauge, enters Frost Force, and grants 80% damage reduction while active. The Ward also degrades over 1m 30s.\nHydro Hilichurl Rogue: During Bubble Cannon, hitting its Hydro Slime applies Hydro to the Rogue; defeating the Slime also knocks the Rogue down.\nAnemo Hilichurl Rogue: Hit its Anemo Slime while it floats to knock the Rogue down.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+            }
+          ]
+        },
+        "3": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Experimental Field Generator",
+              "enemyIds": [
+                "40801"
+              ],
+              "enemies": "1 x Experimental Field Generator.",
+              "resistances": "Experimental Field Generator: Geo 70%.",
+              "requirements": "Clear: Defeat the Experimental Field Generator within 1m 50s.\nStar Challenge: Finish within 1m 15s.",
+              "notes": "",
+              "mechanics": "Experimental Field Generator: Gravity Reduction Field lets characters jump higher, and its stronger Geo attacks can be avoided by jumping. Hit it with 3 Pneuma-aligned attacks while the field is active to end the field.",
+              "stageEffects": ""
+            }
+          ]
+        },
+        "4": {
+          "keyRecommendations": [
+            {
+              "label": "Taunts"
+            }
+          ],
+          "notableCharacters": [
+            {
+              "name": "Amber",
+              "reason": "Elemental Skill: Baron Bunny taunts nearby enemies."
+            },
+            {
+              "name": "Lyney",
+              "reason": "Elemental Skill: Grin-Malkin Hat taunts nearby enemies."
+            },
+            {
+              "name": "Mona",
+              "reason": "Elemental Skill: the Phantom taunts nearby enemies.",
+              "ability": {
+                "name": "Mirror Reflection of Doom",
+                "icon": "Mona_Skill.png"
+              }
+            },
+            {
+              "name": "Itto",
+              "reason": "Elemental Skill: Ushi taunts nearby enemies.",
+              "ability": {
+                "name": "Masatsu Zetsugi: Akaushi Burst!",
+                "icon": "Itto_Skill.png"
+              }
+            }
+          ],
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "10208",
+                "10204",
+                "10202",
+                "10207"
+              ],
+              "enemies": "",
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Thunderhelm Lawachurl: Electro 50%.\nFrostarm Lawachurl: Cryo 50%.\nBlazing Axe Mitachurl: Physical 30%.\nCrackling Axe Mitachurl: Physical 30%.",
+              "requirements": "Clear: Defend the Ley Line Monolith through a ? countdown; each defeat removes ?s.\nStar Challenge: Keep the Monolith above 35% HP.\nActive enemies: ?",
+              "notes": "",
+              "mechanics": "Frostarm Lawachurl: Its Ward has 30U of Cryo gauge and grants 80% damage reduction while active. The Ward degrades over 1m 30s.\nThunderhelm Lawachurl: Its Ward has 18U of Electro gauge and degrades over 1m 30s.",
+              "stageEffects": ""
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "62701",
+                "113"
+              ],
+              "enemies": "",
+              "keyRecommendations": [
+                {
+                  "label": "Vaporize"
+                }
+              ],
+              "recommendedElements": [
+                "Hydro"
+              ],
+              "resistances": "Fluid Avatar of Lava: Pyro 70%.\nLarge Pyro Slime: Pyro Immune.",
+              "requirements": "Clear: Defend the Ley Line Monolith; defeat opponents to deplete a 3m 20s timer; each defeat removes ?s.\nStar Challenge: Keep the Monolith above 35% HP.\nActive enemies: ?",
+              "notes": "",
+              "mechanics": "Fluid Avatar of Lava: Maintains a constant Pyro status.",
+              "stageEffects": ""
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "62702",
+                "109",
+                "111",
+                "108",
+                "110"
+              ],
+              "enemies": "",
+              "keyRecommendations": [
+                {
+                  "label": "Hydro",
+                  "avoid": true
+                }
+              ],
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Large Cryo Slime: Cryo Immune.\nCryo Slime: Cryo Immune.\nLarge Hydro Slime: Hydro Immune.\nHydro Slime: Hydro Immune.",
+              "requirements": "Clear: Defend the Ley Line Monolith; defeat opponents to deplete a 4m timer; each defeat removes 3s.\nStar Challenge: Keep the Monolith above 35% HP.\nActive enemies: 5",
+              "notes": "",
+              "mechanics": "Eroding Avatar of Lava: Gains 1% Fury per 1U of Pyro gauge applied. At 20%, 40%, and 60% Fury, it takes True DMG equal to 11.25%, 9%, and 6.75% of its Max HP, respectively; reaching 100% Fury instantly defeats the normal version.\nLarge Cryo Slime: Its Ward has 8U of Cryo gauge and blocks incoming damage.",
+              "stageEffects": ""
+            }
+          ]
+        },
+        "5": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "511",
+                "510"
+              ],
+              "enemies": "",
+              "keyRecommendations": [
+                {
+                  "label": "Vaporize"
+                },
+                {
+                  "label": "Hydro",
+                  "avoid": true
+                }
+              ],
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Tainted Water-Spouting Phantasm: Hydro Immune.\nTainted Water-Splitting Phantasm: Hydro Immune.",
+              "requirements": "Clear: Defeat at least 3 opponents within 2m.\nStar Challenge: Defeat 5 opponents.\nActive enemies: 1.",
+              "notes": "",
+              "mechanics": "Tainted Water-Spouting Phantasm: Periodically enters Enraged State, using enhanced attacks and becoming Immune to Freeze. Being Frozen for over 8s also triggers the state.\nTainted Water-Splitting Phantasm: Periodically enters Enraged State, using enhanced attacks and becoming Immune to Freeze. Being Frozen for over 8s also triggers the state.",
+              "stageEffects": ""
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "20502",
+                "20402"
+              ],
+              "enemies": "Wave 1: 6 x Thundercraven Rifthound Whelp.\nWave 2: 6 x Thundercraven Rifthound Whelp.\nWave 3: 2 x Thundercraven Rifthound.",
+              "resistances": "Thundercraven Rifthound: all damage types 25%. Elemental Devourer: Electro -40%.\nThundercraven Rifthound Whelp: all damage types 20%. Elemental Devourer: Electro -10%.",
+              "requirements": "Clear: Defeat at least 8 opponents within 2m.\nStar Challenge: Defeat 14 opponents.",
+              "notes": "",
+              "mechanics": "Thundercraven Rifthound: All attacks apply Corrosion, which ticks for 0.5% of Max HP per second for 9.5s, ignores shields, DEF, and RES, and can defeat the active character; off-field characters stop losing HP below 15%. Electro DMG (excluding Electro-Charged) grants 20% Fury; at full Fury, it enters Elemental Devourer.\nThundercraven Rifthound Whelp: All attacks apply Corrosion, which ticks for 0.5% of Max HP per second for 9.5s, ignores shields, DEF, and RES, and can defeat the active character; off-field characters stop losing HP below 15%. Electro DMG (excluding Electro-Charged) grants 34% Fury; at full Fury, it enters Elemental Devourer, attacks more frequently.",
+              "stageEffects": ""
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "51002",
+                "51001",
+                "10203",
+                "10112",
+                "50801",
+                "50802",
+                "50803"
+              ],
+              "enemies": "Wave 1: 1 x Rock Shieldwall Mitachurl + 2 x Rock Shield Hilichurl Guard.\nWave 2: 1 x Rock Shieldwall Mitachurl + 2 x Rock Shield Hilichurl Guard.\nWave 3: 1 x Rock Shieldwall Mitachurl + 2 x Rock Shield Hilichurl Guard.\nWave 4: 1 x Kairagi: Dancing Thunder + 1 each Nobushi: Jintouban, Hitsukeban, and Kikouban.\nWave 5: 1 x Kairagi: Fiery Might + 1 each Nobushi: Jintouban, Hitsukeban, and Kikouban.\nAfter Wave 5, the five-wave sequence repeats.",
+              "battleType": "Elite Assault",
+              "resistances": "Kairagi: Dancing Thunder: Physical -20%.\nKairagi: Fiery Might: Physical -20%.\nNobushi: Jintouban: Physical -20%.\nNobushi: Hitsukeban: Physical -20%.\nNobushi: Kikouban: Physical -20%.\nRock Shieldwall Mitachurl: Physical 30%.",
+              "requirements": "Clear: Defeat at least 17 opponents within 2m.\nStar Challenge: Defeat 24 opponents.",
+              "notes": "",
+              "mechanics": "Kairagi: Fiery Might: If defeated while Kairagi: Dancing Thunder remains, the survivor heals 50% of its Max HP, gains a 30s Pyro infusion, and becomes Immune to Freeze and other immobilization effects.\nKairagi: Dancing Thunder: If defeated while Kairagi: Fiery Might remains, the survivor heals 50% of its Max HP, gains a 30s Electro infusion, and becomes Immune to Freeze and other immobilization effects.",
+              "stageEffects": "Attendants increase elite ATK and RES by 10% and restore 5% HP every 10s; these benefits end when no Attendants remain."
+            }
+          ]
+        },
+        "6": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Veteran Arithmetic Enhancer Mek",
+              "enemyIds": [
+                "40613"
+              ],
+              "enemies": "1 x Veteran Arithmetic Enhancer Mek.",
+              "keyRecommendations": [
+                {
+                  "label": "Blunt"
+                }
+              ],
+              "recommendedElements": [
+                "Geo"
+              ],
+              "resistances": "Veteran Arithmetic Enhancer Mek: Geo Ward active: all damage types 210%.",
+              "requirements": "Clear: Defeat the Veteran Arithmetic Enhancer Mek within 1m 40s.\nStar Challenge: Finish within 1m 5s.",
+              "notes": "",
+              "mechanics": "Veteran Arithmetic Enhancer Mek: Its Ward has 20U of Geo gauge and prevents Arkhe annihilation. Break the Ward, then hit the exposed core with Pneuma to shut down the Gravity Reduction Field.",
+              "stageEffects": ""
+            }
+          ]
+        },
+        "7": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "63001"
+              ],
+              "enemies": "1 x Radiant Antelope.",
+              "keyRecommendations": [
+                {
+                  "label": "Healing"
+                }
+              ],
+              "notableCharacters": [
+                {
+                  "name": "Barbara",
+                  "reason": "Elemental Burst heals the entire party."
+                },
+                {
+                  "name": "Sangonomiya Kokomi",
+                  "reason": "Elemental Burst lets her heal the party while attacking on-field."
+                },
+                {
+                  "name": "Sigewinne",
+                  "reason": "Elemental Skill heals the party; she restores her own HP separately."
+                },
+                {
+                  "name": "Noelle",
+                  "reason": "Her Elemental Skill lets her attacks heal the entire party."
+                }
+              ],
+              "resistances": "Radiant Antelope: Electro 50%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 15s.\nActive enemies: 1.",
+              "notes": "",
+              "mechanics": "Radiant Antelope: Radiant Cocoon first removes HP equal to 18% of Max HP plus 1,000 from every party member. While cocooned, the character loses 10% CRIT Rate, DMG Bonus, and Incoming Healing Bonus. Heal them to full HP to free them and grant +15% CRIT Rate and +50% DMG Bonus.",
+              "stageEffects": "",
+              "battleType": "Normal"
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "20302"
+              ],
+              "enemies": "Wave 1: 2 x Abyss Lector: Fathomless Flames (spawn together).",
+              "recommendedElements": [
+                "Hydro"
+              ],
+              "resistances": "Abyss Lector: Fathomless Flames: Pyro 70%.",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 35s.",
+              "notes": "",
+              "mechanics": "Brand: Some attacks apply a delayed Brand that, on expiry, drains each party member by 13.3% of the Lector's ATK plus 15% of that character's Max HP. Off-field characters cannot be reduced below 15% Max HP; Burst invulnerability protects only the on-field character from the delayed loss.\nPyro Ward: At 20% HP, the Lector gains a Ward with 72U of Pyro gauge; breaking it defeats the Lector. It summons a Darkfire Furnace protected by its own Ward with 6U of Pyro gauge; breaking that Ward destroys the Furnace, knocks the Lector back, and removes about 12U from the Lector's Ward.\nGrouping: Before either Lector reaches its Pyro Ward phase, move to one side of the arena to group them. Once its normal HP bar is depleted and the Ward phase begins, it can no longer be crowd-controlled.",
+              "stageEffects": "Survival Pressure continuously drains small amounts of HP from party members."
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "10205",
+                "21101",
+                "40101",
+                "40202",
+                "10203",
+                "21102"
+              ],
+              "enemies": "Wave 1: 1 x Stonehide Lawachurl + 2 x Rock Shieldwall Mitachurl.\nWave 2: 2 x Shatterstone Breacher Primus + 1 x Large Shatterstone Breacher Primus.\nWave 3: 1 x Ruin Guard + 2 x Ruin Destroyer.",
+              "keyRecommendations": [
+                {
+                  "label": "Blunt"
+                },
+                {
+                  "label": "Arkhe"
+                }
+              ],
+              "recommendedElements": [
+                "Geo"
+              ],
+              "resistances": "Stonehide Lawachurl: Physical 50%; Geo 70%.\nRuin Guard: Physical 70%.\nRuin Destroyer: Physical 30%.\nLarge Shatterstone Breacher Primus: Geo 50%.\nShatterstone Breacher Primus: Geo 30%.\nRock Shieldwall Mitachurl: Physical 30%.",
+              "requirements": "Clear: Defeat all 9 opponents.\nStar Challenge: Finish within 1m 25s.",
+              "notes": "",
+              "mechanics": "Stonehide Lawachurl: Its Ward with 20U of Geo gauge enters Stone Force, degrades over 1m 30s, and is most effectively damaged by blunt attacks or Poise DMG.\nRuin Guard: Hitting its exposed weak point twice with attacks dealing more than 80 Poise DMG paralyzes it; the duration is unconfirmed.\nRock Shieldwall Mitachurl: Its Ward with 20U of Geo gauge blocks frontal damage and is weakest to blunt attacks.\nLarge Shatterstone Breacher Primus: During Stressed State, its 6U Geo Ward is weakest to blunt attacks; one Arkhe hit instantly breaks it, paralyzing the Primus and exposing its core; the paralysis duration is unconfirmed.\nShatterstone Breacher Primus: During Stressed State, its 2U Geo Ward is weakest to blunt attacks; one Arkhe hit instantly breaks it, paralyzing the Primus and exposing its core; the paralysis duration is unconfirmed.",
+              "stageEffects": "",
+              "battleType": "Elite Assault"
+            }
+          ]
+        },
+        "8": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Radiant Moongecko",
+              "enemyIds": [
+                "63021"
+              ],
+              "enemies": "1 x Radiant Moongecko.",
+              "keyRecommendations": [
+                {
+                  "label": "Blunt"
+                },
+                {
+                  "label": "Healing"
+                }
+              ],
+              "recommendedElements": [
+                "Geo"
+              ],
+              "notableCharacters": [
+                {
+                  "name": "Barbara",
+                  "reason": "Elemental Burst heals the entire party."
+                },
+                {
+                  "name": "Sangonomiya Kokomi",
+                  "reason": "Elemental Burst lets her heal the party while attacking on-field."
+                },
+                {
+                  "name": "Sigewinne",
+                  "reason": "Elemental Skill heals the party; she restores her own HP separately."
+                },
+                {
+                  "name": "Noelle",
+                  "reason": "Her Elemental Skill lets her attacks heal the entire party."
+                },
+                {
+                  "name": "Linnea",
+                  "reason": "Elemental Burst heals the entire party, then continues healing the active character."
+                }
+              ],
+              "resistances": "Radiant Moongecko: Geo 70%.\nRadiant Cocoon: After an affected character is healed to full HP, the Moongecko loses 60% Geo RES, falling to 10% until Radiant Cocoon is applied again.",
+              "requirements": "Clear: Defeat the Radiant Moongecko within 2m.\nStar Challenge: Finish within 1m 20s.",
+              "notes": "",
+              "mechanics": "Radiant Cocoon: At the start of battle and after Voidstep Reverberation, the Moongecko drains each nearby character by 10% of Max HP plus 1,800 and applies Radiant Cocoon. Cocoon reduces CRIT Rate by 100%, DMG Bonus by 50%, and Incoming Healing Bonus by 40%. Heal an affected character to full HP to free them; this grants +15% CRIT Rate and +50% DMG Bonus for 15s, makes the Moongecko stumble for 1s.\nVoidstep Reverberation: The Moongecko creates a dome and a Moonstone Anchor with a 9-segment Ward (2.8U per segment); later segments cannot be depleted before the current one. Destroying the third and sixth segments removes 6% of the boss's Max HP each; breaking all nine removes 18% and paralyzes it for about 7s. If the Ward is not broken within 25s, the Anchor releases a wide-area Geo blast dealing 200% ATK.",
+              "stageEffects": ""
+            }
+          ]
+        },
+        "9": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Enemy lineup 1",
+              "enemyIds": [
+                "10401",
+                "10402",
+                "10106",
+                "10116",
+                "10301",
+                "10113",
+                "10303",
+                "10302",
+                "10105",
+                "10110",
+                "10109"
+              ],
+              "enemies": "",
+              "keyRecommendations": [
+                {
+                  "label": "Hydro",
+                  "avoid": true
+                }
+              ],
+              "bountyEnemyIds": [
+                "10401",
+                "10402"
+              ],
+              "resistances": "Hydro Hilichurl Rogue: Hydro 50%.\nHydro Samachurl: Hydro 50%.\nAnemo Hilichurl Rogue: Anemo 50%.\nAnemo Samachurl: Anemo 50%.\nDendro Samachurl: Dendro 50%.",
+              "requirements": "Clear: Defeat 3 Bounties within 1m 50s.\nStar Challenge: Finish within 1m 15s.\nActive enemies: 4.",
+              "notes": "",
+              "mechanics": "Hydro Samachurl: Its rain heals nearby allies by up to about 60% of their Max HP.\nHydro Hilichurl Rogue: During Bubble Cannon, hitting its Hydro Slime applies Hydro to the Rogue; defeating the Slime also knocks the Rogue down.\nAnemo Hilichurl Rogue: Hit its Anemo Slime while it floats to knock the Rogue down.",
+              "stageEffects": ""
+            },
+            {
+              "name": "Enemy lineup 2",
+              "enemyIds": [
+                "62702",
+                "60101",
+                "60103"
+              ],
+              "enemies": "",
+              "recommendedElements": [
+                "Pyro"
+              ],
+              "resistances": "Cryo Whopperflower: all damage types 35%; Cryo 75%. Paralyzed: Cryo 50%.\nElectro Whopperflower: all damage types 35%; Electro 75%. Paralyzed: Electro 50%.",
+              "requirements": "Clear: Defeat 2 Bounties within 2m.\nStar Challenge: Complete the main objective within 1m 20s.",
+              "notes": "",
+              "mechanics": "Eroding Avatar of Lava: Gains 1% Fury per 1U of Pyro gauge applied. At 20%, 40%, and 60% Fury, it takes True DMG equal to 11.25%, 9%, and 6.75% of its Max HP, respectively; reaching 100% Fury instantly defeats the normal version.\nCryo Whopperflower: Breaking its Ward during its charged attack interrupts it and paralyzes it for about 15s.\nElectro Whopperflower: Breaking its Ward during its charged attack interrupts it and paralyzes it for about 15s.",
+              "stageEffects": ""
+            },
+            {
+              "name": "Enemy lineup 3",
+              "enemyIds": [
+                "40103",
+                "40101",
+                "40204",
+                "40202",
+                "40203",
+                "40201"
+              ],
+              "enemies": "",
+              "battleType": "Elite Assault",
+              "resistances": "Ruin Grader: Physical 70%.\nRuin Guard: Physical 70%.\nRuin Scout: Physical 50%.\nRuin Defender: Physical 50%.\nRuin Cruiser: Physical 30%.\nRuin Destroyer: Physical 30%.",
+              "requirements": "Clear: Defeat 3 Bounties within 1m 40s.\nStar Challenge: Complete the main objective within 1m 5s.",
+              "notes": "",
+              "mechanics": "Ruin Grader: Hitting an exposed leg or eye weak point interrupts its current attack. Hitting a weak point twice disables it for about 20s; disabling both weak points fully paralyzes the Grader until one system recovers.\nRuin Defender: Its frontal Ward cannot be broken. Its core is briefly exposed as it raises the Ward; afterward, attack from behind or use AoE damage to hit it.",
+              "stageEffects": "Thrilling Duel increases DMG by 40% inside an elite opponent's Duel Zone and deals damage every 2s outside it."
+            }
+          ]
+        },
+        "10": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Gluttonous Yumkasaur Mountain King",
+              "enemyIds": [
+                "62203"
+              ],
+              "enemies": "1 x Gluttonous Yumkasaur Mountain King.",
+              "keyRecommendations": [
+                {
+                  "label": "Vaporize"
+                }
+              ],
+              "recommendedElements": [
+                "Pyro",
+                "Hydro"
+              ],
+              "resistances": "Gluttonous Yumkasaur Mountain King: Dendro 70%.",
+              "requirements": "Clear: Defeat the boss within 1m 50s.\nStar Challenge: Defeat all opponents within 1m 15s.",
+              "notes": "",
+              "mechanics": "Flamegranates: The boss spits three Flamegranates. Hitting a fruit with Pyro as it appears makes it explode, dealing Pyro DMG to the boss and some DMG to nearby characters. If the boss has Hydro applied, the explosion can trigger Vaporize. Hitting a fruit with Pyro just before the boss eats it instead deals True Pyro DMG equal to 5% of the boss's Max HP. Igniting all three during the triple spit paralyzes it for longer (duration unconfirmed); if fewer than two are ignited, it performs the empowered opening attack.\nSpin Attack: Standing behind the boss makes it turn to face you, which can delay its spin attack.",
+              "stageEffects": ""
+            }
+          ]
+        },
+        "11": {
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Arcana Challenge I · Survival",
+              "enemyIds": [
+                "20701",
+                "20702",
+                "20703"
+              ],
+              "enemies": "",
+              "keyRecommendations": [
+                {
+                  "label": "Healing"
+                },
+                {
+                  "label": "Shielding",
+                  "avoid": true
+                }
+              ],
+              "notableCharacters": [
+                {
+                  "name": "Barbara",
+                  "reason": "Elemental Burst heals the entire party."
+                },
+                {
+                  "name": "Sangonomiya Kokomi",
+                  "reason": "Elemental Burst lets her heal the party while attacking on-field."
+                },
+                {
+                  "name": "Sigewinne",
+                  "reason": "Elemental Skill heals the party; she restores her own HP separately."
+                }
+              ],
+              "resistances": "Shadowy Husk: Standard Bearer: Physical 30%; Pyro 30%.\nShadowy Husk: Line Breaker: Physical 30%; Hydro 30%.\nShadowy Husk: Defender: Physical 30%; Cryo 30%.",
+              "requirements": "Clear: Keep fighting until the 6m countdown ends with at least one character standing; each defeat removes 15s.\nStar Challenge: Defeat 18 opponents.\nActive enemies: 3",
+              "notes": "",
+              "mechanics": "Shadowy Husk: Standard Bearer: If one of its attacks is fully absorbed by a character's shield without breaking it, sacrifices 15% of its current HP to create a Ward with 6U of Pyro gauge on itself and nearby Shadowy Husks. The Ward blocks incoming damage, degrades over 15s, and can be damaged by Elemental Reactions; another qualifying hit while it is active resets its durability.\nShadowy Husk: Line Breaker: If one of its attacks is fully absorbed by a character's shield without breaking it, sacrifices 15% of its current HP and creates healing energy that heals it and nearby Husks over 10s, up to 10% of its Max HP.\nShadowy Husk: Defender: If one of its attacks is fully absorbed by a character's shield without breaking it, sacrifices 15% of its current HP, raises a frontal guard, and gains +15% ATK for 30s. The ATK increase stacks up to 5 times and refreshes when triggered again.",
+              "stageEffects": "Concealed Corruption: All party members continuously lose small amounts of HP once the challenge begins."
+            }
+          ]
+        },
+        "12": {
+          "level": 100,
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Arcana Challenge II · Survival",
+              "enemyIds": [
+                "61002",
+                "61004",
+                "61001",
+                "61003"
+              ],
+              "enemies": "",
+              "keyRecommendations": [
+                {
+                  "label": "Healing"
+                },
+                {
+                  "label": "Shielding"
+                }
+              ],
+              "resistances": "Consecrated Fanged Beast: all damage types 40%; Dendro 70%.\nConsecrated Scorpion: all damage types 40%; Electro 70%.\nConsecrated Horned Crocodile: all damage types 40%; Hydro 70%.\nConsecrated Red Vulture: all damage types 40%; Pyro 70%.",
+              "requirements": "Clear: survive the 6m initial countdown with at least one character standing; each defeat removes 30s.\nStar Challenge: defeat 10 opponents.\nActive enemies: 1.",
+              "notes": "",
+              "mechanics": "Freeze: All four Consecrated Beasts have 50% Freeze RES (crowd control).",
+              "stageEffects": "Unavoidable Geo bursts periodically damage the active character. Bring healing or shielding to survive this damage."
+            }
+          ]
+        }
+      }
+    }
+  },
+  "recordedAt": "2026-12-01T05:06:22.509Z"
+}
