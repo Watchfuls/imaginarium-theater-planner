@@ -2026,7 +2026,7 @@
                 "10402"
               ],
               "resistances": "Hydro Hilichurl Rogue: Hydro 50%.\nHydro Samachurl: Hydro 50%.\nAnemo Hilichurl Rogue: Anemo 50%.\nAnemo Samachurl: Anemo 50%.\nDendro Samachurl: Dendro 50%.",
-              "requirements": "",
+              "requirements": "Clear: Defeat 3 Bounties within 1m 50s.\nStar Challenge: Finish within 1m 15s.\nActive enemies: 4.",
               "notes": "",
               "mechanics": "Hydro Samachurl: Its rain heals nearby allies by up to about 60% of their Max HP.\nHydro Hilichurl Rogue: During Bubble Cannon, hitting its Hydro Slime applies Hydro to the Rogue; defeating the Slime also knocks the Rogue down.\nAnemo Hilichurl Rogue: Hit its Anemo Slime while it floats to knock the Rogue down.",
               "stageEffects": ""
