@@ -2162,7 +2162,7 @@
                 }
               ],
               "resistances": "Shadowy Husk: Standard Bearer: Physical 30%; Pyro 30%.\nShadowy Husk: Line Breaker: Physical 30%; Hydro 30%.\nShadowy Husk: Defender: Physical 30%; Cryo 30%.",
-              "requirements": "Clear: Keep fighting until the 6m countdown ends with at least one character standing; each defeat removes 15s.\nStar Challenge: Defeat 18 opponents.\nActive enemies: ?",
+              "requirements": "Clear: Keep fighting until the 6m countdown ends with at least one character standing; each defeat removes 15s.\nStar Challenge: Defeat 18 opponents.\nActive enemies: 3",
               "notes": "",
               "mechanics": "Shadowy Husk: Standard Bearer: If one of its attacks is fully absorbed by a character's shield without breaking it, sacrifices 15% of its current HP to create a Ward with 6U of Pyro gauge on itself and nearby Shadowy Husks. The Ward blocks incoming damage, degrades over 15s, and can be damaged by Elemental Reactions; another qualifying hit while it is active resets its durability.\nShadowy Husk: Line Breaker: If one of its attacks is fully absorbed by a character's shield without breaking it, sacrifices 15% of its current HP and creates healing energy that heals it and nearby Husks over 10s, up to 10% of its Max HP.\nShadowy Husk: Defender: If one of its attacks is fully absorbed by a character's shield without breaking it, sacrifices 15% of its current HP, raises a frontal guard, and gains +15% ATK for 30s. The ATK increase stacks up to 5 times and refreshes when triggered again.",
               "stageEffects": "Concealed Corruption: All party members continuously lose small amounts of HP once the challenge begins."
