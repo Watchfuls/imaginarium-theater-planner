@@ -1962,7 +1962,7 @@
                 }
               ],
               "resistances": "Radiant Moongecko: Geo 70%.\nRadiant Cocoon: After an affected character is healed to full HP, the Moongecko loses 60% Geo RES, falling to 10% until Radiant Cocoon is applied again.",
-              "requirements": "Clear: Defeat the Radiant Moongecko within 2m.",
+              "requirements": "Clear: Defeat the Radiant Moongecko within 2m.\nStar Challenge: Finish within 1m 20s.",
               "notes": "",
               "mechanics": "Radiant Cocoon: At the start of battle and after Voidstep Reverberation, the Moongecko drains each nearby character by 10% of Max HP plus 1,800 and applies Radiant Cocoon. Cocoon reduces CRIT Rate by 100%, DMG Bonus by 50%, and Incoming Healing Bonus by 40%. Heal an affected character to full HP to free them; this grants +15% CRIT Rate and +50% DMG Bonus for 15s, makes the Moongecko stumble for 1s.\nVoidstep Reverberation: The Moongecko creates a dome and a Moonstone Anchor with a 9-segment Ward (2.8U per segment); later segments cannot be depleted before the current one. Destroying the third and sixth segments removes 6% of the boss's Max HP each; breaking all nine removes 18% and paralyzes it for about 7s. If the Ward is not broken within 25s, the Anchor releases a wide-area Geo blast dealing 200% ATK.",
               "stageEffects": ""
