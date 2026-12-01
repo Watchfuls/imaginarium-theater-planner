@@ -1482,13 +1482,13 @@
                 "10402",
                 "10401"
               ],
-              "enemies": "",
+              "enemies": "Wave 1: 1 x Hydro Hilichurl Rogue + 1 x Anemo Hilichurl Rogue.\nWave 2: 1 x Frostarm Lawachurl.",
               "battleType": "Elite Assault",
               "recommendedElements": [
                 "Pyro"
               ],
               "resistances": "Frostarm Lawachurl: Cryo 50%.\nHydro Hilichurl Rogue: Hydro 50%.\nAnemo Hilichurl Rogue: Anemo 50%.",
-              "requirements": "",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 15s.",
               "notes": "",
               "mechanics": "Frostarm Lawachurl: Its Ward has 30U of Cryo gauge, enters Frost Force, and grants 80% damage reduction while active. The Ward also degrades over 1m 30s.\nHydro Hilichurl Rogue: During Bubble Cannon, hitting its Hydro Slime applies Hydro to the Rogue; defeating the Slime also knocks the Rogue down.\nAnemo Hilichurl Rogue: Hit its Anemo Slime while it floats to knock the Rogue down.",
               "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
@@ -1506,7 +1506,7 @@
               ],
               "enemies": "1 x Experimental Field Generator.",
               "resistances": "Experimental Field Generator: Geo 70%.",
-              "requirements": "",
+              "requirements": "Star Challenge: Finish within 1m 15s.",
               "notes": "",
               "mechanics": "Experimental Field Generator: Gravity Reduction Field lets characters jump higher, and its stronger Geo attacks can be avoided by jumping. Hit it with 3 Pneuma-aligned attacks while the field is active to end the field.",
               "stageEffects": ""
