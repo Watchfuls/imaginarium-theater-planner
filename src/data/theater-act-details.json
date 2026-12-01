@@ -1650,7 +1650,7 @@
                 "Pyro"
               ],
               "resistances": "Tainted Water-Spouting Phantasm: Hydro Immune.\nTainted Water-Splitting Phantasm: Hydro Immune.",
-              "requirements": "Clear: Defeat at least 3 opponents within 2m.\nStar Challenge: Defeat 5 opponents.",
+              "requirements": "Clear: Defeat at least 3 opponents within 2m.\nStar Challenge: Defeat 5 opponents.\nActive enemies: 1.",
               "notes": "",
               "mechanics": "Tainted Water-Spouting Phantasm: Periodically enters Enraged State, using enhanced attacks and becoming Immune to Freeze. Being Frozen for over 8s also triggers the state.\nTainted Water-Splitting Phantasm: Periodically enters Enraged State, using enhanced attacks and becoming Immune to Freeze. Being Frozen for over 8s also triggers the state.",
               "stageEffects": ""
