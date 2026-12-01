@@ -1,3 +1,4 @@
+import {CharacterBuildLink} from './CharacterVisuals';
 import {compactActDetails,expandActDetails} from './actDetailsStorage';
 import {ElementalText} from './ElementalText';
 import {bossPortrait} from './bossPortraits';
@@ -48,7 +49,7 @@ function NotableCharacters({characters}:{characters:{name:string;reason:string;a
   const annotated=characters.filter(character=>character.reason.trim()||character.ability);
   const characterCard=(character:typeof characters[number])=><div className="act-notable-character" key={character.name}>
     <a href={`https://genshin-impact.fandom.com/wiki/${encodeURIComponent(character.name.replaceAll(' ','_'))}`} target="_blank" rel="noreferrer" title={character.name}><img src={`${import.meta.env.BASE_URL}icons/characters/${(character.name==='Itto'?'Arataki_Itto':character.name.replaceAll(' ','_'))}_Icon.webp`} alt={character.name} width="56" height="56" loading="lazy"/></a>
-    <div><strong>{character.name}</strong>{(character.reason||character.ability)&&<p>{character.ability&&<img className="act-ability-icon" src={abilityIcons[`./assets/abilities/${character.ability.icon}`]} alt={character.ability.name} title={character.ability.name} width="28" height="28" loading="lazy"/>}<ElementalText text={character.reason}/></p>}</div>
+    <div><strong><CharacterBuildLink name={character.name}/></strong>{(character.reason||character.ability)&&<p>{character.ability&&<img className="act-ability-icon" src={abilityIcons[`./assets/abilities/${character.ability.icon}`]} alt={character.ability.name} title={character.ability.name} width="28" height="28" loading="lazy"/>}<ElementalText text={character.reason}/></p>}</div>
   </div>;
   return <aside className="act-notable-characters"><strong>Notable Characters</strong>
     {plain.length>0&&<div className="act-notable-grid">{plain.map(characterCard)}</div>}

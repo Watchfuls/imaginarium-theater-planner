@@ -1,3 +1,4 @@
+import {CharacterControl} from './CharacterControl';
 import {isAssignmentPlaceholder} from './assignmentPlaceholders';
 import {ActPreparation} from './ActPreparation';
 import {ArcanaPosition} from './ArcanaPosition';
@@ -18,7 +19,7 @@ import {isActDetailsData,type ActDetailsData} from './actDetailsData';
 import {parseCustomSeasonPackage,type CustomSeasonPackage} from './customSeason';
 import {siteActDetails} from './actDetailsPresentation';
 import {parseGoodOwnership,normalizeOwnership} from './ownership';
-import {CharacterIcon,ElementBadge} from './CharacterVisuals';
+import {CharacterBuildLink,CharacterIcon,ElementBadge} from './CharacterVisuals';
 import {BorrowedCharacterPicker,ActAssignmentPicker,CharacterSelectionGrid} from './CharacterPickers';
 import {BossOverrideEditor} from './BossOverrideEditor';
 import {bossPortrait} from './bossPortraits';
@@ -493,7 +494,7 @@ const renderPlannerCharacter=(character:Character)=>{
   const remainingUses=Math.max(0,2-usedActs);
   const exhausted=usedActs>=2;
   const disabled=!canChoose||full||travelerConflict;
-  return <div className={`character chosen-card ${isChosen?'owned':''} ${disabled?'unavailable':''} ${forced?'required-character':''} ${exhausted?'exhausted-character':''}`} key={name} role="checkbox" aria-checked={isChosen} aria-disabled={disabled||forced||borrowed} tabIndex={disabled||forced||borrowed?-1:0} aria-label={`${name}${borrowed?' supporting':forced?' opening character':exhausted?' exhausted':isChosen?' selected':' eligible to choose'}`} onClick={()=>{if(!disabled&&!forced&&!borrowed)toggleRoster(name);}} onKeyDown={e=>{if(!disabled&&!forced&&!borrowed&&(e.key==='Enter'||e.key===' ')){e.preventDefault();toggleRoster(name);}}} draggable={!disabled} onDragStart={e=>{if(disabled){e.preventDefault();return;}e.dataTransfer.setData('text/plain',name);e.dataTransfer.effectAllowed='copy';}} onDragEnd={()=>setDropTarget('')}><div className="character-top">{isChosen&&<span className="chosen-number" aria-label={`Chosen character ${chosenNumber}`} title={`Chosen character ${chosenNumber}`}>{chosenNumber}</span>}<CharacterIcon name={name}/><ElementBadge element={character.element}/><strong>{name}</strong><span className="chosen-tag">{borrowed?'Supporting':forced?'Opening · Required':exhausted?'Exhausted':isChosen?'Selected':'Available'}</span><span className="vigor-hearts" role="img" aria-label={`${remainingUses} of 2 Vigor remaining`}>{[0,1].map(index=><span key={index} className={index<remainingUses?'heart-remaining':'heart-used'}>♥</span>)}</span></div></div>;
+  return <div className={`character chosen-card ${isChosen?'owned':''} ${disabled?'unavailable':''} ${forced?'required-character':''} ${exhausted?'exhausted-character':''}`} key={name} role="checkbox" aria-checked={isChosen} aria-disabled={disabled||forced||borrowed} tabIndex={disabled||forced||borrowed?-1:0} aria-label={`${name}${borrowed?' supporting':forced?' opening character':exhausted?' exhausted':isChosen?' selected':' eligible to choose'}`} onClick={()=>{if(!disabled&&!forced&&!borrowed)toggleRoster(name);}} onKeyDown={e=>{if(!disabled&&!forced&&!borrowed&&(e.key==='Enter'||e.key===' ')){e.preventDefault();toggleRoster(name);}}} draggable={!disabled} onDragStart={e=>{if(disabled){e.preventDefault();return;}e.dataTransfer.setData('text/plain',name);e.dataTransfer.effectAllowed='copy';}} onDragEnd={()=>setDropTarget('')}><div className="character-top">{isChosen&&<span className="chosen-number" aria-label={`Chosen character ${chosenNumber}`} title={`Chosen character ${chosenNumber}`}>{chosenNumber}</span>}<CharacterIcon name={name}/><ElementBadge element={character.element}/><strong><CharacterBuildLink name={name}/></strong><span className="chosen-tag">{borrowed?'Supporting':forced?'Opening · Required':exhausted?'Exhausted':isChosen?'Selected':'Available'}</span><span className="vigor-hearts" role="img" aria-label={`${remainingUses} of 2 Vigor remaining`}>{[0,1].map(index=><span key={index} className={index<remainingUses?'heart-remaining':'heart-used'}>♥</span>)}</span></div></div>;
 };
 const moveArcanaStage=(stage:number,before:number)=>{
   if(setup.difficulty!=='Lunar')return;
@@ -608,7 +609,7 @@ return <main><SiteHeader stickyHeaderRef={stickyHeaderRef} step={step} canContin
     <div className="chosen-rarity-filters" role="group" aria-label="Filter by rarity">{([4,5] as const).map(rarity=><button type="button" key={rarity} className={ownedRarities.includes(rarity)?'selected':''} aria-pressed={ownedRarities.includes(rarity)} onClick={()=>toggleOwnedRarity(rarity)}>{rarity}★</button>)}</div>
     <label><input type="checkbox" checked={ownedOnly} onChange={e=>setOwnedOnly(e.target.checked)}/> Owned only</label>
   </div>
-  <div className="characters">{filtered.map(c=><div className={'character '+(ownership[c.name]?.owned?'owned':'')} key={c.name} role="group" tabIndex={0} aria-label={`${c.name}. Click card to toggle owned.`} onClick={e=>{if(!(e.target as HTMLElement).closest('label'))toggleOwn(c.name);}} onKeyDown={e=>{if(e.target===e.currentTarget&&(e.key==='Enter'||e.key===' ')){e.preventDefault();toggleOwn(c.name);}}}><div className="character-top"><CharacterIcon name={c.name}/><ElementBadge element={c.element}/><strong>{c.name}</strong></div><label className="level-control"><span>Level</span><select aria-label={`${c.name} level`} value={ownership[c.name]?.level??90} onChange={e=>setCharacterLevel(c.name,Number(e.target.value))}>{LEVEL_OPTIONS.map(level=><option key={level} value={level}>{level}</option>)}</select></label></div>)}</div>
+  <div className="characters">{filtered.map(c=><div className={'character '+(ownership[c.name]?.owned?'owned':'')} key={c.name} role="group" tabIndex={0} aria-label={`${c.name}. Click card to toggle owned.`} onClick={e=>{if(!(e.target as HTMLElement).closest('label'))toggleOwn(c.name);}} onKeyDown={e=>{if(e.target===e.currentTarget&&(e.key==='Enter'||e.key===' ')){e.preventDefault();toggleOwn(c.name);}}}><div className="character-top"><CharacterIcon name={c.name}/><ElementBadge element={c.element}/><strong><CharacterBuildLink name={c.name}/></strong></div><label className="level-control"><span>Level</span><select aria-label={`${c.name} level`} value={ownership[c.name]?.level??90} onChange={e=>setCharacterLevel(c.name,Number(e.target.value))}>{LEVEL_OPTIONS.map(level=><option key={level} value={level}>{level}</option>)}</select></label></div>)}</div>
   <div className="bottom"><button className="primary" onClick={()=>setStep(2)}>Continue to Challenge Setup →</button></div>
 </section>}
 {step===2&&<section>
@@ -771,7 +772,7 @@ return <main><SiteHeader stickyHeaderRef={stickyHeaderRef} step={step} canContin
       <div className="unallocated-list">
         {unallocatedCharacters.map(character=>{
           const remainingVigor=Math.max(0,2-Object.values(activePlanActs).filter(names=>names.includes(character.name)).length);
-          return <button type="button" className="act-picker-trigger unallocated-character" key={character.name}
+          return <CharacterControl type="button" className="act-picker-trigger unallocated-character" key={character.name}
           aria-label={`Assign ${character.name} to the first empty act slot, ${remainingVigor} of 2 Vigor remaining`}
           draggable onDragStart={event=>{event.dataTransfer.setData('text/plain',character.name);event.dataTransfer.effectAllowed='copy';}}
           onDragEnd={()=>setDropTarget('')}
@@ -787,8 +788,8 @@ return <main><SiteHeader stickyHeaderRef={stickyHeaderRef} step={step} canContin
             }
             setAssignmentNotice({message:'All act slots are filled. Drag a character onto a slot to replace its assignment.',id:++assignmentNoticeId.current});
           }}>
-          <CharacterIcon name={character.name}/><span className="act-picker-name">{character.name}</span><span className="vigor-hearts" role="img" aria-label={`${remainingVigor} of 2 Vigor remaining`} title={`${remainingVigor} of 2 Vigor remaining`}>{[0,1].map(index=><span key={index} className={index<remainingVigor?'heart-remaining':'heart-used'}>♥</span>)}</span>
-        </button>;})}
+          <CharacterIcon name={character.name}/><span className="act-picker-name"><CharacterBuildLink name={character.name}/></span><span className="vigor-hearts" role="img" aria-label={`${remainingVigor} of 2 Vigor remaining`} title={`${remainingVigor} of 2 Vigor remaining`}>{[0,1].map(index=><span key={index} className={index<remainingVigor?'heart-remaining':'heart-used'}>♥</span>)}</span>
+        </CharacterControl>;})}
         {unallocatedCharacters.length===0&&<p className="unallocated-empty">{chosen.length?'Every chosen character has used all their Vigor.':'Select characters to build your cast.'}</p>}
       </div>
     </aside>

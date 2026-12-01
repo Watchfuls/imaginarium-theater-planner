@@ -1,0 +1,2 @@
+const guideAliases:Record<string,string>={Itto:'Arataki_Itto',Ayaka:'Kamisato_Ayaka',Ayato:'Kamisato_Ayato',Kazuha:'Kaedehara_Kazuha',Sara:'Kujou_Sara',Kokomi:'Sangonomiya_Kokomi',Heizou:'Shikanoin_Heizou',Mizuki:'Yumemizuki_Mizuki','Ga Ming':'Gaming'};
+export function characterBuildGuideUrl(name:string):string{return 'https://www.crimsonwitch.com/'+encodeURIComponent(guideAliases[name]??name.replaceAll(' ','_'));}

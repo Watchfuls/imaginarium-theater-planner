@@ -90,3 +90,5 @@ and open in a new tab with noopener/noreferrer. The six Season 30 URLs were
 checked against the public site navigation and returned HTTP 200 on
 1 December 2026. These are general build-guide links; the equipment shown
 on the planner cards remains the user-confirmed trial equipment.
+
+Character names throughout the roster, setup, assignments, recruitment and notable-character lists link to CrimsonWitch build guides in a new tab. Shared URL aliases in src/characterBuildGuides.ts cover abbreviated display names. Selection controls keep guide activation separate from selection; scripts/character-guide-browser-checks.mjs verifies those interactions.
