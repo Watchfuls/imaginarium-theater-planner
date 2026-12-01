@@ -5,6 +5,8 @@ import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {readFile} from 'node:fs/promises';
 import lineup from '../src/data/theater-lineups.json' with {type:'json'};
+import {blessingPairs} from '../src/actPreparationData.ts';
+const testBlessingPair=blessingPairs(lineup.current.elements)[0];
 
 // A separate server and browser context keep real saved plans/notes untouched.
 const server=await createServer({logLevel:'error',server:{host:'127.0.0.1',port:0}});
@@ -30,12 +32,12 @@ try{
     try{
       const characters=await page.evaluate(async()=>{const {CHARACTERS}=await import('/src/characters.ts');return CHARACTERS;});
       const recruits=characters.filter(c=>lineup.current.elements.includes(c.element)&&!lineup.current.openingCharacters.includes(c.name)&&!c.name.includes('Traveler')).slice(0,3).map(c=>c.name);
-      await isolated.addInitScript(({characters,season,recruits})=>{
+      await isolated.addInitScript(({characters,season,recruits,blessingPair})=>{
         Date.now=()=>Date.parse(season.startsAt)+1000;
         localStorage.setItem('itp-ownership-v1',JSON.stringify(Object.fromEntries(characters.map(c=>[c.name,{owned:true,level:90}]))));
         localStorage.setItem('itp-setup-v1',JSON.stringify({difficulty:'Lunar',elements:season.elements,opening:season.openingCharacters,guests:season.specialGuests,seasonId:season.season}));
-        localStorage.setItem('itp-plan-v1',JSON.stringify({roster:recruits,recruitedOnly:true,acts:{9:[...recruits,season.openingCharacters[0]]},preparations:{9:{recruits,blessings:[{name:'Electro-Hydro',levels:2}]}}}));
-      },{characters,season:lineup.current,recruits});
+        localStorage.setItem('itp-plan-v1',JSON.stringify({roster:recruits,recruitedOnly:true,acts:{9:[...recruits,season.openingCharacters[0]]},preparations:{9:{recruits,blessings:[{name:blessingPair,levels:2}]}}}));
+      },{characters,season:lineup.current,recruits,blessingPair:testBlessingPair});
       const testPage=await isolated.newPage();
       await testPage.goto(base,{waitUntil:'domcontentloaded'});
       await testPage.locator('nav button').filter({hasText:'Planner'}).click();
@@ -125,14 +127,14 @@ try{
     try{
       const characters=await page.evaluate(async()=>{const {CHARACTERS}=await import('/src/characters.ts');return CHARACTERS;});
       const recruits=characters.filter(c=>lineup.current.elements.includes(c.element)&&!lineup.current.openingCharacters.includes(c.name)&&!c.name.includes('Traveler')).slice(0,2).map(c=>c.name);
-      await isolated.addInitScript(({characters,season,recruits})=>{
+      await isolated.addInitScript(({characters,season,recruits,blessingPair})=>{
         Date.now=()=>Date.parse(season.startsAt)+1000;
         if(sessionStorage.getItem('arcana-test-seeded'))return;
         localStorage.setItem('itp-ownership-v1',JSON.stringify(Object.fromEntries(characters.map(c=>[c.name,{owned:true,level:90}]))));
         localStorage.setItem('itp-setup-v1',JSON.stringify({difficulty:'Lunar',elements:season.elements,opening:season.openingCharacters,guests:season.specialGuests,seasonId:season.season}));
-        localStorage.setItem('itp-plan-v1',JSON.stringify({roster:recruits,recruitedOnly:true,acts:{3:[season.openingCharacters[0]],6:[recruits[0],season.openingCharacters[0]],11:[recruits[0]],12:[season.openingCharacters[1]]},preparations:{11:{recruits:[recruits[0]],blessings:[{name:'Electro-Hydro',levels:2}]},12:{recruits:[],blessings:[{name:'Electro-Hydro',levels:1}]}}}));
+        localStorage.setItem('itp-plan-v1',JSON.stringify({roster:recruits,recruitedOnly:true,acts:{3:[season.openingCharacters[0]],6:[recruits[0],season.openingCharacters[0]],11:[recruits[0]],12:[season.openingCharacters[1]]},preparations:{11:{recruits:[recruits[0]],blessings:[{name:blessingPair,levels:2}]},12:{recruits:[],blessings:[{name:blessingPair,levels:1}]}}}));
         sessionStorage.setItem('arcana-test-seeded','1');
-      },{characters,season:lineup.current,recruits});
+      },{characters,season:lineup.current,recruits,blessingPair:testBlessingPair});
       const testPage=await isolated.newPage();
       await testPage.goto(base,{waitUntil:'domcontentloaded'});
       await testPage.locator('nav button').filter({hasText:'Planner'}).click();
@@ -145,7 +147,7 @@ try{
       assert.deepEqual((await plan()).preparations[12].recruits,[recruits[1]]);
       assert.equal((await plan()).preparations[7],undefined);
       await stage(12).locator('.act-preparation summary').click();
-      assert.equal(await stage(12).getByLabel('Electro-Hydro level before Arcana 2',{exact:true}).textContent(),'3');
+      assert.equal(await stage(12).getByLabel(`${testBlessingPair} level before Arcana 2`,{exact:true}).textContent(),'3');
       assert.equal(await testPage.getByRole('button',{name:'Unlock Arcana 1 position',exact:true}).getAttribute('draggable'),'false');
       await testPage.getByRole('button',{name:'Unlock Arcana 1 position',exact:true}).click();
       assert.equal(await testPage.getByLabel('Move Arcana 1 before',{exact:true}).locator('option[value="3"]').count(),0);
@@ -240,7 +242,7 @@ try{
       assert.deepEqual(recruitedPlan.preparations[1].recruits,[recruit]);
       await first.locator('summary').click();
       assert.equal(await first.locator('.blessing-counter').count(),3);
-      const pair='Electro-Hydro';
+      const pair=testBlessingPair;
       await first.getByRole('button',{name:`Increase ${pair} before Act 1`,exact:true}).click();
       const second=testPage.locator('.act-preparation').nth(1);
       await second.locator('summary').click();
@@ -257,7 +259,7 @@ try{
       await testPage.reload();
       await testPage.locator('nav button').filter({hasText:'Planner'}).click();
       assert.ok((await testPage.locator('.act-preparation').nth(0).textContent()).includes(recruit));
-      assert.ok((await testPage.locator('.act-preparation').nth(1).textContent()).includes('Electro-Hydro Lv. 2'));
+      assert.ok((await testPage.locator('.act-preparation').nth(1).textContent()).includes(`${pair} Lv. 2`));
       assert.equal(await testPage.getByLabel('Recruitment check',{exact:true}).isChecked(),true);
       assert.equal(await testPage.locator('.act-preparation[open]').count(),0);
     }finally{await preparationContext.close();}

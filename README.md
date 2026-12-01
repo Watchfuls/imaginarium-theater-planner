@@ -124,3 +124,7 @@ In `npm run dev`, click **Edit act details** to add selectable challenges and no
 - The character database in `src/characters.ts` is an editable **starter roster**, not a guaranteed complete or up-to-date game database.
 - Difficulty thresholds are provisional. Verify official rules before treating the eligibility estimate as authoritative.
 - Act assignments currently do not enforce Vigor, duplicate restrictions, or other game-specific rules.
+
+## Strategy Guide and opening trial builds
+
+The Strategy Guide publishes blessing/cache priorities and notes plus general tips. Challenge Setup lists each opening character's actual trial weapon and artifact set. Content lives in src/data/theater-strategy.json; author editing is development-only. See [the maintenance and source notes](docs/strategy-guide.md) for the export/publish workflow and trial-equipment provenance.

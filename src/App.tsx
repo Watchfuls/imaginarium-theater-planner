@@ -25,6 +25,9 @@ import {bossPortrait} from './bossPortraits';
 import {stored,storedText,saveText} from './browserStorage';
 import {activeAssignments,cappedCast} from './plannerAssignments';
 import {VideoGuide} from './VideoGuide';
+import {StrategyGuide} from './StrategyGuide';
+import {OpeningTrialBuilds} from './OpeningTrialBuilds';
+import {publishedStrategy,isStrategyData,type StrategyData} from './strategyGuideData';
 import {DifficultySelect} from './DifficultySelect';
 import React, {useEffect,useLayoutEffect,useRef,useState} from 'react';
 import {CHARACTERS,ELEMENTS,sortCharacters,type Character,type CharacterSortOrder,type Element} from './characters';
@@ -69,6 +72,10 @@ useEffect(()=>{
   return ()=>{window.clearInterval(interval);window.removeEventListener('focus',refresh);};
 },[]);
 const [step,setStep]=useState(1);
+const [strategyData,setStrategyData]=useState<StrategyData>(()=>import.meta.env.DEV?stored('itp-strategy-editor-draft-v1',publishedStrategy,isStrategyData):publishedStrategy);
+const [strategyDraftStatus,setStrategyDraftStatus]=useState('');
+const changeStrategyData=(next:StrategyData)=>{if(!import.meta.env.DEV||!isStrategyData(next))return;setStrategyData(next);setStrategyDraftStatus(saveText('itp-strategy-editor-draft-v1',JSON.stringify(next))?'Draft saved in this browser. Export strategy JSON to update the published guidance.':'Browser saving unavailable. Export strategy JSON to keep this draft.');};
+const exportStrategyData=()=>{if(!import.meta.env.DEV)return;const url=URL.createObjectURL(new Blob([JSON.stringify(strategyData,null,2)+'\n'],{type:'application/json'}));const link=document.createElement('a');link.href=url;link.download='theater-strategy.json';link.click();URL.revokeObjectURL(url);};
 const stickyHeaderRef=useRef<HTMLDivElement>(null);
 useLayoutEffect(()=>{
   const header=stickyHeaderRef.current;
@@ -583,6 +590,7 @@ return <main><SiteHeader stickyHeaderRef={stickyHeaderRef} step={step} canContin
 }}/>
 {step===4&&<React.Suspense fallback={<section><h2>Act Details</h2><p>Loading act details…</p></section>}><ActDetails target={actDetailsTarget} preferredSeason={selectedSeason?.season} difficulty={setup.difficulty} onDifficultyChange={difficulty=>setSetup(current=>({...current,difficulty}))} seasons={appSeasons} now={seasonTime} privateEnemies={activeEnemyPreviews} privatePreviewSelected={selectedPrivatePreview} localCustomData={selectedCustomSeason?customSeasonPackage?.actDetails:undefined} bossesForAct={bossesForAct}/></React.Suspense>}
 {step===5&&<VideoGuide/>}
+{step===6&&<StrategyGuide data={strategyData} season={selectedCustomSeason||selectedPrivatePreview?undefined:setup.seasonId} onChange={changeStrategyData} onExport={exportStrategyData} draftStatus={strategyDraftStatus}/>}
 {step===1&&<section>
   <div className="sectionhead">
     <div><h2 className="characters-heading">Your Characters</h2><p>{count} owned · {CHARACTERS.length} in starter database</p></div>
@@ -677,6 +685,7 @@ return <main><SiteHeader stickyHeaderRef={stickyHeaderRef} step={step} canContin
       <CharacterSelectionGrid characters={guestOptions} selected={selectedGuests} limit={4} disabled={!hasThreeElements} unavailableNames={unavailableTravelers} onToggle={name=>updateCustomSetup(current=>({...current,guests:toggleArray(current.guests,name,4)}))}/>
     </div>
   </div>
+  <OpeningTrialBuilds names={selectedOpening} season={selectedCustomSeason||selectedPrivatePreview?undefined:setup.seasonId} data={strategyData} onChange={changeStrategyData} onExport={exportStrategyData}/>
   {import.meta.env.DEV&&<BossOverrideEditor data={bossData} seasons={appSeasons} bossCatalog={theaterLineups.bossCatalog} onChange={setBossData}/>}
   <div className="bottom"><button onClick={()=>setStep(1)}>← Characters</button><div className="continue-control">{!canContinueToPlanner&&<p className="selection-help" role="status">{!hasThreeElements?'Select all three featured elements first.':`You need at least ${requirement.minimum} eligible characters at Level ${requirement.minimumLevel}+; currently ${eligibleCount} qualify.`}</p>}<button className="primary" disabled={!canContinueToPlanner} onClick={()=>{if(canContinueToPlanner)setStep(3);}}>Continue to Planner →</button></div></div>
 </section>}
