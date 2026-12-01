@@ -114,7 +114,7 @@ export function ActAssignmentPicker({disabled=false,recruitment,act,label=`Act $
       </div>
       </div>
     </div>}
-    {selected&&<CharacterControl className="act-clear-button" type="button" aria-label={`Clear ${label}, slot ${slot+1}`} title="Clear slot" onClick={()=>onSelect('')}>×</CharacterControl>}
+    {selected&&<button className="act-clear-button" type="button" aria-label={`Clear ${label}, slot ${slot+1}`} title="Clear slot" onClick={()=>onSelect('')}><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="m3 3 6 6M9 3 3 9" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/></svg></button>}
   </div>;
 }
 export function CharacterSelectionGrid({characters,selected,limit,disabled,unavailableNames=[],onToggle}:{characters:Character[];selected:string[];limit:number;disabled:boolean;unavailableNames?:string[];onToggle:(name:string)=>void}){
