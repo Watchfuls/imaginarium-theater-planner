@@ -1842,7 +1842,7 @@
               "enemyIds": [
                 "63001"
               ],
-              "enemies": "",
+              "enemies": "1 x Radiant Antelope.",
               "keyRecommendations": [
                 {
                   "label": "Healing"
@@ -1867,10 +1867,11 @@
                 }
               ],
               "resistances": "Radiant Antelope: Electro 50%.",
-              "requirements": "",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 15s.\nActive enemies: 1.",
               "notes": "",
               "mechanics": "Radiant Antelope: Radiant Cocoon first removes HP equal to 18% of Max HP plus 1,000 from every party member. While cocooned, the character loses 10% CRIT Rate, DMG Bonus, and Incoming Healing Bonus. Heal them to full HP to free them and grant +15% CRIT Rate and +50% DMG Bonus.",
-              "stageEffects": ""
+              "stageEffects": "",
+              "battleType": "Normal"
             },
             {
               "name": "Enemy lineup 2",
