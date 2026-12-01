@@ -63,6 +63,7 @@ try{
   await live.getByRole('button',{name:'2 Challenge Setup',exact:true}).click();
   assert.equal(await live.getByRole('button',{name:'Edit trial builds',exact:true}).count(),0);
   assert.equal(await live.locator('.trial-build-card input').count(),0);
+  for(const name of setup.opening){const link=live.getByRole('link',{name:name+' build guide on CrimsonWitch (opens in a new tab)',exact:true});assert.equal(await link.getAttribute('href'),'https://www.crimsonwitch.com/'+encodeURIComponent(name));assert.equal(await link.getAttribute('target'),'_blank');assert.equal(await link.getAttribute('rel'),'noopener noreferrer');}
   await live.getByText('Ballad of the Fjords · R1',{exact:true}).waitFor();
   await live.getByText('2-piece Noblesse Oblige + 2-piece Heart of Depth',{exact:true}).waitFor();
   await live.getByText(/Illuga does not apply Geo from off-field until C2/).waitFor();

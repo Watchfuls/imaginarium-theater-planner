@@ -84,3 +84,9 @@ planning, backups, navigation, mobile and sticky-header coverage, then stop
 at the old Act 8 assertion expecting two cooking-pot gauge badges. Current
 Season 30 Act 8 is Radiant Moongecko, so that Season 29-specific fixture needs
 a separate update. No gameplay data was changed to satisfy that assertion.
+
+Opening trial-character names link to their direct CrimsonWitch build pages
+and open in a new tab with noopener/noreferrer. The six Season 30 URLs were
+checked against the public site navigation and returned HTTP 200 on
+1 December 2026. These are general build-guide links; the equipment shown
+on the planner cards remains the user-confirmed trial equipment.
