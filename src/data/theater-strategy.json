@@ -2,337 +2,124 @@
   "version": 1,
   "sections": {
     "blessings": {
-      "intro": "Pick blessings for the cast you can actually use. Upgrades that strengthen your characters are more valuable with well-built damage dealers; independent blessing damage can do more of the work for weaker teams. Priorities are conditional, not a universal purchase order. Match the offered effect if a rotation changes its wording.",
-      "entries": [
-        {
-          "id": "s30-vaporize",
-          "title": "Vaporize: Origin",
-          "rank": "High priority",
-          "effect": "Vaporize grants Pyro and Hydro resistance reduction.",
-          "notes": "A useful starting point when your actual teams repeatedly Vaporize. Check application first: a Mualani team and an Arlecchino team do not want the same balance of Pyro and Hydro.\nDon't buy further levels just because both elements appear somewhere in your cast; the teams using them need to trigger the reaction.",
-          "tags": [
-            "Pyro",
-            "Hydro",
-            "Vaporize"
-          ],
-          "season": 30
-        },
-        {
-          "id": "s30-vape-damage",
-          "title": "Vaporize: The Origin Refined",
-          "rank": "Situational",
-          "effect": "Boosts character Vaporize damage.",
-          "notes": "Favour character buffs when your strongest damage dealer is doing the work and consistently owns the Vaporize reactions. It has less value for a team that rarely triggers them.\nCompare this with the independent-damage branch when relying on less-built characters.",
-          "tags": [
-            "Vaporize",
-            "Built carries"
-          ],
-          "season": 30
-        },
-        {
-          "id": "s30-vape-procs",
-          "title": "Vaporize: Titanic Tide / Blazing Paramountcy",
-          "rank": "Situational",
-          "effect": "Stronger reaction-triggered blessing attacks.",
-          "notes": "Consider independent blessing damage when the cast needs extra help. Match the branch to the damage element that works against the upcoming enemies, rather than buying extra Pyro damage into a Pyro-resistant lineup.\nThese are separate branch options; follow the prerequisite shown in the actual offer.",
-          "tags": [
-            "Vaporize",
-            "Extra damage",
-            "Branch choice"
-          ],
-          "season": 30
-        },
-        {
-          "id": "s30-hydro-origin",
-          "title": "Hydro Crystal: Origin",
-          "rank": "High priority",
-          "effect": "Hydro/Geo bonus from Hydro Crystallize.",
-          "notes": "Prioritize this when the same team can reliably produce the required shards and use the bonus. A featured element alone does not guarantee that every planned team triggers the blessing.",
-          "tags": [
-            "Hydro",
-            "Geo",
-            "Crystallize"
-          ],
-          "season": 30
-        },
-        {
-          "id": "s30-pyro-origin",
-          "title": "Pyro Crystal: Origin",
-          "rank": "High priority",
-          "effect": "Pyro/Geo bonus from Pyro Crystallize.",
-          "notes": "Useful for mixed Pyro/Geo teams that can keep the trigger active. Revisit the priority as recruitment changes; a blessing that helped the opening cast may not support your final team.",
-          "tags": [
-            "Pyro",
-            "Geo",
-            "Crystallize"
-          ],
-          "season": 30
-        },
-        {
-          "id": "s30-crystal-shred",
-          "title": "Hydro: Extreme Rockblast / Pyro: Supreme Shatterstone",
-          "rank": "High priority",
-          "effect": "Matching elemental resistance reduction.",
-          "notes": "Resistance reduction is valuable against high-resistance enemies and when your team lacks another suitable source. Its relative value falls once resistance is already below zero.\nChoose the Hydro or Pyro path that benefits the actual team. These belong to different blessing trees.",
-          "tags": [
-            "Resistance reduction",
-            "Geo",
-            "Branch choice"
-          ],
-          "season": 30
-        },
-        {
-          "id": "s30-hydro-flooding",
-          "title": "Hydro Crystal: Supreme Flooding",
-          "rank": "Situational",
-          "effect": "ATK/HP buffs; shield condition.",
-          "notes": "Compare the stats with who actually deals damage. HP is valuable to HP-scaling carries, while ATK supports a different part of the cast. Don't treat every stat on a mixed buff as equally useful to every character.\nCheck the shield requirement and uptime before choosing it.",
-          "tags": [
-            "HP scaling",
-            "ATK scaling",
-            "Shield condition"
-          ],
-          "season": 30
-        },
-        {
-          "id": "s30-pyro-willpower",
-          "title": "Pyro Crystal: Extreme Willpower",
-          "rank": "Situational",
-          "effect": "ATK/DEF buffs; shield condition.",
-          "notes": "Best considered for teams that use the offered scaling stats and can satisfy its condition. Compare the carry's actual scaling with the buff instead of choosing by element alone.",
-          "tags": [
-            "ATK scaling",
-            "DEF scaling",
-            "Shield condition"
-          ],
-          "season": 30
-        }
-      ]
+      "intro": "WIP - reaction blessing guidance is coming soon.",
+      "entries": []
     },
     "caches": {
-      "intro": "Early choices that improve later choices can be more useful than a small one-act reward. Paid caches can be rewarding, but compare the cost, the remaining acts and the cast you still need. Vigor recovery is only as valuable as the characters it can recover.",
-      "entries": [
-        {
-          "id": "cache-more-options",
-          "title": "Surprise: A Thousand Mysteries",
-          "rank": "High priority",
-          "effect": "More choices within later Mystery Caches.",
-          "notes": "An early priority: improving free-cache choices makes it easier to find the valuable paid options later. Its value shrinks when few cache selections remain, especially as the pool runs out.",
-          "tags": [
-            "Early run",
-            "More options"
-          ]
-        },
-        {
-          "id": "cache-reroll-cache",
-          "title": "Surprise: Keen Choice",
-          "rank": "High priority",
-          "effect": "A reset for offered cache effects.",
-          "notes": "More control is useful while several meaningful choices remain. Don't spend resources for extra control over a pool you have already nearly exhausted.",
-          "tags": [
-            "Early run",
-            "Choice control"
-          ]
-        },
-        {
-          "id": "cache-event-options",
-          "title": "Surprise: Prearranged Program",
-          "rank": "High priority",
-          "effect": "An additional event option.",
-          "notes": "More options help you find recruitment and upgrades that fit the plan. Take it early enough to use the extra flexibility; it is not a substitute for budgeting Flowers.",
-          "tags": [
-            "Early run",
-            "Event choices"
-          ]
-        },
-        {
-          "id": "cache-income",
-          "title": "Surprise: A Thousand Benefits",
-          "rank": "High priority",
-          "effect": "More Flowers after combat.",
-          "notes": "A recurring return has more time to pay back early in the run. Count how many combats remain before valuing it over a needed recruit or immediate upgrade.",
-          "tags": [
-            "Economy",
-            "Early run"
-          ]
-        },
-        {
-          "id": "cache-cheaper-blessings",
-          "title": "Surprise: High-Efficiency Blessings",
-          "rank": "High priority",
-          "effect": "Cheaper Brilliant Blessing events.",
-          "notes": "Blessing discounts help when you expect more purchases. More planned blessing purchases mean more chances to benefit. Keep enough Flowers for any recruitment you still need.",
-          "tags": [
-            "Economy",
-            "Blessings"
-          ]
-        },
-        {
-          "id": "cache-invite-discount",
-          "title": "Surprise: Discount Invitation / Budget Banquet",
-          "rank": "Situational",
-          "effect": "Discounts on specified recruitment events.",
-          "notes": "Read which recruitment event the discount applies to; these are not interchangeable offers. Good while you still need characters, much less useful once the important cast has joined.",
-          "tags": [
-            "Recruitment",
-            "Economy"
-          ]
-        },
-        {
-          "id": "cache-rich-reward",
-          "title": "Surprise: Rich Reward",
-          "rank": "Situational",
-          "effect": "An offer for a discounted Rare cache.",
-          "notes": "The paid-cache route can be rewarding. Judge the actual next offer and your remaining Flowers; don't spend down the budget needed to recruit a key character.",
-          "tags": [
-            "Rare cache",
-            "Economy"
-          ]
-        },
-        {
-          "id": "cache-vigor",
-          "title": "Companion: Spontaneous Encore / Explosive Excitement",
-          "rank": "Situational",
-          "effect": "Random Vigor restoration.",
-          "notes": "High value if the eligible targets are characters you want to use again. Low control if the recovery can land on someone unhelpful. Check your planned remaining stages before taking it.",
-          "tags": [
-            "Vigor",
-            "Random target"
-          ]
-        },
-        {
-          "id": "cache-return",
-          "title": "Companion: Raring to Go / Role Reprisal",
-          "rank": "Situational",
-          "effect": "Exhausted characters return; individual offers can have costs.",
-          "notes": "Read whether the character rejoins the Alternate Cast rather than becoming immediately available. Account for any further recruitment and the exact drawback on the offer.",
-          "tags": [
-            "Vigor",
-            "Recruitment"
-          ]
-        },
-        {
-          "id": "cache-restrictions",
-          "title": "Companion: Variable Cast / Impromptu Invitation",
-          "rank": "Low priority",
-          "effect": "An immediate recruit with a restriction on later recruits.",
-          "notes": "Risky while the run still depends on recruiting a particular character. Read the restriction before accepting. Reassess only when the remaining cast and teams are already secure.",
-          "tags": [
-            "Recruitment restriction",
-            "Risk"
-          ]
-        },
-        {
-          "id": "cache-spend-all",
-          "title": "Companion: Star-Studded Cast",
-          "rank": "Low priority",
-          "effect": "Spends all held Flowers on a random recruit.",
-          "notes": "The cost depends on how much you are holding. Avoid sacrificing a large budget for a character you cannot choose, especially while planned purchases are still outstanding.",
-          "tags": [
-            "All Flowers",
-            "Random target"
-          ]
-        },
-        {
-          "id": "cache-level",
-          "title": "Boon: Powerful Blessing",
-          "rank": "Situational",
-          "effect": "A blessing-level increase.",
-          "notes": "A straightforward fallback when the remaining choices do less for your run. Mystery Caches are finite: repeated purchases can leave only blessing levels as useful or available options.",
-          "tags": [
-            "Blessing level",
-            "Late run"
-          ]
-        }
-      ]
+      "intro": "WIP - Mystery Cache guidance is coming soon.",
+      "entries": []
     },
     "tips": {
-      "intro": "Plan around the enemies and the characters you can actually field. A strong roster still needs recruitment, enough support uses, and the right tools for the later fights.",
+      "intro": "Plan your teams, save characters for the stages that need them, and build around the cast you recruit.",
       "entries": [
         {
-          "id": "tip-reserve",
-          "title": "Reserve the tools before spending the uses",
+          "id": "plan-your-teams",
+          "title": "Plan your teams before spending uses",
           "rank": "Unranked",
-          "effect": "Match characters to the mechanics that need them.",
-          "notes": "Save the appropriate elemental application for Wards, healing for HP-loss mechanics, and the right damage type for resistant enemies. Check Act Details before committing a character's second use.",
+          "effect": "Plan teams before spending your strongest characters' uses.",
+          "notes": "Each character normally has two stage uses. Account for the Lunar challenges in that plan.",
           "tags": [
-            "Team planning"
-          ]
-        },
-        {
-          "id": "tip-recruitment",
-          "title": "Selected is not the same as recruited",
-          "rank": "Unranked",
-          "effect": "A character in the cast may not yet be available for an act.",
-          "notes": "Plan recruitment alongside assignments. Keep a balance of damage dealers and supports as new characters join; don't fill the early cast with damage dealers and leave the later teams without healing or Energy.",
-          "tags": [
-            "Recruitment",
-            "Supports"
-          ]
-        },
-        {
-          "id": "tip-energy",
-          "title": "Build supports to use their abilities",
-          "rank": "Unranked",
-          "effect": "Energy Recharge and Favonius can hold improvised teams together.",
-          "notes": "Damage gear matters, but a support who cannot use their Burst can break the whole plan. Recheck Energy when a character loses their usual teammates, battery or rotation.",
-          "tags": [
-            "Equipment",
-            "Energy"
-          ]
-        },
-        {
-          "id": "tip-borrow",
-          "title": "Borrow to fill a gap in your roster",
-          "rank": "Unranked",
-          "effect": "Choose the supporting character for the run you need to complete.",
-          "notes": "A strong borrowed character is useful, but solving a missing role or a late-stage mechanic can be more valuable than borrowing another damage dealer of a role you already have. Opening characters cannot be borrowed.",
-          "tags": [
-            "Supporting Cast"
-          ]
-        },
-        {
-          "id": "tip-arcana",
-          "title": "Plan the Lunar challenges before Act 10",
-          "rank": "Unranked",
-          "effect": "Include both Arcana fights in the same use and recruitment plan.",
-          "notes": "They unlock after Acts 3 and 6 and must be completed before Act 10. Saving them until later gives time to accumulate blessings and see the recruited cast. Keep the healing and damage tools their particular enemies require.",
-          "tags": [
-            "Lunar mode",
+            "Planning",
             "Vigor"
           ]
         },
         {
-          "id": "tip-trial",
-          "title": "Compare your character with the trial version",
+          "id": "save-tools-s30",
+          "title": "Save characters for particular stages and enemies",
           "rank": "Unranked",
-          "effect": "The opening cast can use your build or the provided trial build.",
-          "notes": "Check the trial weapon and artifact set in Challenge Setup, then compare them with your own equipment. Don't assume owning the character makes your version stronger.",
-          "tags": [
-            "Opening cast",
-            "Trial equipment"
-          ]
-        },
-        {
-          "id": "tip-mechanics",
-          "title": "Application and Ward breaking are separate from raw damage",
-          "rank": "Unranked",
-          "effect": "The right attack can solve a mechanic faster than a bigger damage number.",
-          "notes": "Read whether a fight needs repeated elemental application, Geo or blunt attacks, an Arkhe hit, or a weak-point hit. Damage buffs do not replace those tools.",
+          "effect": "Save the tools for particular enemies, rather than only saving the highest damage characters.",
+          "notes": "Hydro application for Act 7's Pyro Lectors.\nGeo / blunt damage for Act 6's Ward and Act 8's Moonstone Anchor.\nHealing for Radiant Antelope, Radiant Moongecko and the Lunar challenges.\nPyro for the Mountain King's Flamegranates in Act 10.",
           "tags": [
             "Enemy mechanics",
-            "Wards"
+            "Season 30"
+          ],
+          "season": 30
+        },
+        {
+          "id": "balance-your-cast",
+          "title": "Balance damage dealers and supports",
+          "rank": "Unranked",
+          "effect": "Keep a balance of damage dealers and supports as you recruit.",
+          "notes": "",
+          "tags": [
+            "Recruitment",
+            "Team building"
           ]
         },
         {
-          "id": "tip-caches",
-          "title": "Do not budget for infinite Mystery Caches",
+          "id": "energy-favonius",
+          "title": "Energy and Favonius weapons",
           "rank": "Unranked",
-          "effect": "The option pool can run out, leaving blessing levels.",
-          "notes": "Take useful choice-control and economy effects early enough to benefit. Later, check what is still available instead of holding Flowers for a cache option that can no longer appear.",
+          "effect": "Energy and Favonius weapons matter when a team has fewer usual partners.",
+          "notes": "",
           "tags": [
-            "Mystery Caches",
-            "Economy"
+            "Energy",
+            "Equipment"
+          ]
+        },
+        {
+          "id": "borrow-support",
+          "title": "Borrow a strong supporting character",
+          "rank": "Unranked",
+          "effect": "Borrow a strong character who solves a gap in your own roster.",
+          "notes": "",
+          "tags": [
+            "Supporting character"
+          ]
+        },
+        {
+          "id": "team-dependent-blessings",
+          "title": "Choose buffs for your available teams",
+          "rank": "Unranked",
+          "effect": "Choose blessings around your available teams; keep checking what a Mystery Cache adds before committing the next team.",
+          "notes": "",
+          "tags": [
+            "Blessings",
+            "Planning"
+          ]
+        },
+        {
+          "id": "equipment-priority",
+          "title": "Equip damage dealers and supports",
+          "rank": "Unranked",
+          "effect": "Give your damage dealers their necessary equipment, but don't leave supports without enough Energy Recharge to use their abilities.",
+          "notes": "",
+          "tags": [
+            "Equipment",
+            "Energy Recharge"
+          ]
+        },
+        {
+          "id": "alternate-team-members",
+          "title": "Plan teams with alternate characters",
+          "rank": "Unranked",
+          "effect": "Consider alternate characters when planning your teams, including which reaction buffs those teams can use.",
+          "notes": "",
+          "tags": [
+            "Team building",
+            "Reaction buffs"
+          ]
+        },
+        {
+          "id": "reaction-dependent-characters",
+          "title": "Account for reaction-dependent characters",
+          "rank": "Unranked",
+          "effect": "Plan the reactions a character relies on when choosing their teammates. Mualani is one example highlighted in the guides.",
+          "notes": "",
+          "tags": [
+            "Team building",
+            "Reactions"
+          ]
+        },
+        {
+          "id": "buff-effects",
+          "title": "Check what each buff contributes",
+          "rank": "Unranked",
+          "effect": "Check the actual damage and effect of buffs when choosing upgrades for your teams.",
+          "notes": "",
+          "tags": [
+            "Blessings",
+            "Buffs"
           ]
         }
       ]

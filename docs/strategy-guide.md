@@ -94,3 +94,9 @@ on the planner cards remains the user-confirmed trial equipment.
 Character names throughout the roster, setup, assignments, recruitment and notable-character lists link to CrimsonWitch build guides in a new tab. Shared URL aliases in src/characterBuildGuides.ts cover abbreviated display names. Selection controls keep guide activation separate from selection; scripts/character-guide-browser-checks.mjs verifies those interactions.
 
 Challenge Setup places Opening Character Trial Builds directly below Boss preview. Both use arrow controls: bosses collapse to a single scrolling icon row, while trial builds collapse to the title. Trial equipment uses local icons with hover/focus labels, including separate icons for mixed artifact sets. Equipment PNGs in src/assets/trial-equipment come from enka.network/ui; artifact IDs were checked against theBowja/genshin-db. Run scripts/compact-preview-browser-checks.mjs for layout, icon loading, controls and button alignment checks.
+
+## WIP content revision
+
+User requested the live Strategy Guide be labelled WIP, with all previously implemented blessing/cache guidance removed. Both published entry arrays and their previous introductions are cleared; the standalone cache advice callout is also removed. General Tips is the initial tab. Trial builds remain unchanged.
+
+Tip sources: General Tips in Imaginarium Theater Season 30.md (eight points, including the Season 30 enemy-counter subpoints) is the primary source. General Tips in Imaginarium Theater 7.2.md and 6.22.md supplies the recurring topics of alternate teammates/reaction buffs, reaction-dependent characters (Mualani), and checking buff damage. Earlier General Tips in 6.2.md, 6.1.md, 6.0.md and 5.8B.md repeat these topics. The historical outline topics are lightly expanded into readable sentences without importing old-season lineups or numerical claims. Source folder: C:/Users/gregh/Documents/Genshin/Imaginarium Theater Guides.

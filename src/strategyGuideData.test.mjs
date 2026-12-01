@@ -2,14 +2,17 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {publishedStrategy,isStrategyData,visibleStrategyEntries,trialBuildFor} from './strategyGuideData.ts';
 
+
+const populatedFixture=()=>{const data=structuredClone(publishedStrategy);data.sections.blessings.entries=[{id:'fixture-blessing',title:'Reaction blessing',rank:'High priority',effect:'Reaction effect',notes:'',tags:[],season:30}];data.sections.caches.entries=[{id:'fixture-cache',title:'Cache',rank:'Low priority',effect:'Recruitment restriction',notes:'',tags:[]}];return data;};
+
 test('season-specific blessing guidance never leaks into a different or custom rotation',()=>{
-  assert.ok(visibleStrategyEntries(publishedStrategy,'blessings',30).length>0);
-  assert.equal(visibleStrategyEntries(publishedStrategy,'blessings',29).length,0);
-  assert.equal(visibleStrategyEntries(publishedStrategy,'blessings',undefined).length,0);
-  assert.ok(visibleStrategyEntries(publishedStrategy,'caches',29).length>0);
+  assert.ok(visibleStrategyEntries(populatedFixture(),'blessings',30).length>0);
+  assert.equal(visibleStrategyEntries(populatedFixture(),'blessings',29).length,0);
+  assert.equal(visibleStrategyEntries(populatedFixture(),'blessings',undefined).length,0);
+  assert.ok(visibleStrategyEntries(populatedFixture(),'caches',29).length>0);
 });
 test('combined priority and text filters search published notes and tags',()=>{
-  const result=visibleStrategyEntries(publishedStrategy,'caches',30,'  recruitment restriction  ','Low priority');
+  const result=visibleStrategyEntries(populatedFixture(),'caches',30,'  recruitment restriction  ','Low priority');
   assert.ok(result.length>0);
   assert.ok(result.every(entry=>entry.rank==='Low priority'));
   assert.equal(visibleStrategyEntries(publishedStrategy,'tips',30,'unmatched search term').length,0);
@@ -30,5 +33,7 @@ test('the author draft validator rejects malformed sections, duplicate IDs, inva
     data=>{data.sections.blessings.entries[0].rank='unpublished rank';},
     data=>{data.trialBuilds['30'].Furina.weapon=123;},
     data=>{data.sections.blessings.entries[0].season=-1;},
-  ]){const data=structuredClone(publishedStrategy);mutate(data);assert.equal(isStrategyData(data),false);}
+  ]){const data=populatedFixture();mutate(data);assert.equal(isStrategyData(data),false);}
 });
+
+test('WIP publication leaves blessing and cache guidance empty while retaining Markdown-derived tips',()=>{assert.deepEqual(publishedStrategy.sections.blessings.entries,[]);assert.deepEqual(publishedStrategy.sections.caches.entries,[]);assert.ok(visibleStrategyEntries(publishedStrategy,'tips',30,'Favonius').length>0);assert.equal(visibleStrategyEntries(publishedStrategy,'tips',29,'Mountain King').length,0);});
