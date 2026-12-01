@@ -1388,7 +1388,7 @@
               "enemyIds": [
                 "901"
               ],
-              "enemies": "",
+              "enemies": "Wave 1: 2 x Icebound Reflection.",
               "keyRecommendations": [
                 {
                   "label": "Stellar Glimmer",
@@ -1399,7 +1399,7 @@
                 "Pyro"
               ],
               "resistances": "Icebound Reflection: Innate Cryo: Cryo Immune.\nIcebound Reflection: After Stellar Glimmer: Cryo 30%.",
-              "requirements": "",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 25s.\nActive enemies: 2.",
               "notes": "",
               "mechanics": "Icebound Reflection: Stellar Glimmer removes its innate Cryo status.",
               "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
