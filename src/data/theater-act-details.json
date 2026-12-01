@@ -1593,7 +1593,7 @@
                 "Hydro"
               ],
               "resistances": "Fluid Avatar of Lava: Pyro 70%.\nLarge Pyro Slime: Pyro Immune.",
-              "requirements": "Clear: Defend the Ley Line Monolith; defeat opponents to deplete a 3m 20s timer; each defeat removes ?s.\nStar Challenge: Keep the Monolith above 35% HP.\nActive enemies: ?",
+              "requirements": "Clear: Defend the Ley Line Monolith through a 3m 20s countdown; each defeat removes 10s.\nStar Challenge: Keep the Monolith at or above 35% HP.\nActive enemies: 3",
               "notes": "Monolith tip: Taunts can redirect tauntable enemies away from the monolith. Season-eligible options, if owned and selected: Amber (Baron Bunny, 8s), Mona (Mirror Reflection of Doom, 5s), and Lyney (Grin-Malkin Hat, 4s).",
               "mechanics": "Fluid Avatar of Lava: Maintains a constant Pyro status.",
               "stageEffects": ""
