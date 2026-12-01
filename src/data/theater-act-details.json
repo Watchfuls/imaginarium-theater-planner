@@ -1506,7 +1506,7 @@
               ],
               "enemies": "1 x Experimental Field Generator.",
               "resistances": "Experimental Field Generator: Geo 70%.",
-              "requirements": "Star Challenge: Finish within 1m 15s.",
+              "requirements": "Clear: Defeat the Experimental Field Generator within 1m 50s.\nStar Challenge: Finish within 1m 15s.",
               "notes": "",
               "mechanics": "Experimental Field Generator: Gravity Reduction Field lets characters jump higher, and its stronger Geo attacks can be avoided by jumping. Hit it with 3 Pneuma-aligned attacks while the field is active to end the field.",
               "stageEffects": ""
@@ -1572,7 +1572,7 @@
                 "Pyro"
               ],
               "resistances": "Thunderhelm Lawachurl: Electro 50%.\nFrostarm Lawachurl: Cryo 50%.\nBlazing Axe Mitachurl: Physical 30%.\nCrackling Axe Mitachurl: Physical 30%.",
-              "requirements": "Clear: Defend the Ley Line Monolith through a ? countdown; each defeat removes ?s.\nStar Challenge: Keep the Monolith above 35% HP.\nActive enemies: ?",
+              "requirements": "Clear: Defend the Ley Line Monolith through a 3m 20s countdown; each defeat removes 15s.\nStar Challenge: Keep the Monolith at or above 35% HP.\nActive enemies: 3",
               "notes": "Monolith tip: Taunts can redirect tauntable enemies away from the monolith. Season-eligible options, if owned and selected: Amber (Baron Bunny, 8s), Mona (Mirror Reflection of Doom, 5s), and Lyney (Grin-Malkin Hat, 4s).",
               "mechanics": "Frostarm Lawachurl: Its Ward has 30U of Cryo gauge and grants 80% damage reduction while active. The Ward degrades over 1m 30s.\nThunderhelm Lawachurl: Its Ward has 18U of Electro gauge and degrades over 1m 30s.",
               "stageEffects": ""
@@ -1618,10 +1618,11 @@
                 "Pyro"
               ],
               "resistances": "Large Cryo Slime: Cryo Immune.\nCryo Slime: Cryo Immune.\nLarge Hydro Slime: Hydro Immune.\nHydro Slime: Hydro Immune.",
-              "requirements": "Clear: Defend the Ley Line Monolith; defeat opponents to deplete a 4m timer; each defeat removes 3s.\nStar Challenge: Keep the Monolith above 35% HP.\nActive enemies: 5",
+              "requirements": "Clear: Defend the Ley Line Monolith; defeat opponents to deplete a 4m timer; each defeat removes 3s.\nStar Challenge: Keep the Monolith at or above 35% HP.\nActive enemies: 5",
               "notes": "Monolith tip: Taunts can redirect tauntable enemies away from the monolith. Season-eligible options, if owned and selected: Amber (Baron Bunny, 8s), Mona (Mirror Reflection of Doom, 5s), and Lyney (Grin-Malkin Hat, 4s).",
               "mechanics": "Eroding Avatar of Lava: Gains 1% Fury per 1U of Pyro gauge applied. At 20%, 40%, and 60% Fury, it takes True DMG equal to 11.25%, 9%, and 6.75% of its Max HP, respectively; reaching 100% Fury instantly defeats the normal version.\nLarge Cryo Slime: Its Ward has 8U of Cryo gauge and blocks incoming damage.",
-              "stageEffects": ""
+              "stageEffects": "",
+              "battleType": "High-Pressure Defense"
             }
           ]
         },
