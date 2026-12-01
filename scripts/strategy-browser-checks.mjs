@@ -64,8 +64,9 @@ try{
   assert.equal(await live.getByRole('button',{name:'Edit trial builds',exact:true}).count(),0);
   assert.equal(await live.locator('.trial-build-card input').count(),0);
   for(const name of setup.opening){const link=live.locator('.trial-build-card').getByRole('link',{name:name+' build guide on CrimsonWitch (opens in a new tab)',exact:true});assert.equal(await link.getAttribute('href'),'https://www.crimsonwitch.com/'+encodeURIComponent(name));assert.equal(await link.getAttribute('target'),'_blank');assert.equal(await link.getAttribute('rel'),'noopener noreferrer');}
-  await live.getByText('Ballad of the Fjords Â· R1',{exact:true}).waitFor();
-  await live.getByText('2-piece Noblesse Oblige + 2-piece Heart of Depth',{exact:true}).waitFor();
+  await live.getByRole('img',{name:'Trial weapon: Ballad of the Fjords \u00b7 R1',exact:true}).waitFor();
+  await live.getByRole('img',{name:'Artifact set: 2-piece Noblesse Oblige',exact:true}).waitFor();
+  await live.getByRole('img',{name:'Artifact set: 2-piece Heart of Depth',exact:true}).waitFor();
   await live.getByText(/Illuga does not apply Geo from off-field until C2/).waitFor();
   for(const icon of await live.locator('.trial-build-card img').all()){await icon.evaluate(async image=>{image.loading='eager';await image.decode();});}
   await live.locator('.opening-trial-builds').evaluate(element=>window.scrollTo(0,element.getBoundingClientRect().top+scrollY-110));

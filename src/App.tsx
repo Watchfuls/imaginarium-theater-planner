@@ -658,6 +658,7 @@ return <main><SiteHeader stickyHeaderRef={stickyHeaderRef} step={step} canContin
   {import.meta.env.DEV&&privatePreviewStatus&&<p role="status">{privatePreviewStatus}</p>}
   {customSeasonStatus&&<p role="status">{customSeasonStatus}</p>}
   {selectedSeason&&<BossPreview season={selectedSeason} bossData={bossData} difficulty={setup.difficulty} privatePreview={selectedCustomSeason||selectedPrivatePreview} actDetailsData={activeActDetails??undefined} privateEnemies={activeEnemyPreviews}/>}
+  <OpeningTrialBuilds names={selectedOpening} season={selectedCustomSeason||selectedPrivatePreview?undefined:setup.seasonId} data={strategyData} onChange={changeStrategyData} onExport={exportStrategyData}/>
   <div className="settings">
     <div>
       <h3>Difficulty</h3>
@@ -686,7 +687,6 @@ return <main><SiteHeader stickyHeaderRef={stickyHeaderRef} step={step} canContin
       <CharacterSelectionGrid characters={guestOptions} selected={selectedGuests} limit={4} disabled={!hasThreeElements} unavailableNames={unavailableTravelers} onToggle={name=>updateCustomSetup(current=>({...current,guests:toggleArray(current.guests,name,4)}))}/>
     </div>
   </div>
-  <OpeningTrialBuilds names={selectedOpening} season={selectedCustomSeason||selectedPrivatePreview?undefined:setup.seasonId} data={strategyData} onChange={changeStrategyData} onExport={exportStrategyData}/>
   {import.meta.env.DEV&&<BossOverrideEditor data={bossData} seasons={appSeasons} bossCatalog={theaterLineups.bossCatalog} onChange={setBossData}/>}
   <div className="bottom"><button onClick={()=>setStep(1)}>← Characters</button><div className="continue-control">{!canContinueToPlanner&&<p className="selection-help" role="status">{!hasThreeElements?'Select all three featured elements first.':`You need at least ${requirement.minimum} eligible characters at Level ${requirement.minimumLevel}+; currently ${eligibleCount} qualify.`}</p>}<button className="primary" disabled={!canContinueToPlanner} onClick={()=>{if(canContinueToPlanner)setStep(3);}}>Continue to Planner →</button></div></div>
 </section>}

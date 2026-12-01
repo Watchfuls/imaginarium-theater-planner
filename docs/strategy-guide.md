@@ -92,3 +92,5 @@ checked against the public site navigation and returned HTTP 200 on
 on the planner cards remains the user-confirmed trial equipment.
 
 Character names throughout the roster, setup, assignments, recruitment and notable-character lists link to CrimsonWitch build guides in a new tab. Shared URL aliases in src/characterBuildGuides.ts cover abbreviated display names. Selection controls keep guide activation separate from selection; scripts/character-guide-browser-checks.mjs verifies those interactions.
+
+Challenge Setup places Opening Character Trial Builds directly below Boss preview. Both use arrow controls: bosses collapse to a single scrolling icon row, while trial builds collapse to the title. Trial equipment uses local icons with hover/focus labels, including separate icons for mixed artifact sets. Equipment PNGs in src/assets/trial-equipment come from enka.network/ui; artifact IDs were checked against theBowja/genshin-db. Run scripts/compact-preview-browser-checks.mjs for layout, icon loading, controls and button alignment checks.
