@@ -1622,7 +1622,7 @@
               "notes": "Monolith tip: Taunts can redirect tauntable enemies away from the monolith. Season-eligible options, if owned and selected: Amber (Baron Bunny, 8s), Mona (Mirror Reflection of Doom, 5s), and Lyney (Grin-Malkin Hat, 4s).",
               "mechanics": "Eroding Avatar of Lava: Gains 1% Fury per 1U of Pyro gauge applied. At 20%, 40%, and 60% Fury, it takes True DMG equal to 11.25%, 9%, and 6.75% of its Max HP, respectively; reaching 100% Fury instantly defeats the normal version.\nLarge Cryo Slime: Its Ward has 8U of Cryo gauge and blocks incoming damage.",
               "stageEffects": "",
-              "battleType": "High-Pressure Defense"
+              "battleType": "Elite Assault"
             }
           ]
         },
@@ -1914,7 +1914,8 @@
               "requirements": "Clear: Defeat all 9 opponents.\nStar Challenge: Finish within 1m 25s.",
               "notes": "",
               "mechanics": "Stonehide Lawachurl: Its Ward with 20U of Geo gauge enters Stone Force, degrades over 1m 30s, and is most effectively damaged by blunt attacks or Poise DMG.\nRuin Guard: Hitting its exposed weak point twice with attacks dealing more than 80 Poise DMG paralyzes it; the duration is unconfirmed.\nRock Shieldwall Mitachurl: Its Ward with 20U of Geo gauge blocks frontal damage and is weakest to blunt attacks.\nLarge Shatterstone Breacher Primus: During Stressed State, its 6U Geo Ward is weakest to blunt attacks; one Arkhe hit instantly breaks it, paralyzing the Primus and exposing its core; the paralysis duration is unconfirmed.\nShatterstone Breacher Primus: During Stressed State, its 2U Geo Ward is weakest to blunt attacks; one Arkhe hit instantly breaks it, paralyzing the Primus and exposing its core; the paralysis duration is unconfirmed.",
-              "stageEffects": ""
+              "stageEffects": "",
+              "battleType": "Elite Assault"
             }
           ]
         },
