@@ -1898,7 +1898,7 @@
                 "10203",
                 "21102"
               ],
-              "enemies": "",
+              "enemies": "Wave 1: 1 x Stonehide Lawachurl + 2 x Rock Shieldwall Mitachurl.\nWave 2: 2 x Shatterstone Breacher Primus + 1 x Large Shatterstone Breacher Primus.\nWave 3: 1 x Ruin Guard + 2 x Ruin Destroyer.",
               "keyRecommendations": [
                 {
                   "label": "Blunt"
@@ -1911,7 +1911,7 @@
                 "Geo"
               ],
               "resistances": "Stonehide Lawachurl: Physical 50%; Geo 70%.\nRuin Guard: Physical 70%.\nRuin Destroyer: Physical 30%.\nLarge Shatterstone Breacher Primus: Geo 50%.\nShatterstone Breacher Primus: Geo 30%.\nRock Shieldwall Mitachurl: Physical 30%.",
-              "requirements": "",
+              "requirements": "Clear: Defeat all 9 opponents.\nStar Challenge: Finish within 1m 25s.",
               "notes": "",
               "mechanics": "Stonehide Lawachurl: Its Ward with 20U of Geo gauge enters Stone Force, degrades over 1m 30s, and is most effectively damaged by blunt attacks or Poise DMG.\nRuin Guard: Hitting its exposed weak point twice with attacks dealing more than 80 Poise DMG paralyzes it; the duration is unconfirmed.\nRock Shieldwall Mitachurl: Its Ward with 20U of Geo gauge blocks frontal damage and is weakest to blunt attacks.\nLarge Shatterstone Breacher Primus: During Stressed State, its 6U Geo Ward is weakest to blunt attacks; one Arkhe hit instantly breaks it, paralyzing the Primus and exposing its core; the paralysis duration is unconfirmed.\nShatterstone Breacher Primus: During Stressed State, its 2U Geo Ward is weakest to blunt attacks; one Arkhe hit instantly breaks it, paralyzing the Primus and exposing its core; the paralysis duration is unconfirmed.",
               "stageEffects": ""
