@@ -2044,10 +2044,13 @@
                 "Pyro"
               ],
               "resistances": "Cryo Whopperflower: all damage types 35%; Cryo 75%. Paralyzed: Cryo 50%.\nElectro Whopperflower: all damage types 35%; Electro 75%. Paralyzed: Electro 50%.",
-              "requirements": "Clear: Defeat 2 Bounties within 2m.\nStar Challenge: Complete the main objective within 1m 20s.",
+              "requirements": "Clear: Defeat 2 Bounties within 2m.\nStar Challenge: Complete the main objective within 1m 20s.\nActive enemies: 3.",
               "notes": "",
               "mechanics": "Eroding Avatar of Lava: Gains 1% Fury per 1U of Pyro gauge applied. At 20%, 40%, and 60% Fury, it takes True DMG equal to 11.25%, 9%, and 6.75% of its Max HP, respectively; reaching 100% Fury instantly defeats the normal version.\nCryo Whopperflower: Breaking its Ward during its charged attack interrupts it and paralyzes it for about 15s.\nElectro Whopperflower: Breaking its Ward during its charged attack interrupts it and paralyzes it for about 15s.",
-              "stageEffects": ""
+              "stageEffects": "",
+              "bountyEnemyIds": [
+                "62702"
+              ]
             },
             {
               "name": "Enemy lineup 3",
