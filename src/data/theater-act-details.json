@@ -1416,7 +1416,7 @@
               "resistances": "Ruin Destroyer: Physical 30%.\nRuin Hunter: Physical 70%.\nRuin Drake: Skywatch: Physical 70%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Finish within 1m 20s.",
               "notes": "",
-              "mechanics": "Ruin Destroyer: Hitting its exposed weak point twice paralyzes it for roughly 15s.\nRuin Hunter: While airborne, hit its exposed core with a single attack dealing at least 80 Poise DMG to knock it down and paralyze it; the duration is unconfirmed.\nRuin Drake: Skywatch: Hitting its head during Energy Surge, its chest during Missile Barrage, or both wing weak points paralyzes it; the duration is unconfirmed. Absorbing an element grants 40% RES to that element until it is paralyzed.",
+              "mechanics": "Ruin Destroyer: Hitting its exposed weak point twice paralyzes it for roughly 15s.\nRuin Hunter: While airborne, hit its exposed core with a single attack dealing at least 80 Poise DMG to knock it down and paralyze it for a short duration.\nRuin Drake: Skywatch: Hitting its head during Energy Surge, its chest during Missile Barrage, or both wing weak points paralyzes it for a short duration. Absorbing an element grants 40% RES to that element until it is paralyzed.",
               "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters.\nPerformance Restricted Zone deals True DMG for every 2s a character remains in a moving danger zone."
             }
           ]
@@ -1684,7 +1684,7 @@
               "resistances": "Kairagi: Dancing Thunder: Physical -20%.\nKairagi: Fiery Might: Physical -20%.\nNobushi: Jintouban: Physical -20%.\nNobushi: Hitsukeban: Physical -20%.\nNobushi: Kikouban: Physical -20%.\nRock Shieldwall Mitachurl: Physical 30%.",
               "requirements": "Clear: Defeat at least 17 opponents within 2m.\nStar Challenge: Defeat 24 opponents.",
               "notes": "",
-              "mechanics": "Kairagi: Fiery Might: If defeated while Kairagi: Dancing Thunder remains, the survivor heals 50% of its Max HP, gains a 30s Pyro infusion, and becomes Immune to Freeze and other immobilization effects.\nKairagi: Dancing Thunder: If defeated while Kairagi: Fiery Might remains, the survivor heals 50% of its Max HP, gains a 30s Electro infusion, and becomes Immune to Freeze and other immobilization effects.",
+              "mechanics": "Kairagi: Fiery Might: If defeated while Kairagi: Dancing Thunder remains, the survivor heals 50% of its Max HP, gains a 30s Pyro infusion, and becomes Immune to Freeze and other immobilization effects.\nKairagi: Dancing Thunder: If defeated while Kairagi: Fiery Might remains, the survivor heals 50% of its Max HP, gains a 30s Electro infusion, and becomes Immune to Freeze and other immobilization effects.\nRock Shieldwall Mitachurl: Its Ward has 20U of Geo gauge, blocks frontal damage, and is weakest to blunt attacks.\nRock Shield Hilichurl Guard: Its Ward has 8U of Geo gauge, blocks frontal damage, and is weakest to blunt attacks.",
               "stageEffects": "Attendants increase elite ATK and RES by 10% and restore 5% HP every 10s; these benefits end when no Attendants remain."
             }
           ]
@@ -1913,7 +1913,7 @@
               "resistances": "Stonehide Lawachurl: Physical 50%; Geo 70%.\nRuin Guard: Physical 70%.\nRuin Destroyer: Physical 30%.\nLarge Shatterstone Breacher Primus: Geo 50%.\nShatterstone Breacher Primus: Geo 30%.\nRock Shieldwall Mitachurl: Physical 30%.",
               "requirements": "Clear: Defeat all 9 opponents.\nStar Challenge: Finish within 1m 25s.",
               "notes": "",
-              "mechanics": "Stonehide Lawachurl: Its Ward with 20U of Geo gauge enters Stone Force, degrades over 1m 30s, and is most effectively damaged by blunt attacks or Poise DMG.\nRuin Guard: Hitting its exposed weak point twice with attacks dealing more than 80 Poise DMG paralyzes it; the duration is unconfirmed.\nRock Shieldwall Mitachurl: Its Ward with 20U of Geo gauge blocks frontal damage and is weakest to blunt attacks.\nLarge Shatterstone Breacher Primus: During Stressed State, its 6U Geo Ward is weakest to blunt attacks; one Arkhe hit instantly breaks it, paralyzing the Primus and exposing its core; the paralysis duration is unconfirmed.\nShatterstone Breacher Primus: During Stressed State, its 2U Geo Ward is weakest to blunt attacks; one Arkhe hit instantly breaks it, paralyzing the Primus and exposing its core; the paralysis duration is unconfirmed.",
+              "mechanics": "Stonehide Lawachurl: Its Ward with 20U of Geo gauge enters Stone Force, degrades over 1m 30s, and is most effectively damaged by blunt attacks or Poise DMG.\nRuin Guard: Hitting its exposed weak point twice with attacks dealing more than 80 Poise DMG paralyzes it for a short duration.\nRock Shieldwall Mitachurl: Its Ward with 20U of Geo gauge blocks frontal damage and is weakest to blunt attacks.\nLarge Shatterstone Breacher Primus: During Stressed State, its 6U Geo Ward is weakest to blunt attacks; one Arkhe hit instantly breaks it, paralyzing the Primus for a short duration and exposing its core.\nShatterstone Breacher Primus: During Stressed State, its 2U Geo Ward is weakest to blunt attacks; one Arkhe hit instantly breaks it, paralyzing the Primus for a short duration and exposing its core.",
               "stageEffects": "",
               "battleType": "Elite Assault"
             }
@@ -2098,7 +2098,7 @@
               "resistances": "Gluttonous Yumkasaur Mountain King: Dendro 70%.",
               "requirements": "Clear: Defeat the boss within 1m 50s.\nStar Challenge: Defeat all opponents within 1m 15s.",
               "notes": "",
-              "mechanics": "Flamegranates: The boss spits three Flamegranates. Hitting a fruit with Pyro as it appears makes it explode, dealing Pyro DMG to the boss and some DMG to nearby characters. If the boss has Hydro applied, the explosion can trigger Vaporize. Hitting a fruit with Pyro just before the boss eats it instead deals True Pyro DMG equal to 5% of the boss's Max HP. Igniting all three during the triple spit paralyzes it for longer (duration unconfirmed); if fewer than two are ignited, it performs the empowered opening attack.\nSpin Attack: Standing behind the boss makes it turn to face you, which can delay its spin attack.",
+              "mechanics": "Flamegranates: The boss spits three Flamegranates. Hitting a fruit with Pyro as it appears makes it explode, dealing Pyro DMG to the boss and some DMG to nearby characters. If the boss has Hydro applied, the explosion can trigger Vaporize. Hitting a fruit with Pyro just before the boss eats it instead deals True Pyro DMG equal to 5% of the boss's Max HP. Igniting all three during the triple spit paralyzes it for a short duration; if fewer than two are ignited, it performs the empowered opening attack.\nSpin Attack: Standing behind the boss makes it turn to face you, which can delay its spin attack.",
               "stageEffects": ""
             }
           ]
