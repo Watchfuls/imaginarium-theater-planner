@@ -100,3 +100,12 @@ Challenge Setup places Opening Character Trial Builds directly below Boss previe
 User requested the live Strategy Guide be labelled WIP, with all previously implemented blessing/cache guidance removed. Both published entry arrays and their previous introductions are cleared; the standalone cache advice callout is also removed. General Tips is the initial tab. Trial builds remain unchanged.
 
 Tip sources: General Tips in Imaginarium Theater Season 30.md (eight points, including the Season 30 enemy-counter subpoints) is the primary source. General Tips in Imaginarium Theater 7.2.md and 6.22.md supplies the recurring topics of alternate teammates/reaction buffs, reaction-dependent characters (Mualani), and checking buff damage. Earlier General Tips in 6.2.md, 6.1.md, 6.0.md and 5.8B.md repeat these topics. The historical outline topics are lightly expanded into readable sentences without importing old-season lineups or numerical claims. Source folder: C:/Users/gregh/Documents/Genshin/Imaginarium Theater Guides.
+
+## General Tips document update — 2 December 2026
+
+Expanded General Tips from the user-approved Google Doc, Imaginarium Theater – General Guide Notes:
+https://docs.google.com/document/d/160f808pgkXZz3lSKBqZHNh8BnjPJZH8Os76Uj_yolpo/edit
+
+Merged overlapping planning, defensive-role, borrowing, blessing and equipment advice into existing cards. Added Monolith utility (Season 30 only), support artifact sets, Arcana timing and rewind-checkpoint reminders. Existing IDs, trial builds and season-specific enemy tips are preserved. Blessing and Mystery Cache sections remain WIP.
+
+The source explicitly marks several mechanics for verification. Deferred exact cache prices/reward pools, blessing-level formulas, doubled guest-star bonuses, rewind counts/checkpoint examples, and unnamed character/enemy examples. Cache-specific advice remains deferred alongside the WIP cache section. These are editorial follow-ups, not published claims. The general tips are paraphrased from the user's notes without independent mechanics research.

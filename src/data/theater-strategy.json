@@ -16,8 +16,8 @@
           "id": "plan-your-teams",
           "title": "Plan your teams before spending uses",
           "rank": "Unranked",
-          "effect": "Plan teams before spending your strongest characters' uses.",
-          "notes": "Each character normally has two stage uses. Account for the Lunar challenges in that plan.",
+          "effect": "Plan backwards from boss mechanics and reserve key characters for the acts where they matter.",
+          "notes": "Each character normally has two stage uses. Include the Lunar challenges when planning your teams. Use weaker or otherwise unplanned characters in easier early acts to preserve your strongest options for later.",
           "tags": [
             "Planning",
             "Vigor"
@@ -40,7 +40,7 @@
           "title": "Balance damage dealers and supports",
           "rank": "Unranked",
           "effect": "Keep a balance of damage dealers and supports as you recruit.",
-          "notes": "",
+          "notes": "Keep healers and other defensive tools available for mandatory mechanics and Lunar Arcana stages. A team that survives and meets the encounter requirements can be more useful than another damage dealer.",
           "tags": [
             "Recruitment",
             "Team building"
@@ -50,8 +50,8 @@
           "id": "energy-favonius",
           "title": "Energy and Favonius weapons",
           "rank": "Unranked",
-          "effect": "Energy and Favonius weapons matter when a team has fewer usual partners.",
-          "notes": "",
+          "effect": "Build enough Energy Recharge for unfamiliar teams, which may lack your usual batteries or same-element teammates.",
+          "notes": "Extra Energy Recharge can make rotations more reliable even at the cost of some damage stats.\nFavonius weapons can help generate particles when the wielder triggers the passive with a critical hit. Allow enough Crit Rate and field time to activate it; refinement and cooldown also matter.",
           "tags": [
             "Energy",
             "Equipment"
@@ -61,8 +61,8 @@
           "id": "borrow-support",
           "title": "Borrow a strong supporting character",
           "rank": "Unranked",
-          "effect": "Borrow a strong character who solves a gap in your own roster.",
-          "notes": "",
+          "effect": "Borrow a character who covers a missing enemy mechanic or team role.",
+          "notes": "Consider the stages you still need to clear before choosing a supporting character. Healing, shield breaking or reaction access may solve a bigger problem than extra damage alone.",
           "tags": [
             "Supporting character"
           ]
@@ -82,8 +82,8 @@
           "id": "equipment-priority",
           "title": "Equip damage dealers and supports",
           "rank": "Unranked",
-          "effect": "Give your damage dealers their necessary equipment, but don't leave supports without enough Energy Recharge to use their abilities.",
-          "notes": "",
+          "effect": "Prioritise strong weapons and artifacts on the characters contributing most of your team's damage.",
+          "notes": "Less-invested supports can still contribute through suitable support artifact sets. Check the set's activation conditions and which teammates benefit.\nSome set bonuses work with level-zero artifacts, but supports may still need upgraded pieces for survival, Energy Recharge or the stats required to trigger their effects.\nA weapon used mainly for its passive may be useful at low level; level it when its stats are needed for the character's role.",
           "tags": [
             "Equipment",
             "Energy Recharge"
@@ -116,10 +116,58 @@
           "title": "Check what each buff contributes",
           "rank": "Unranked",
           "effect": "Check the actual damage and effect of buffs when choosing upgrades for your teams.",
-          "notes": "",
+          "notes": "Direct damage from blessings can help weaker teams, while stronger teams may gain more from buffs that amplify their own damage. Choose effects your recruited characters can actually trigger.",
           "tags": [
             "Blessings",
             "Buffs"
+          ]
+        },
+        {
+          "id": "monolith-utility-s30",
+          "title": "Use utility to protect the Monolith",
+          "rank": "Unranked",
+          "effect": "Season 30 Act 4 can be a place to use less-invested characters while preserving stronger damage dealers.",
+          "notes": "Taunts and enemy control can help protect the Monolith. Check your chosen stage's objectives and keep enough damage to handle its enemies.",
+          "tags": [
+            "Monolith",
+            "Team building",
+            "Season 30"
+          ],
+          "season": 30
+        },
+        {
+          "id": "support-artifact-sets",
+          "title": "Choose support sets for the team",
+          "rank": "Unranked",
+          "effect": "Support sets can make a less-invested character valuable even when their personal damage is low.",
+          "notes": "Consider sets such as Tenacity of the Millelith, Deepwood Memories, Instructor, The Exile and Viridescent Venerer when their effects suit the team. Check that the wearer can activate the bonus and that the relevant teammates benefit.",
+          "tags": [
+            "Equipment",
+            "Artifacts",
+            "Supports"
+          ]
+        },
+        {
+          "id": "arcana-timing",
+          "title": "Plan when to tackle Lunar Arcana",
+          "rank": "Unranked",
+          "effect": "When your run allows it, consider building up more blessings before attempting a difficult Lunar Arcana stage.",
+          "notes": "Reserve the healers and defensive utility needed for sustained damage or healing checks. Include these stages in your character-use plan.",
+          "tags": [
+            "Lunar Arcana",
+            "Planning",
+            "Healing"
+          ]
+        },
+        {
+          "id": "rewind-checkpoints",
+          "title": "Check the checkpoint before rewinding",
+          "rank": "Unranked",
+          "effect": "A rewind can undo more progress than simply retrying the current act.",
+          "notes": "Check the destination before using a rewind, and account for any character choices and Lunar Arcana clears you may need to repeat.",
+          "tags": [
+            "Rewinds",
+            "Planning"
           ]
         }
       ]
