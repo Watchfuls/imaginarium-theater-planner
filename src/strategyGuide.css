@@ -14,3 +14,6 @@
 .opening-trial-builds{margin:18px 0;padding:16px;border:1px solid var(--ink-39435a);background:var(--ink-1b2233);border-radius:12px}.opening-trial-builds .sectionhead{margin:0}.opening-trial-builds .sectionhead h3{margin:0 0 4px;font-size:inherit}.opening-trial-builds .sectionhead p{margin:0;font-size:12px}.opening-trial-builds.preview-collapsed .sectionhead h3{margin:0}.opening-trial-builds.preview-collapsed .sectionhead{min-height:34px}.opening-trial-builds .trial-build-grid{margin-bottom:0}
 
 .act-picker>.act-clear-button{display:grid;place-items:center;flex:0 0 26px;width:26px;height:30px;min-width:0;padding:0;line-height:1}.act-clear-button svg{display:block;pointer-events:none}
+
+.strategy-tips-list{max-width:90ch}.strategy-tip-section{margin:30px 0}.strategy-tip-section>h4{font-size:20px;line-height:1.4;margin:0 0 20px}.strategy-tip{margin:0 0 22px}.strategy-tip h5{font-size:16px;line-height:1.5;margin:0 0 8px}.strategy-tip ul{margin:0;padding-left:24px}.strategy-tip li{font-size:16px;line-height:1.7;margin:6px 0;overflow-wrap:anywhere}
+.strategy-tips-list>.strategy-tip-section{border:0;border-radius:0;background:none;box-shadow:none;padding:0}.strategy-tip-section>h4,.strategy-tip h5{font-weight:650}

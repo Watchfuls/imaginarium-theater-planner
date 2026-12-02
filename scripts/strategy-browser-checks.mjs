@@ -17,7 +17,7 @@ try{
   const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.goto(base);console.log('CHECK guide navigation and filters');await page.getByRole('button',{name:'6 Strategy Guide (WIP)',exact:true}).click();
   await page.getByRole('heading',{name:'Strategy Guide (WIP)',exact:true}).waitFor();
-  assert.ok(await page.locator('.strategy-card').count()>0);
+  assert.ok(await page.locator('.strategy-tip').count()>0);
   await page.getByRole('tab',{name:'Mystery Caches',exact:true}).click();
   assert.equal(await page.locator('.strategy-card').count(),0);
   assert.equal(await page.getByRole('combobox',{name:'Priority filter',exact:true}).count(),0);
@@ -25,11 +25,12 @@ try{
   assert.equal(await page.locator('.strategy-card').count(),0);
   await page.getByRole('tab',{name:'General Tips',exact:true}).click();
   await page.getByRole('heading',{name:'Plan your teams before spending uses'}).waitFor();
-  await page.getByRole('searchbox').fill('Favonius');
-  assert.equal(await page.locator('.strategy-card').count(),1);
-  await page.getByRole('searchbox').fill('unmatched search');
-  await page.getByText('No guidance matches these filters.').waitFor();
-  await page.getByRole('searchbox').fill('');
+  assert.equal(await page.getByRole('searchbox').count(),0);
+  assert.equal(await page.locator('.strategy-tags').count(),0);
+  assert.equal(await page.locator('.strategy-card').count(),0);
+  assert.equal(await page.locator('.strategy-tip-section>h4').count(),4);
+  assert.equal(await page.locator('.strategy-tip h5').count(),await page.locator('.strategy-tip').count());
+  await page.locator('.strategy-tips-list').screenshot({path:`${out}/general-tips-list.png`});
   await page.getByRole('button',{name:'Edit published guidance',exact:true}).click();
   console.log('CHECK published author draft');const note=page.getByRole('textbox',{name:/^Published notes for /}).first();await note.fill('Author test note');
   await page.getByRole('button',{name:'Preview guidance',exact:true}).click();
@@ -63,7 +64,7 @@ try{
   await live.getByRole('button',{name:'6 Strategy Guide (WIP)',exact:true}).click();
   assert.equal(await live.getByRole('button',{name:'Edit published guidance',exact:true}).count(),0);
   assert.equal(await live.locator('.strategy-guide textarea').count(),0);
-  assert.equal(await live.locator('.strategy-card').count()>0,true);
+  assert.equal(await live.locator('.strategy-tip').count()>0,true);
   await live.getByRole('button',{name:'2 Challenge Setup',exact:true}).click();
   assert.equal(await live.getByRole('button',{name:'Edit trial builds',exact:true}).count(),0);
   assert.equal(await live.locator('.trial-build-card input').count(),0);
