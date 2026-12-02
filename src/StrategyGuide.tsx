@@ -8,7 +8,7 @@ const tipSections=[
   {title:'Character and team management',ids:['plan-your-teams','save-tools-s30','balance-your-cast','alternate-team-members','reaction-dependent-characters','borrow-support','monolith-utility-s30']},
   {title:'Blessings and buffs',ids:['team-dependent-blessings','buff-effects']},
   {title:'Lunar Arcana and rewinds',ids:['arcana-timing','rewind-checkpoints']},
-  {title:'Character builds and equipment',ids:['equipment-priority','support-artifact-sets','energy-favonius']},
+  {title:'Character builds and equipment',ids:['build-for-role','equipment-priority','support-artifact-sets','energy-favonius']},
 ];
 
 function TipsList({entries}:{entries:StrategyEntry[]}){

@@ -79,6 +79,14 @@
           ]
         },
         {
+          "id": "build-for-role",
+          "title": "Build characters for their intended role",
+          "rank": "Unranked",
+          "effect": "As you plan each team, decide how each character will be used and choose their artifacts and stats for that role.",
+          "notes": "For example, will Mavuika be an on-field damage dealer with Obsidian Codex, or a support with Scroll of the Hero of Cinder City?\nWill she trigger Vaporize or Melt? Elemental Mastery can help those reactions, but it will not improve her damage if she is not triggering reactions that benefit from it.\nKnowing the right build for the character's role and team can make a huge difference to their damage.",
+          "tags": []
+        },
+        {
           "id": "equipment-priority",
           "title": "Equip damage dealers and supports",
           "rank": "Unranked",
