@@ -118,6 +118,11 @@
       "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/c/cb/Flow-Inverted_Wayob_Manifestation_Icon.png/revision/latest?cb=20240828020059"
     },
     {
+      "name": "Chimeric Shellspinner",
+      "type": "Boss",
+      "iconUrl": null
+    },
+    {
       "name": "Chimeric Winged Lion",
       "type": "Boss",
       "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/f/fa/Chimeric_Winged_Lion_Icon.png/revision/latest?cb=20260810043855"
