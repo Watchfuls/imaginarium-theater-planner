@@ -1,0 +1,199 @@
+/* Workbench structure with the Theater palette and portrait selection. */
+:root[data-design='workbench'] {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--stage-ink);
+  --stage-page: #16161e;
+  --stage-surface: #20202a;
+  --stage-raised: #292934;
+  --stage-rule: #e4dfef24;
+  --stage-accent: #d7be8b;
+  --stage-muted: #ada8b7;
+  --stage-ink: #eeeaf1;
+  --stage-secondary: #cdc7d4;
+  --stage-selected: #d7be8b12;
+  --stage-strong-rule: #7e748b;
+
+  /* Existing components share these semantic surfaces instead of their old blue/purple palette. */
+  --ink-e9ecf6: var(--stage-ink);
+  --ink-eeeaf5: var(--stage-ink);
+  --ink-0d111c: var(--stage-page);
+  --ink-11121e: var(--stage-page);
+  --ink-151b2a: var(--stage-surface);
+  --ink-1b2233: var(--stage-surface);
+  --ink-191b2a: var(--stage-surface);
+  --ink-202335: var(--stage-surface);
+  --ink-20283a: var(--stage-raised);
+  --ink-293147: var(--stage-raised);
+  --ink-202739: var(--stage-raised);
+  --ink-30384d: var(--stage-rule);
+  --ink-39435a: var(--stage-rule);
+  --ink-51475e: var(--stage-rule);
+  --ink-53607c: var(--stage-strong-rule);
+  --ink-a2abc2: var(--stage-muted);
+  --ink-c4bfd1: var(--stage-muted);
+  --ink-cbd2e2: var(--stage-secondary);
+  --ink-bac3d6: var(--stage-secondary);
+  --ink-c8c1d3: var(--stage-secondary);
+  --ink-d9c9f8: var(--stage-ink);
+  --ink-cbb9f3: var(--stage-accent);
+  --ink-cbb5ff: var(--stage-accent);
+  --ink-bca5f4: var(--stage-accent);
+  --ink-cbb98f: var(--stage-accent);
+  --ink-a78be5: var(--stage-accent);
+  --ink-9c83db: var(--stage-accent);
+  --ink-8066bd: var(--stage-accent);
+  --ink-c7a4ff: var(--stage-accent);
+  --ink-383047: var(--stage-selected);
+  --ink-302744: var(--stage-selected);
+  --ink-564678: var(--stage-rule);
+}
+:root[data-theme='light'][data-design='workbench'] {
+  --stage-page: #f1ede4;
+  --stage-surface: #faf7f0;
+  --stage-raised: #e9e3d7;
+  --stage-rule: #493b292b;
+  --stage-accent: #785a2b;
+  --stage-muted: #70665c;
+  --stage-ink: #302c29;
+  --stage-secondary: #544d47;
+  --stage-selected: #785a2b0c;
+  --stage-strong-rule: #a79985;
+}
+
+/* One type scale and control treatment across every section. */
+[data-design='workbench'] main { max-width: 1520px; padding: 18px 32px; }
+[data-design='workbench'] :is(button, select, input, textarea) { font-family: inherit; }
+[data-design='workbench'] :where(button, select, input[type='text'], input[type='search'], textarea) {
+  border-radius: 5px;
+  border-color: var(--stage-rule);
+  color: var(--stage-ink);
+}
+[data-design='workbench'] button { font-size: 13px; line-height: 1.4; }
+[data-design='workbench'] button:hover:not(:disabled) { border-color: var(--stage-strong-rule); }
+[data-design='workbench'] button:disabled { cursor: not-allowed; }
+[data-design='workbench'] :is(input[type='text'], input[type='search'], select, textarea) { background: var(--stage-surface); }
+[data-design='workbench'] input::placeholder { color: var(--stage-muted); opacity: 1; }
+[data-design='workbench'] input[type='checkbox'] { accent-color: var(--stage-accent); }
+[data-design='workbench'] :is(button, input, select, textarea, summary, a):focus-visible { outline: 2px solid var(--stage-accent); outline-offset: 3px; }
+:root[data-design='workbench'] .primary {
+  background: var(--stage-accent);
+  border-color: var(--stage-accent);
+  color: var(--stage-page);
+  font-weight: 600;
+}
+[data-design='workbench'] .quiet-action { background: transparent; border-color: transparent; color: var(--stage-muted); }
+[data-design='workbench'] .quiet-action:hover { color: var(--stage-ink); background: var(--stage-selected); }
+[data-design='workbench'] .chips button.selected {
+  background: var(--stage-selected);
+  border-color: var(--stage-accent);
+  color: var(--stage-ink);
+}
+[data-design='workbench'] main>section h2 { font: 600 24px/1.3 'Segoe UI', system-ui, sans-serif; color: var(--stage-ink); letter-spacing: -.5px; }
+[data-design='workbench'] main>section>p,
+[data-design='workbench'] .sectionhead>div>p { font-size: 13px; line-height: 1.6; color: var(--stage-muted); }
+[data-design='workbench'] :is(.selection-help, .selection-empty, .note) { line-height: 1.6; }
+[data-design='workbench'] .sectionhead { gap: 16px; }
+[data-design='workbench'] .sectionhead .actions { align-items: center; }
+
+/* Compact masthead and a single navigation baseline. */
+[data-design='workbench'] .app-header header { min-height: 84px; padding: 8px 0 18px; }
+[data-design='workbench'] .app-header::before { display: none; }
+[data-design='workbench'] .app-header h1 { font: 600 24px/1.25 'Segoe UI', system-ui, sans-serif; color: var(--stage-ink); letter-spacing: -.6px; }
+[data-design='workbench'] .theater-emblem { width: 40px; height: 48px; }
+[data-design='workbench'] .theater-heading { gap: 14px; }
+[data-design='workbench'] .app-header .eyebrow { color: var(--stage-muted); font-size: 10px; letter-spacing: .65px; }
+[data-design='workbench'] .app-header .theater-heading-copy>p:last-child { display: none; }
+[data-design='workbench'] .app-header header>.header-right { flex-direction: row; align-items: center; gap: 18px; }
+[data-design='workbench'] .app-header .version { display: none; }
+[data-design='workbench'] .app-header .related-sites { font-size: 12px; color: var(--stage-muted); }
+[data-design='workbench'] .theme-toggle { min-height: 34px; padding: 6px 10px; font-size: 12px; }
+[data-design='workbench'] .app-navigation nav button { min-height: 48px; font-size: 13px; border-radius: 0; }
+[data-design='workbench'] .app-navigation .nav-theater-icon { width: 22px; height: 22px; }
+[data-design='workbench'] .app-navigation nav button.active { font-weight: 600; }
+[data-design='workbench'] .backup-controls { margin-bottom: 22px; padding: 10px 0; }
+[data-design='workbench'] .backup-controls>summary { font-size: 12px; }
+
+/* Open Theater surfaces with Workbench's compact portrait-and-name rows. */
+[data-design='workbench'] .characters-heading::before { display: none; }
+[data-design='workbench'] .roster-library>.sectionhead { padding: 0 0 4px; }
+[data-design='workbench'] .roster-library>.sectionhead p { margin: 8px 0 12px; }
+[data-design='workbench'] .roster-instruction { margin-left: 16px; }
+[data-design='workbench'] .roster-library>.toolbar { padding: 12px 0; margin: 8px 0 20px; gap: 10px; }
+[data-design='workbench'] .roster-library>.toolbar>input { padding: 10px 12px; background: var(--stage-surface); }
+[data-design='workbench'] .roster-library .toolbar>label { font-size: 12px; gap: 6px; }
+[data-design='workbench'] .roster-library>.characters:not(.selection-grid):not(.chosen-grid) { grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 8px; }
+[data-design='workbench'] .roster-library .character { display: grid; grid-template-columns: minmax(0, 1fr) 72px; align-items: center; gap: 8px; padding: 10px 30px 10px 10px; background: transparent; border-color: transparent; border-radius: 3px; }
+[data-design='workbench'] .roster-library .character.owned { background: transparent; border-color: transparent; }
+[data-design='workbench'] .roster-library .character.owned::before { content: ''; position: absolute; left: 0; top: calc(50% - 14px); height: 28px; border-left: 2px solid var(--stage-accent); }
+[data-design='workbench'] .roster-library .character:hover,
+[data-design='workbench'] .roster-library .character:focus-within { background: var(--stage-selected); }
+[data-design='workbench'] .roster-library .character-top { display: grid; grid-template-columns: 48px minmax(0, 1fr); grid-template-rows: auto auto; gap: 3px 10px; text-align: left; align-items: center; }
+[data-design='workbench'] .roster-library .character-icon { grid-row: 1 / span 2; width: 48px; height: 48px; border-radius: 3px; background: var(--stage-raised); }
+[data-design='workbench'] .roster-library .character-top strong { display: block; grid-column: 2; grid-row: 1; font: 500 13px/1.3 'Segoe UI', system-ui, sans-serif; min-height: 0; overflow-wrap: anywhere; }
+[data-design='workbench'] .roster-library .element { grid-column: 2; grid-row: 2; font-size: 10px; gap: 4px; }
+[data-design='workbench'] .roster-library .character .level-control { display: grid; grid-template-columns: 1fr; gap: 0; padding: 0; border: 0; font-size: 10px; }
+[data-design='workbench'] .roster-library .character .level-control select { padding: 5px 3px; font-size: 12px; border-color: transparent; background: transparent; }
+[data-design='workbench'] .roster-library .character .level-control select:hover,
+[data-design='workbench'] .roster-library .character .level-control select:focus-visible { border-color: var(--stage-rule); background: var(--stage-surface); }
+[data-design='workbench'] .ownership-status { top: 50%; right: 7px; transform: translateY(-50%); width: 16px; height: 16px; font-size: 12px; }
+.ownership-status svg { display: block; width: 12px; height: 12px; }
+
+/* Setup and planning use the same quiet surfaces and selection colours. */
+[data-design='workbench'] :is(.lineup-source, .eligibility, .trial-build-card, .boss-preview-card, .act-detail-card, .strategy-card, .strategy-callout) {
+  background: var(--stage-surface);
+  border-color: var(--stage-rule);
+  border-radius: 5px;
+}
+[data-design='workbench'] .eligibility { font-family: inherit; border: 1px solid var(--stage-rule); padding: 20px; }
+[data-design='workbench'] .eligibility h3 { margin-top: 0; font-size: 14px; }
+[data-design='workbench'] .eligibility .big { font-size: 30px; font-weight: 600; letter-spacing: -1px; }
+[data-design='workbench'] .eligibility small { font-size: 12px; line-height: 1.6; }
+[data-design='workbench'] .lineup-source { padding: 16px; }
+[data-design='workbench'] :is(.boss-preview-entry, .act-details a, .strategy-tip a) { color: var(--stage-accent); }
+[data-design='workbench'] :is(.trial-build-card, .boss-preview-card) { border: 1px solid var(--stage-rule); }
+[data-design='workbench'] .character-build-link { text-decoration-color: var(--stage-rule); }
+[data-design='workbench'] .character-build-link:hover { color: var(--stage-accent); text-decoration-color: var(--stage-accent); }
+[data-design='workbench'] :is(.selection-grid .character, .chosen-card, .act) { border-radius: 5px; background: var(--stage-surface); border-color: var(--stage-rule); }
+[data-design='workbench'] .selection-grid .character.owned { border-color: var(--stage-accent); background: var(--stage-selected); }
+[data-design='workbench'] .chosen-card.owned { border-color: var(--stage-accent); box-shadow: inset 0 -2px var(--stage-accent); }
+[data-design='workbench'] .chosen-number { background: var(--stage-accent); color: var(--stage-page); }
+[data-design='workbench'] .chosen-tag { color: var(--stage-secondary); background: var(--stage-selected); border-color: var(--stage-rule); }
+[data-design='workbench'] :is(.borrowed-trigger, .act-picker-trigger, .planner-choice-dropdown>summary, .recruitment-settings) { border-radius: 5px; border-color: var(--stage-rule); }
+[data-design='workbench'] :is(.borrowed-menu, .act-picker-menu, .planner-encounter-options) { background: var(--stage-surface); border-color: var(--stage-strong-rule); border-radius: 5px; }
+[data-design='workbench'] .act-detail-card { border: 1px solid var(--stage-rule); padding: 20px; }
+[data-design='workbench'] .act-detail-card .act-detail-heading h3 { font: 600 20px/1.3 'Segoe UI', system-ui, sans-serif; color: var(--stage-ink); }
+[data-design='workbench'] .act-choice-heading h4 { font-size: 14px; }
+[data-design='workbench'] .act-detail-field { font-size: 13px; line-height: 1.6; }
+[data-design='workbench'] .act-enemy-portrait figcaption { font-size: 12px; line-height: 1.5; }
+[data-design='workbench'] .act-enemy-portrait figcaption a { color: var(--stage-secondary); }
+[data-design='workbench'] .act-mechanics-subsection { border-color: var(--stage-rule); }
+[data-design='workbench'] .strategy-tabs button { border-radius: 5px; background: var(--stage-surface); }
+[data-design='workbench'] .strategy-tabs button[aria-selected='true'] { background: var(--stage-selected); border-color: var(--stage-accent); color: var(--stage-ink); }
+[data-design='workbench'] .strategy-tabs button>span { font-size: 16px; }
+[data-design='workbench'] .strategy-tabs button>small { font-size: 13px; color: var(--stage-muted); }
+[data-design='workbench'] .strategy-eyebrow { font-size: 10px; color: var(--stage-muted); letter-spacing: .8px; }
+[data-design='workbench'] .strategy-tip-section>h4 { font-size: 18px; }
+[data-design='workbench'] .strategy-tip h5 { font-size: 14px; }
+[data-design='workbench'] .strategy-tip li { font-size: 14px; line-height: 1.75; }
+[data-design='workbench'] main>footer { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--stage-rule); font-size: 12px; line-height: 1.7; }
+
+@media (max-width: 1100px) {
+  [data-design='workbench'] main { padding: 18px 24px; }
+  [data-design='workbench'] .app-header header>.header-right { gap: 10px; }
+  [data-design='workbench'] .app-navigation nav button { padding: 10px 8px; font-size: 12px; }
+}
+@media (max-width: 700px) {
+  [data-design='workbench'] main { padding: 14px 16px; }
+  [data-design='workbench'] .app-header header { min-height: 0; padding-bottom: 12px; gap: 14px; }
+  [data-design='workbench'] .app-header h1 { font-size: 22px; }
+  [data-design='workbench'] .app-header .eyebrow { font-size: 9px; letter-spacing: .3px; }
+  [data-design='workbench'] .app-header header>.header-right { margin-left: 0; gap: 16px; }
+  [data-design='workbench'] .app-navigation.is-sticky nav button { font-size: 10px; min-height: 56px; }
+  [data-design='workbench'] .roster-library>.characters:not(.selection-grid):not(.chosen-grid) { grid-template-columns: 1fr; }
+  [data-design='workbench'] .roster-library .character { grid-template-columns: minmax(0, 1fr) 70px; }
+  [data-design='workbench'] .roster-library .character-icon { width: 48px; height: 48px; }
+  [data-design='workbench'] .roster-instruction { display: block; margin: 4px 0 0; }
+  [data-design='workbench'] .act-detail-card { padding: 14px; }
+}

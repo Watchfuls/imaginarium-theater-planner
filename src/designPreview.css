@@ -1,0 +1,109 @@
+/* Imported only by the development preview component. */
+body { padding-bottom: 110px; }
+.design-preview-picker,
+.design-preview-reopen {
+  position: fixed;
+  bottom: 16px;
+  z-index: 200;
+  color: #f4f1ea;
+  background: #24232a;
+  border: 1px solid #77717e;
+  border-radius: 8px;
+  box-shadow: 0 5px 28px #0005;
+  font: 13px/1.4 system-ui, sans-serif;
+}
+.design-preview-picker {
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1100px, calc(100% - 24px));
+  padding: 14px 18px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 6px 24px;
+  align-items: center;
+}
+.design-preview-caption { grid-row: span 2; display: grid; gap: 3px; }
+.design-preview-caption strong { font-size: 12px; }
+.design-preview-caption>span { font-size: 11px; color: #bcb6c6; }
+.design-preview-options { display: grid; grid-template-columns: repeat(var(--preview-count, 5), minmax(0, 1fr)); gap: 6px; }
+.design-preview-picker button,
+.design-preview-reopen { font: inherit; padding: 8px 12px; min-height: 36px; }
+.design-preview-options button { min-width: 0; background: transparent; color: #e8e2ee; border: 1px solid #635e6c; border-radius: 4px; white-space: nowrap; }
+.design-preview-options button[aria-pressed='true'] { background: #e4cc9e; color: #24232a; border-color: #e4cc9e; }
+.design-preview-options button>span { font-size: 10px; opacity: .7; margin-right: 4px; }
+.design-preview-picker>p { margin: 0; color: #bcb6c6; font: 11px/1.4 system-ui, sans-serif; grid-column: 2; }
+.design-preview-picker .design-preview-hide { background: transparent; color: #c9c2d1; border: 0; grid-column: 3; grid-row: 1 / span 2; font-size: 11px; }
+.design-preview-reopen { right: 16px; }
+
+/* 02: a printed Theater program, with illustration and editorial scale. */
+:root[data-design='playbill'] {
+  --stage-page: #251e21;
+  --stage-surface: #30272a;
+  --stage-raised: #3d3033;
+  --stage-rule: #cbb28d30;
+  --stage-accent: #edc38d;
+  --stage-muted: #bfaeaa;
+  --stage-selected: #edc38d10;
+}
+:root[data-theme='light'][data-design='playbill'] {
+  --stage-page: #e9dfcd;
+  --stage-surface: #f4eddc;
+  --stage-raised: #dfd0b7;
+  --stage-rule: #6b432a36;
+  --stage-accent: #8b472b;
+  --stage-muted: #79604d;
+  --stage-selected: #8b472b0a;
+}
+[data-design='playbill'] main { max-width: 1400px; padding-top: 32px; }
+:root[data-design='playbill'] .app-header { border-top: 3px double var(--stage-accent); border-bottom: 1px solid var(--stage-rule); }
+[data-design='playbill'] .app-header header { min-height: 185px; padding: 20px 18px 24px; }
+[data-design='playbill'] .app-header h1 { font-size: clamp(30px, 3.5vw, 48px); max-width: 570px; line-height: 1.05; }
+:root[data-design='playbill'] .app-header h1 { color: var(--stage-accent); }
+[data-design='playbill'] .theater-emblem { width: 72px; height: 90px; }
+[data-design='playbill'] .app-header::before { width: 50%; opacity: .65; mask-image: linear-gradient(90deg, transparent, #000 90%); }
+[data-design='playbill'] .app-header .eyebrow { color: var(--stage-accent); letter-spacing: 1.7px; }
+[data-design='playbill'] .app-header .header-right { background: var(--stage-page); padding: 10px; }
+[data-design='playbill'] .app-navigation nav button { font-family: Georgia, serif; font-size: 14px; }
+[data-design='playbill'] .roster-library>.sectionhead { padding-top: 14px; }
+[data-design='playbill'] main>section h2 { font-size: 32px; color: var(--stage-accent); }
+[data-design='playbill'] .roster-library>.characters:not(.selection-grid):not(.chosen-grid) { grid-template-columns: repeat(auto-fill, minmax(155px, 1fr)); gap: 24px 16px; }
+[data-design='playbill'] .roster-library .character { padding: 16px 12px 10px; background: var(--stage-surface); border-color: var(--stage-rule); border-radius: 0; }
+[data-design='playbill'] .roster-library .character.owned { border-color: var(--stage-accent); box-shadow: inset 0 -3px var(--stage-accent); }
+[data-design='playbill'] .roster-library .character-icon { width: 112px; height: 112px; border-radius: 50% 50% 2px 2px; background: var(--stage-raised); }
+[data-design='playbill'] .roster-library .character-top strong { font: 15px/1.4 Georgia, serif; margin: 6px 0; }
+[data-design='playbill'] .ownership-status { border-radius: 0; top: 8px; right: 8px; }
+[data-design='playbill'] .act-detail-card { border-left: 3px solid var(--stage-accent); border-radius: 0; }
+[data-design='playbill'] .act-detail-card .act-detail-heading h3 { font-style: italic; font-size: 28px; }
+[data-design='playbill'] .primary { border-radius: 0; }
+
+@media (max-width: 1100px) {
+  [data-design='playbill'] .app-header h1 { max-width: 470px; }
+  body { padding-bottom: 155px; }
+  .design-preview-picker { grid-template-columns: 1fr auto; gap: 8px; }
+  .design-preview-caption { grid-row: 1; }
+  .design-preview-caption>span { display: none; }
+  .design-preview-options { grid-column: 1 / -1; grid-row: 2; }
+  .design-preview-picker .design-preview-hide { grid-column: 2; grid-row: 1; padding: 4px; min-height: 26px; }
+  .design-preview-picker>p { grid-column: 1 / -1; grid-row: 3; }
+}
+@media (max-width: 700px) {
+  body { padding-bottom: 215px; }
+  .design-preview-picker { bottom: 8px; padding: 10px 12px; gap: 8px; grid-template-columns: 1fr auto; }
+  .design-preview-caption { grid-row: 1; }
+  .design-preview-caption>span { display: none; }
+  .design-preview-options { grid-column: 1 / -1; grid-row: 2; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .design-preview-options button { padding: 8px 4px; font-size: 12px; }
+  .design-preview-picker .design-preview-hide { grid-column: 2; grid-row: 1; padding: 4px; min-height: 26px; }
+  .design-preview-picker>p { grid-column: 1 / -1; grid-row: 3; }
+  [data-design='playbill'] main { padding-top: 16px; }
+  [data-design='playbill'] .app-header header { padding: 16px 0; min-height: 0; }
+  [data-design='playbill'] .theater-emblem { width: 38px; height: 54px; }
+  [data-design='playbill'] .app-header h1 { font-size: 29px; max-width: 290px; }
+  [data-design='playbill'] .app-header .eyebrow { letter-spacing: .7px; }
+  [data-design='playbill'] .app-header .header-right { padding: 0; }
+  [data-design='playbill'] .app-navigation.is-sticky nav button { font-size: 10px; }
+  [data-design='playbill'] main>section h2 { font-size: 27px; }
+  [data-design='playbill'] .roster-library>.characters:not(.selection-grid):not(.chosen-grid) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 10px; }
+  [data-design='playbill'] .roster-library .character-icon { width: 100px; height: 100px; }
+  [data-design='playbill'] .roster-library .character-top strong { font-size: 13px; }
+}

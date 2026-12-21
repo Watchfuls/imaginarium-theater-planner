@@ -1,0 +1,205 @@
+/* Shared Fine lines layout, including the approved character roster. */
+/* Fine lines: compact columns with a ledger rhythm. */
+:root[data-layout='fine-lines'] .roster-library>.characters:not(.selection-grid):not(.chosen-grid) { gap: 0 24px; }
+:root[data-layout='fine-lines'] .roster-library .character {
+  grid-template-columns: minmax(0, 1fr) 62px;
+  padding: 9px 26px 9px 6px;
+  border: 0;
+  border-bottom: 1px solid var(--stage-rule);
+  border-radius: 0;
+}
+:root[data-layout='fine-lines'] .roster-library .character.owned { border-bottom-color: var(--stage-rule); }
+:root[data-layout='fine-lines'] .roster-library .character-top { grid-template-columns: 48px minmax(0, 1fr) 16px; grid-template-rows: auto; gap: 8px; min-height: 48px; }
+:root[data-layout='fine-lines'] .roster-library .character-icon { grid-column: 1; grid-row: 1; width: 48px; height: 48px; background: transparent; }
+:root[data-layout='fine-lines'] .roster-library .character-top strong { grid-column: 2; grid-row: 1; }
+:root[data-layout='fine-lines'] .roster-library .element { grid-column: 3; grid-row: 1; align-self: center; justify-self: center; padding: 0; gap: 0; background: transparent; }
+:root[data-layout='fine-lines'] .roster-library .element-icon { width: 16px; height: 16px; }
+:root[data-layout='fine-lines'] .roster-library .element-name { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+:root[data-layout='fine-lines'] .roster-library .character .level-control { font-size: 9px; }
+:root[data-layout='fine-lines'] .roster-library .character .level-control select { padding: 2px 0; font-variant-numeric: tabular-nums; }
+:root[data-layout='fine-lines'] .ownership-status { right: 2px; width: 18px; height: 18px; padding: 0; display: grid; place-items: center; }
+:root[data-layout='fine-lines'] .roster-library .character.owned::before { height: 20px; top: calc(50% - 10px); }
+:root[data-layout='fine-lines'] .roster-library>.toolbar { margin-bottom: 10px; }
+:root[data-layout='fine-lines'] .act-detail-card { border: 0; border-radius: 0; background: transparent; padding: 16px 0; }
+:root[data-layout='fine-lines'] .act-detail-heading { border-bottom-color: var(--stage-accent); }
+:root[data-layout='fine-lines'] .act { border-width: 0 0 1px; border-radius: 0; background: transparent; }
+
+/* Shared rhythm: section titles, controls, and rules match the roster toolbar. */
+:root[data-layout='fine-lines'] main>section>.sectionhead { margin-bottom: 16px; }
+:root[data-layout='fine-lines'] main>section>h2+p { margin-bottom: 20px; }
+:root[data-layout='fine-lines'] :is(.challenge-setup, .theater-planner) h3 { font-size: 14px; font-weight: 600; }
+:root[data-layout='fine-lines'] :is(.boss-editor-controls, .strategy-toolbar) {
+  padding: 12px 0;
+  margin: 16px 0 20px;
+  border-top: 1px solid var(--stage-rule);
+  border-bottom: 1px solid var(--stage-rule);
+}
+:root[data-layout='fine-lines'] .details-toggle,
+:root[data-layout='fine-lines'] .preview-toggle { border-color: transparent; border-radius: 3px; background: transparent; }
+:root[data-layout='fine-lines'] :is(.preview-toggle, .details-toggle) { color: var(--stage-ink); }
+:root[data-layout='fine-lines'] :is(.preview-toggle, .details-toggle)>span {
+  display: block;
+  width: 24px;
+  height: 24px;
+  font-size: 0;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='m4 7 6 6 6-6' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+:root[data-layout='fine-lines'] :is(.preview-toggle, .details-toggle)[aria-expanded='true']>span { transform: rotate(180deg); }
+:root[data-layout='fine-lines'] :is(.details-toggle, .preview-toggle):hover { background: var(--stage-selected); border-color: var(--stage-rule); }
+
+/* Setup: the season and trial builds read as reference rows, not nested cards. */
+:root[data-layout='fine-lines'] .lineup-source { padding: 12px 0; border: 0; border-block: 1px solid var(--stage-rule); border-radius: 0; background: transparent; }
+:root[data-layout='fine-lines'] .lineup-source>label { font-size: 13px; }
+:root[data-layout='fine-lines'] :is(.boss-preview, .opening-trial-builds) { padding: 16px 0; margin: 20px 0; }
+:root[data-layout='fine-lines'] .preview-description { line-height: 1.6; }
+:root[data-layout='fine-lines'] :is(.boss-preview-card, .trial-build-card) {
+  padding: 10px 0 14px;
+  border: 0;
+  border-bottom: 1px solid var(--stage-rule);
+  border-radius: 0;
+  background: transparent;
+}
+:root[data-layout='fine-lines'] .boss-preview .boss-preview-card { padding: 10px 0 14px; border: 0; border-bottom: 1px solid var(--stage-rule); background: transparent; }
+:root[data-layout='fine-lines'] .boss-preview-card>strong { font-size: 11px; color: var(--stage-muted); font-weight: 500; }
+:root[data-layout='fine-lines'] .boss-preview-entry { font-size: 12px; line-height: 1.5; }
+:root[data-layout='fine-lines'] .boss-preview-entry img { width: 44px; height: 44px; flex-basis: 44px; background: transparent; }
+:root[data-layout='fine-lines'] .trial-build-grid { gap: 14px 24px; }
+:root[data-layout='fine-lines'] .trial-build-heading .character-icon { width: 48px; height: 48px; background: transparent; }
+:root[data-layout='fine-lines'] .trial-build-heading h4 { font-size: 13px; font-weight: 500; }
+:root[data-layout='fine-lines'] .trial-build-card dl { margin-top: 8px; gap: 20px; }
+:root[data-layout='fine-lines'] .trial-build-card dt { font-size: 10px; margin-top: 4px; }
+:root[data-layout='fine-lines'] .equipment-icon { width: 44px; height: 44px; border-color: transparent; border-radius: 3px; background: transparent; }
+:root[data-layout='fine-lines'] .equipment-icon:hover { background: var(--stage-selected); }
+:root[data-layout='fine-lines'] .eligibility { border: 0; border-left: 1px solid var(--stage-rule); border-radius: 0; padding: 0 0 0 24px; background: transparent; }
+:root[data-layout='fine-lines'] .eligibility .big { color: var(--stage-accent); }
+:root[data-layout='fine-lines'] .featured-elements { gap: 6px; }
+:root[data-layout='fine-lines'] .featured-elements button { min-width: 64px; border-color: transparent; border-radius: 3px; background: transparent; }
+:root[data-layout='fine-lines'] .featured-elements button.selected { border-color: var(--stage-accent); background: var(--stage-selected); }
+:root[data-layout='fine-lines'] .selection-search { border-radius: 3px; background: transparent; }
+:root[data-layout='fine-lines'] .selection-grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0 18px; }
+:root[data-layout='fine-lines'] .selection-grid .character { position: relative; padding: 10px 6px; border: 0; border-bottom: 1px solid var(--stage-rule); border-radius: 0; background: transparent; }
+:root[data-layout='fine-lines'] .selection-grid .character.owned { border-bottom-color: var(--stage-rule); background: var(--stage-selected); box-shadow: inset 2px 0 var(--stage-accent); }
+:root[data-layout='fine-lines'] .selection-grid .character-top { min-height: 44px; display: grid; grid-template-columns: 44px minmax(0, 1fr) 16px; gap: 8px; text-align: left; align-items: center; }
+:root[data-layout='fine-lines'] .selection-grid .character-icon { width: 44px; height: 44px; grid-column: 1; background: transparent; }
+:root[data-layout='fine-lines'] .selection-grid .character-top strong { grid-column: 2; grid-row: 1; min-height: 0; font-size: 12px; }
+:root[data-layout='fine-lines'] .selection-grid .element { grid-column: 3; grid-row: 1; padding: 0; background: transparent; }
+:root[data-layout='fine-lines'] :is(.selection-grid, .chosen-grid) .element-name { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Planner: open columns, ruled cast rows, and clearly bounded interactive slots. */
+:root[data-layout='fine-lines'] .planner-character-controls { padding-block: 14px; border-block: 1px solid var(--stage-rule); }
+:root[data-layout='fine-lines'] :is(.borrowed-control, .traveler-control) { padding: 0; border: 0; border-radius: 0; background: transparent; }
+:root[data-layout='fine-lines'] .borrowed-control p { font-size: 12px; line-height: 1.6; }
+:root[data-layout='fine-lines'] .borrowed-trigger,
+:root[data-layout='fine-lines'] .traveler-element-control select { min-height: 48px; border-radius: 3px; background: transparent; }
+:root[data-layout='fine-lines'] .planner-layout>section { padding: 0; border: 0; border-radius: 0; background: transparent; }
+:root[data-layout='fine-lines'] .planner-layout>.assignment-only { padding-left: 18px; border-left: 1px solid var(--stage-rule); }
+:root[data-layout='fine-lines'] .chosen-section { padding-right: 8px; }
+:root[data-layout='fine-lines'] .cast-status { padding: 6px 10px; border-width: 0 0 0 2px; border-radius: 0; background: transparent; }
+:root[data-layout='fine-lines'] .chosen-section .sectionhead>div>p { font-size: 12px; }
+:root[data-layout='fine-lines'] .chosen-group-title { font-size: 12px; margin: 18px 0 6px; }
+:root[data-layout='fine-lines'] .chosen-grid { grid-template-columns: 1fr; gap: 0; margin-top: 6px; }
+:root[data-layout='fine-lines'] .chosen-card { padding: 10px 6px; border: 0; border-bottom: 1px solid var(--stage-rule); border-radius: 0; background: transparent; }
+:root[data-layout='fine-lines'] .chosen-card.owned { border-bottom-color: var(--stage-rule); background: var(--stage-selected); box-shadow: none; }
+:root[data-layout='fine-lines'] .chosen-card .character-top { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; grid-template-rows: auto auto; align-items: center; gap: 4px 10px; text-align: left; }
+:root[data-layout='fine-lines'] .chosen-card .character-icon { grid-column: 1; grid-row: 1 / span 2; width: 44px; height: 44px; background: transparent; }
+:root[data-layout='fine-lines'] .chosen-card .character-top strong { grid-column: 2; grid-row: 1; min-height: 0; font-size: 12px; line-height: 1.4; }
+:root[data-layout='fine-lines'] .chosen-card .element { grid-column: 3; grid-row: 1; justify-self: end; padding: 0; background: transparent; }
+:root[data-layout='fine-lines'] .chosen-card .chosen-tag { grid-column: 2; grid-row: 2; justify-self: start; padding: 0; border: 0; border-radius: 0; background: transparent; font-size: 10px; }
+:root[data-layout='fine-lines'] .chosen-card .vigor-hearts { grid-column: 3; grid-row: 2; justify-self: end; }
+:root[data-layout='fine-lines'] .chosen-number { top: 5px; left: 0; right: auto; width: 15px; min-width: 15px; height: 15px; padding: 0; border-radius: 2px; font-size: 9px; }
+:root[data-layout='fine-lines'] .chosen-divider { margin: 16px 0 8px; background: var(--stage-rule); opacity: 1; }
+:root[data-layout='fine-lines'] .recruitment-settings { padding: 0; border: 0; border-bottom: 1px solid var(--stage-rule); border-radius: 0; background: transparent; }
+:root[data-layout='fine-lines'] .recruitment-settings[open] { padding-bottom: 10px; }
+:root[data-layout='fine-lines'] .act { padding: 14px 0 18px; border-bottom-color: var(--stage-rule); }
+:root[data-layout='fine-lines'] .act-picker-trigger { border-radius: 3px; background: transparent; }
+:root[data-layout='fine-lines'] .act-picker-trigger[aria-expanded='true'] { background: var(--stage-selected); }
+:root[data-layout='fine-lines'] :is(.planner-stage-preview>.key-recommendations, .planner-encounter-picker summary, .planner-lunar-preview) { border-radius: 3px; background: transparent; }
+:root[data-layout='fine-lines'] .act-preparation summary { border-radius: 2px; background: transparent; }
+:root[data-layout='fine-lines'] .unallocated-panel { padding: 0 0 0 16px; border: 0; border-left: 1px solid var(--stage-rule); border-radius: 0; background: transparent; box-shadow: none; }
+:root[data-layout='fine-lines'] .unallocated-panel h3 span { color: var(--stage-accent); }
+:root[data-layout='fine-lines'] .unallocated-list { gap: 0; }
+:root[data-layout='fine-lines'] .unallocated-character { border: 0; border-bottom: 1px solid var(--stage-rule); border-radius: 0; padding-block: 8px; background: transparent; }
+
+/* Act Details: visual weight follows the act, then the choice, then its facts. */
+:root[data-layout='fine-lines'] .act-details-grid { gap: 8px; }
+:root[data-layout='fine-lines'] .act-detail-heading { padding: 0 0 12px; margin-bottom: 8px; }
+:root[data-layout='fine-lines'] .act-detail-heading h3 { font-size: 18px; }
+:root[data-layout='fine-lines'] .act-choice-heading { min-height: 38px; }
+:root[data-layout='fine-lines'] .act-encounter { padding: 12px 0 18px; margin-bottom: 4px; }
+:root[data-layout='fine-lines'] .act-detail-field>strong { color: var(--stage-secondary); font-size: 11px; font-weight: 600; }
+:root[data-layout='fine-lines'] .act-enemy-lineup:not(.is-compact) .act-enemy-link { display: flex; flex-direction: column; }
+:root[data-layout='fine-lines'] .act-enemy-lineup:not(.is-compact) .act-enemy-portrait { height: auto; flex-direction: column; align-items: center; gap: 8px; padding: 10px 0; text-align: center; background: transparent; }
+:root[data-layout='fine-lines'] .act-enemy-lineup:not(.is-compact) .act-enemy-portrait>a { order: 0; flex: none; }
+:root[data-layout='fine-lines'] .act-enemy-lineup:not(.is-compact) .act-enemy-portrait>figcaption { order: 1; min-width: 0; font-size: 12px; }
+:root[data-layout='fine-lines'] .act-enemy-lineup:not(.is-compact) .act-enemy-portrait img:not(.resistance-element-icon) { width: 48px; height: 48px; background: transparent; }
+:root[data-layout='fine-lines'] .act-enemy-link>.act-resistance-enemy {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  min-height: 24px;
+  padding: 5px 8px;
+  margin: 6px 0 0;
+  border-radius: 4px;
+  background: var(--stage-surface);
+  text-align: center;
+}
+:root[data-layout='fine-lines'] .act-enemy-resistances { margin: 0; font-size: 11px; line-height: 1.6; }
+.act-enemy-resistances>.resistance-line { display: block; }
+:root[data-layout='fine-lines'] .resistance-state-label { color: var(--stage-muted); }
+:root[data-layout='fine-lines'] .act-resistance-shared { justify-content: center; padding: 5px 8px; border-radius: 4px; background: var(--stage-surface); text-align: center; }
+:root[data-layout='fine-lines'] .act-recommended-elements>strong { font-size: 11px; font-weight: 500; color: var(--stage-secondary); }
+:root[data-layout='fine-lines'] .act-recommended-elements .element { padding: 0; border-radius: 0; background: transparent; font-size: 12px; }
+:root[data-layout='fine-lines'] .act-requirement-card { padding: 8px 0; border-bottom: 1px solid var(--stage-rule); border-radius: 0; background: transparent; }
+:root[data-layout='fine-lines'] .act-mechanics-subsection { padding: 8px 0 12px; border: 0; border-bottom: 1px solid var(--stage-rule); border-radius: 0; background: transparent; }
+:root[data-layout='fine-lines'] .act-notable-characters { padding: 0 0 0 16px; border-left: 1px solid var(--stage-rule); border-radius: 0; background: transparent; }
+
+/* Guides: compact chapter rows and underline tabs replace large link cards. */
+:root[data-layout='fine-lines'] .video-guide-layout { display: grid; grid-template-columns: minmax(0, 2.4fr) minmax(250px, 1fr); align-items: start; gap: 28px; margin: 20px 0; }
+:root[data-layout='fine-lines'] .video-guide-player { max-width: none; margin: 0; border-radius: 3px; background: #101014; }
+:root[data-layout='fine-lines'] .video-guide-index { min-width: 0; max-height: 600px; overflow-y: auto; scrollbar-width: thin; padding-right: 8px; }
+:root[data-layout='fine-lines'] .video-guide-index>h3 { margin: 0 0 8px; font-size: 14px; }
+:root[data-layout='fine-lines'] .video-guide .sectionhead>a { color: var(--stage-accent); }
+:root[data-layout='fine-lines'] .video-guide-chapters { grid-template-columns: 1fr; gap: 0 24px; }
+:root[data-layout='fine-lines'] .video-guide-chapters>a { min-height: 44px; padding: 10px 0; border: 0; border-bottom: 1px solid var(--stage-rule); border-radius: 0; background: transparent; font-size: 13px; }
+:root[data-layout='fine-lines'] .video-guide-chapters>a:hover { background: var(--stage-selected); color: var(--stage-ink); }
+:root[data-layout='fine-lines'] .video-guide-chapters>a[aria-current='true'] { padding-left: 8px; background: var(--stage-selected); box-shadow: inset 2px 0 var(--stage-accent); }
+:root[data-layout='fine-lines'] .strategy-tabs { gap: 16px; border-bottom: 1px solid var(--stage-rule); margin: 20px 0; }
+:root[data-layout='fine-lines'] .strategy-tabs button { display: flex; flex: 1; flex-direction: column; align-items: flex-start; min-width: 0; padding: 10px 0 12px; gap: 5px; border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: transparent; text-align: left; }
+:root[data-layout='fine-lines'] .strategy-tabs button[aria-selected='true'] { border-bottom-color: var(--stage-accent); background: transparent; color: var(--stage-accent); }
+:root[data-layout='fine-lines'] .strategy-tabs button>span { font-size: 14px; }
+:root[data-layout='fine-lines'] .strategy-tabs button>small { font-size: 11px; line-height: 1.5; }
+:root[data-layout='fine-lines'] .strategy-section-title { font-size: 18px; }
+:root[data-layout='fine-lines'] .strategy-tips-list { max-width: none; columns: 2; column-gap: 36px; }
+:root[data-layout='fine-lines'] .strategy-tips-list>.strategy-tip-section { break-inside: avoid; display: flow-root; margin: 0 0 28px; }
+:root[data-layout='fine-lines'] .strategy-tip-section>h4 { padding-bottom: 10px; border-bottom: 1px solid var(--stage-rule); margin-bottom: 16px; font-size: 16px; }
+:root[data-layout='fine-lines'] .strategy-tip { margin-bottom: 20px; }
+:root[data-layout='fine-lines'] :is(.strategy-card, .strategy-empty, .strategy-callout) { padding: 16px 0; border: 0; border-bottom: 1px solid var(--stage-rule); border-radius: 0; background: transparent; }
+:root[data-layout='fine-lines'] .strategy-rank { padding: 2px 0 2px 8px; border: 0; border-left: 2px solid var(--stage-accent); border-radius: 0; }
+
+@media (max-width: 1200px) {
+  :root[data-layout='fine-lines'] .unallocated-panel { padding: 0 0 16px; border-left: 0; border-bottom: 1px solid var(--stage-rule); }
+}
+@media (max-width: 900px) {
+  :root[data-layout='fine-lines'] .planner-layout>.assignment-only { padding: 18px 0 0; border-left: 0; border-top: 1px solid var(--stage-rule); }
+  :root[data-layout='fine-lines'] .video-guide-layout { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  :root[data-layout='fine-lines'] .video-guide-index { max-height: none; padding-right: 0; }
+  :root[data-layout='fine-lines'] .video-guide-chapters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 800px) {
+  :root[data-layout='fine-lines'] .strategy-tips-list { columns: 1; }
+}
+@media (max-width: 700px) {
+  :root[data-layout='fine-lines'] .roster-library>.characters:not(.selection-grid):not(.chosen-grid) { grid-template-columns: 1fr; }
+  :root[data-layout='fine-lines'] .eligibility { padding: 16px 0 0; border-left: 0; border-top: 1px solid var(--stage-rule); }
+  :root[data-layout='fine-lines'] .selection-grid { grid-template-columns: 1fr; }
+  :root[data-layout='fine-lines'] .trial-build-grid { gap: 8px; }
+  :root[data-layout='fine-lines'] .featured-elements button { min-width: 56px; }
+  :root[data-layout='fine-lines'] .act-notable-characters { padding: 12px 0 0; border-left: 0; border-top: 1px solid var(--stage-rule); }
+  :root[data-layout='fine-lines'] .act-enemy-lineup:not(.is-compact) .act-enemy-portrait { gap: 6px; }
+  :root[data-layout='fine-lines'] .strategy-tabs { gap: 12px; }
+  :root[data-layout='fine-lines'] .strategy-tabs button { min-width: 0; flex: 1; }
+  :root[data-layout='fine-lines'] .strategy-tabs button>span { font-size: 12px; }
+  :root[data-layout='fine-lines'] .strategy-tabs button>small { display: none; }
+  :root[data-layout='fine-lines'] .video-guide-chapters { grid-template-columns: minmax(0, 1fr); }
+}

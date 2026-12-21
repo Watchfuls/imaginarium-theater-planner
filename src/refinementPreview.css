@@ -1,0 +1,56 @@
+/* Three local refinements of the chosen Workbench/Theater combination. */
+
+/* Portrait focus: let the character art anchor each open row. */
+:root[data-layout='portrait-focus'] .roster-library>.characters:not(.selection-grid):not(.chosen-grid) {
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 8px 16px;
+}
+:root[data-layout='portrait-focus'] .roster-library .character { grid-template-columns: minmax(0, 1fr) 52px; padding: 10px 25px 10px 6px; gap: 6px; }
+:root[data-layout='portrait-focus'] .roster-library .character-top { grid-template-columns: 60px minmax(0, 1fr); gap: 4px 10px; }
+:root[data-layout='portrait-focus'] .roster-library .character-icon { width: 60px; height: 60px; background: transparent; border-radius: 6px; }
+:root[data-layout='portrait-focus'] .roster-library .character-top strong { font-size: 14px; }
+:root[data-layout='portrait-focus'] .roster-library .element { font-size: 10px; }
+:root[data-layout='portrait-focus'] .roster-library .character:not(.owned) .character-icon img { filter: saturate(.65); }
+:root[data-layout='portrait-focus'] .roster-library .character .level-control { font-size: 9px; }
+:root[data-layout='portrait-focus'] .roster-library .character .level-control select { padding: 3px 0; font-size: 11px; }
+:root[data-layout='portrait-focus'] .roster-library .character.owned::before { display: none; }
+:root[data-layout='portrait-focus'] .roster-library .character.owned .character-icon { outline: 1px solid var(--stage-accent); outline-offset: 3px; }
+:root[data-layout='portrait-focus'] .ownership-status { right: 2px; }
+:root[data-layout='portrait-focus'] .roster-library>.toolbar>input { background: transparent; border-radius: 0; border-width: 0 0 1px; }
+:root[data-layout='portrait-focus'] .chosen-card .character-icon { width: 64px; height: 64px; background: transparent; }
+:root[data-layout='portrait-focus'] .act-enemy-portrait img { background: transparent; }
+
+/* Inline levels: short, wide-open entries with a shared metadata line. */
+:root[data-layout='inline-levels'] .roster-library>.characters:not(.selection-grid):not(.chosen-grid) {
+  grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+  gap: 10px 12px;
+}
+:root[data-layout='inline-levels'] .roster-library .character {
+  grid-template-columns: 44px minmax(0, 1fr) 58px;
+  grid-template-rows: auto auto;
+  column-gap: 8px;
+  row-gap: 3px;
+  padding: 10px 8px;
+}
+:root[data-layout='inline-levels'] .roster-library .character-top { display: contents; }
+:root[data-layout='inline-levels'] .roster-library .character-icon { grid-column: 1; grid-row: 1 / span 2; width: 44px; height: 44px; align-self: center; background: transparent; }
+:root[data-layout='inline-levels'] .roster-library .character-top strong { grid-column: 2 / -1; grid-row: 1; align-self: end; padding-right: 16px; font-size: 13px; }
+:root[data-layout='inline-levels'] .roster-library .element { grid-column: 2; grid-row: 2; align-self: start; font-size: 9px; gap: 2px; }
+:root[data-layout='inline-levels'] .roster-library .element-icon { width: 12px; height: 12px; }
+:root[data-layout='inline-levels'] .roster-library .character .level-control { grid-column: 3; grid-row: 2; grid-template-columns: auto minmax(0, 1fr); gap: 2px; align-self: start; font-size: 9px; }
+:root[data-layout='inline-levels'] .roster-library .character .level-control select { padding: 0; font-size: 10px; min-height: 18px; }
+:root[data-layout='inline-levels'] .ownership-status { top: 9px; right: 5px; transform: none; width: 13px; height: 13px; font-size: 9px; }
+:root[data-layout='inline-levels'] .roster-library .character.owned::before { top: calc(50% - 9px); height: 18px; }
+:root[data-layout='inline-levels'] .roster-library>.toolbar { padding: 10px 0; margin-bottom: 12px; }
+:root[data-layout='inline-levels'] .selection-grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+
+@media (max-width: 700px) {
+  :root[data-layout='portrait-focus'] .roster-library>.characters:not(.selection-grid):not(.chosen-grid) { grid-template-columns: 1fr; }
+  :root[data-layout='inline-levels'] .roster-library>.characters:not(.selection-grid):not(.chosen-grid) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  :root[data-layout='inline-levels'] .roster-library .character { grid-template-columns: 36px minmax(0, 1fr); grid-template-rows: auto auto auto; padding: 8px 4px; column-gap: 6px; row-gap: 2px; }
+  :root[data-layout='inline-levels'] .roster-library .character-icon { width: 36px; height: 36px; grid-row: 1 / span 3; }
+  :root[data-layout='inline-levels'] .roster-library .character-top strong { grid-column: 2; font-size: 11px; }
+  :root[data-layout='inline-levels'] .roster-library .element { grid-column: 2; grid-row: 2; font-size: 8px; }
+  :root[data-layout='inline-levels'] .roster-library .character .level-control { grid-column: 2; grid-row: 3; grid-template-columns: auto 42px; justify-content: start; font-size: 9px; }
+  :root[data-layout='inline-levels'] .ownership-status { top: 6px; right: 2px; width: 11px; height: 11px; font-size: 8px; }
+}

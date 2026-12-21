@@ -1,0 +1,104 @@
+/* Local combinations inherit Workbench's controls, palette, and responsive layout. */
+:root[data-design='workbench'][data-layout='theater-desk'] .app-header {
+  border-top: 1px solid var(--stage-rule);
+  border-bottom: 1px solid var(--stage-rule);
+}
+:root[data-design='workbench'][data-layout='theater-desk'] .app-header header {
+  min-height: 116px;
+  padding: 16px 12px;
+}
+:root[data-design='workbench'][data-layout='theater-desk'] .app-header::before {
+  display: block;
+  width: 390px;
+  opacity: .4;
+  mask-image: linear-gradient(90deg, transparent, #000);
+}
+:root[data-design='workbench'][data-layout='theater-desk'] .app-header h1 {
+  font: 400 clamp(25px, 2.6vw, 35px)/1.15 Georgia, serif;
+  letter-spacing: -.5px;
+  color: var(--stage-accent);
+}
+:root[data-design='workbench'][data-layout='theater-desk'] .theater-emblem { width: 50px; height: 60px; }
+:root[data-design='workbench'][data-layout='theater-desk'] .app-header header>.header-right { background: var(--stage-page); padding: 8px; }
+:root[data-design='workbench'][data-layout='theater-desk'] main>section h2 {
+  font: 400 27px/1.25 Georgia, serif;
+  color: var(--stage-ink);
+}
+:root[data-design='workbench'][data-layout='theater-desk'] .act-detail-card .act-detail-heading h3 {
+  font: 400 23px/1.3 Georgia, serif;
+  color: var(--stage-accent);
+}
+
+/* A compact grid: portrait and name together, with level controls on a second line. */
+:root[data-design='workbench'][data-layout='compact-cast'] .app-header::before {
+  display: block;
+  width: 300px;
+  opacity: .2;
+  mask-image: linear-gradient(90deg, transparent, #000);
+}
+:root[data-design='workbench'][data-layout='compact-cast'] .app-header h1 {
+  font: 400 29px/1.2 Georgia, serif;
+  color: var(--stage-accent);
+}
+:root[data-design='workbench'][data-layout='compact-cast'] .roster-library>.characters:not(.selection-grid):not(.chosen-grid) {
+  grid-template-columns: repeat(auto-fill, minmax(188px, 1fr));
+  gap: 10px;
+}
+:root[data-design='workbench'][data-layout='compact-cast'] .roster-library .character {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  padding: 12px;
+  gap: 10px;
+  border: 1px solid var(--stage-rule);
+  border-radius: 5px;
+  background: var(--stage-surface);
+}
+:root[data-design='workbench'][data-layout='compact-cast'] .roster-library .character.owned {
+  padding: 12px;
+  border-color: var(--stage-accent);
+  background: var(--stage-selected);
+}
+:root[data-design='workbench'][data-layout='compact-cast'] .roster-library .character.owned::before { display: none; }
+:root[data-design='workbench'][data-layout='compact-cast'] .roster-library .character-top {
+  grid-template-columns: 56px minmax(0, 1fr);
+  padding-right: 12px;
+  gap: 3px 8px;
+}
+:root[data-design='workbench'][data-layout='compact-cast'] .roster-library .character-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 5px;
+}
+:root[data-design='workbench'][data-layout='compact-cast'] .roster-library .character .level-control {
+  display: grid;
+  grid-template-columns: 1fr 64px;
+  align-items: center;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--stage-rule);
+  font-size: 11px;
+}
+:root[data-design='workbench'][data-layout='compact-cast'] .ownership-status {
+  top: 8px;
+  right: 8px;
+  transform: none;
+}
+
+@media (max-width: 700px) {
+  :root[data-design='workbench'][data-layout='theater-desk'] .app-header header { min-height: 0; padding: 14px 0; }
+  :root[data-design='workbench'][data-layout='theater-desk'] .app-header h1 { font-size: 26px; }
+  :root[data-design='workbench'][data-layout='theater-desk'] .theater-emblem { width: 38px; height: 48px; }
+  :root[data-design='workbench'][data-layout='theater-desk'] .app-header header>.header-right { padding: 0; background: transparent; }
+  :root[data-design='workbench'][data-layout='theater-desk'] .app-header::before { opacity: .18; }
+  :root[data-design='workbench'][data-layout='compact-cast'] .app-header h1 { font-size: 25px; }
+  :root[data-design='workbench'][data-layout='compact-cast'] .roster-library>.characters:not(.selection-grid):not(.chosen-grid) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  :root[data-design='workbench'][data-layout='compact-cast'] .roster-library .character,
+  :root[data-design='workbench'][data-layout='compact-cast'] .roster-library .character.owned { padding: 10px 8px; }
+  :root[data-design='workbench'][data-layout='compact-cast'] .roster-library .character-top { grid-template-columns: 40px minmax(0, 1fr); padding-right: 0; gap: 3px 6px; }
+  :root[data-design='workbench'][data-layout='compact-cast'] .roster-library .character-icon { width: 40px; height: 40px; }
+  :root[data-design='workbench'][data-layout='compact-cast'] .roster-library .character-top strong { font-size: 12px; padding-right: 8px; }
+  :root[data-design='workbench'][data-layout='compact-cast'] .roster-library .element { font-size: 9px; }
+  :root[data-design='workbench'][data-layout='compact-cast'] .roster-library .character .level-control { grid-template-columns: minmax(0, 1fr) 56px; }
+  :root[data-design='workbench'][data-layout='compact-cast'] .ownership-status { width: 13px; height: 13px; font-size: 10px; top: 5px; right: 5px; }
+}

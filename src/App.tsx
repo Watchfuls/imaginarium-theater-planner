@@ -32,6 +32,7 @@ import {publishedStrategy,isStrategyData,type StrategyData} from './strategyGuid
 import {DifficultySelect} from './DifficultySelect';
 import React, {useEffect,useLayoutEffect,useRef,useState} from 'react';
 import {CHARACTERS,ELEMENTS,sortCharacters,type Character,type CharacterSortOrder,type Element} from './characters';
+import {ROSTER_SORT_OPTIONS,rosterSortOrder,sortRoster} from './rosterSort';
 import {countEligibleCharacters} from './eligibility';
 import {canBorrowCharacter} from './borrowing';
 import {teamPasteError,swapTeams} from './teamClipboard';
@@ -114,6 +115,7 @@ const [pendingSlotRecruitment,setPendingSlotRecruitment]=useState<{names:string[
 const [search,setSearch]=useState('');const [ownedOnly,setOwnedOnly]=useState(false);
 const [ownedElements,setOwnedElements]=useState<Element[]>([]);
 const [ownedRarities,setOwnedRarities]=useState<(4|5)[]>([]);
+const [rosterOrder,setRosterOrder]=useState(()=>rosterSortOrder(storedText('itp-roster-sort-v1','name')));
 const [importMessage,setImportMessage]=useState('');
 const importFileInput=useRef<HTMLInputElement>(null);
 const customSeasonFileInput=useRef<HTMLInputElement>(null);
@@ -136,6 +138,7 @@ if(customSeasonPackage&&setup.customSeasonSelected){
 useEffect(()=>{
   const writes=[
     saveText('itp-planner-sort-v1',plannerCharacterOrder),
+    saveText('itp-roster-sort-v1',rosterOrder),
     saveText('itp-ownership-v1',JSON.stringify(ownership)),
     saveText('itp-setup-v1',JSON.stringify(setup)),
     saveText('itp-plan-v1',JSON.stringify(plan)),
@@ -143,7 +146,7 @@ useEffect(()=>{
   ];
   if(customSeasonDirty)writes.push(saveText(customSeasonStorageKey,customSeasonPackage?JSON.stringify({...customSeasonPackage,actDetails:compactActDetails(customSeasonPackage.actDetails)}):''));
   setStorageUnavailable(writes.some(saved=>!saved));
-},[plannerCharacterOrder,ownership,setup,plan,planHistory,customSeasonPackage,customSeasonDirty]);
+},[plannerCharacterOrder,rosterOrder,ownership,setup,plan,planHistory,customSeasonPackage,customSeasonDirty]);
 useEffect(()=>{
   if(!import.meta.env.DEV)return;
   let cancelled=false;
@@ -410,12 +413,12 @@ const toggleElement=(element:Element)=>updateCustomSetup(current=>{
   const guestNames=new Set(CHARACTERS.filter(c=>!elements.includes(c.element)).map(c=>c.name));
   return {...current,elements,opening:current.opening.filter(name=>openingNames.has(name)),guests:current.guests.filter(name=>guestNames.has(name))};
 });
-const filtered=CHARACTERS.filter(c=>
+const filtered=sortRoster(CHARACTERS.filter(c=>
   c.name.toLowerCase().includes(search.toLowerCase())
   &&(ownedElements.length===0||ownedElements.includes(c.element))
   &&(ownedRarities.length===0||ownedRarities.includes(c.rarity))
   &&(!ownedOnly||ownership[c.name]?.owned)
-);
+),rosterOrder,ownership);
 const count=CHARACTERS.filter(c=>ownership[c.name]?.owned).length;
 const chosenCharacters=CHARACTERS.filter(character=>chosen.includes(character.name));
 const plannerCharacterLevel=(character:Character)=>character.name===borrowedCharacter?90:(isTraveler(character.name)?travelerOwnership?.level:ownership[character.name]?.level)??90;
@@ -592,14 +595,14 @@ return <main><SiteHeader stickyHeaderRef={stickyHeaderRef} step={step} canContin
 {step===4&&<React.Suspense fallback={<section><h2>Act Details</h2><p>Loading act details…</p></section>}><ActDetails target={actDetailsTarget} preferredSeason={selectedSeason?.season} difficulty={setup.difficulty} onDifficultyChange={difficulty=>setSetup(current=>({...current,difficulty}))} seasons={appSeasons} now={seasonTime} privateEnemies={activeEnemyPreviews} privatePreviewSelected={selectedPrivatePreview} localCustomData={selectedCustomSeason?customSeasonPackage?.actDetails:undefined} bossesForAct={bossesForAct}/></React.Suspense>}
 {step===5&&<VideoGuide/>}
 {step===6&&<StrategyGuide data={strategyData} season={selectedCustomSeason||selectedPrivatePreview?undefined:setup.seasonId} onChange={changeStrategyData} onExport={exportStrategyData} draftStatus={strategyDraftStatus}/>}
-{step===1&&<section>
+{step===1&&<section className="roster-library">
   <div className="sectionhead">
-    <div><h2 className="characters-heading">Your Characters</h2><p>{count} owned · {CHARACTERS.length} in starter database</p></div>
+    <div><h2 className="characters-heading">Your Characters</h2><p>{count} owned <span aria-hidden="true">/</span> {CHARACTERS.length} characters <span className="roster-instruction">Select the characters you have.</span></p></div>
     <div className="actions">
-      <button type="button" onClick={()=>importFileInput.current?.click()}>Import GOOD JSON</button>
+      <button className="primary" type="button" onClick={()=>importFileInput.current?.click()}>Import GOOD JSON</button>
       <input ref={importFileInput} type="file" accept=".json,application/json" hidden aria-label="Import a GOOD character export" onChange={event=>{const file=event.target.files?.[0];if(file)void importOwnership(file);}}/>
-      <button onClick={()=>setOwnership(Object.fromEntries(CHARACTERS.map(c=>[c.name,{owned:true,level:ownership[c.name]?.level??90}])))}>Own All</button>
-      <button onClick={()=>setOwnership(Object.fromEntries(CHARACTERS.map(c=>[c.name,{owned:false,level:ownership[c.name]?.level??90}])))}>Clear All</button>
+      <button className="quiet-action" onClick={()=>setOwnership(Object.fromEntries(CHARACTERS.map(c=>[c.name,{owned:true,level:ownership[c.name]?.level??90}])))}>Own All</button>
+      <button className="quiet-action" onClick={()=>setOwnership(Object.fromEntries(CHARACTERS.map(c=>[c.name,{owned:false,level:ownership[c.name]?.level??90}])))}>Clear All</button>
     </div>
   </div>
   {importMessage&&<p role="status">{importMessage}</p>}
@@ -607,12 +610,13 @@ return <main><SiteHeader stickyHeaderRef={stickyHeaderRef} step={step} canContin
     <input aria-label="Search your characters" value={search} onChange={e=>setSearch(e.target.value)} placeholder="Search characters…"/>
     <div className="chosen-element-filters" role="group" aria-label="Filter by element">{ELEMENTS.map(element=><button type="button" key={element} className={`chosen-filter-icon ${ownedElements.includes(element)?'selected':''}`} aria-label={`${ownedElements.includes(element)?'Remove':'Filter by'} ${element}`} aria-pressed={ownedElements.includes(element)} title={element} onClick={()=>toggleOwnedElement(element)}><img src={`${import.meta.env.BASE_URL}icons/elements/${element}_Icon.png`} alt=""/></button>)}</div>
     <div className="chosen-rarity-filters" role="group" aria-label="Filter by rarity">{([4,5] as const).map(rarity=><button type="button" key={rarity} className={ownedRarities.includes(rarity)?'selected':''} aria-pressed={ownedRarities.includes(rarity)} onClick={()=>toggleOwnedRarity(rarity)}>{rarity}★</button>)}</div>
-    <label><input type="checkbox" checked={ownedOnly} onChange={e=>setOwnedOnly(e.target.checked)}/> Owned only</label>
+    <label className="roster-sort-control">Sort <select aria-label="Sort your characters" value={rosterOrder} onChange={event=>setRosterOrder(rosterSortOrder(event.target.value))}>{ROSTER_SORT_OPTIONS.map(option=><option key={option.value} value={option.value}>{option.label}</option>)}</select></label>
+    <label className="roster-owned-filter"><input type="checkbox" checked={ownedOnly} onChange={e=>setOwnedOnly(e.target.checked)}/> Owned only</label>
   </div>
-  <div className="characters">{filtered.map(c=><div className={'character '+(ownership[c.name]?.owned?'owned':'')} key={c.name} role="group" tabIndex={0} aria-label={`${c.name}. Click card to toggle owned.`} onClick={e=>{if(!(e.target as HTMLElement).closest('label'))toggleOwn(c.name);}} onKeyDown={e=>{if(e.target===e.currentTarget&&(e.key==='Enter'||e.key===' ')){e.preventDefault();toggleOwn(c.name);}}}><div className="character-top"><CharacterIcon name={c.name}/><ElementBadge element={c.element}/><strong><CharacterBuildLink name={c.name}/></strong></div><label className="level-control"><span>Level</span><select aria-label={`${c.name} level`} value={ownership[c.name]?.level??90} onChange={e=>setCharacterLevel(c.name,Number(e.target.value))}>{LEVEL_OPTIONS.map(level=><option key={level} value={level}>{level}</option>)}</select></label></div>)}</div>
+  <div className="characters">{filtered.map(c=><div className={'character '+(ownership[c.name]?.owned?'owned':'')} key={c.name} role="group" tabIndex={0} aria-label={`${c.name}. Click card to toggle owned.`} onClick={e=>{if(!(e.target as HTMLElement).closest('label'))toggleOwn(c.name);}} onKeyDown={e=>{if(e.target===e.currentTarget&&(e.key==='Enter'||e.key===' ')){e.preventDefault();toggleOwn(c.name);}}}><span className="ownership-status" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d={ownership[c.name]?.owned?'M3.5 8 6.5 11 12.5 5':'M8 3v10M3 8h10'}/></svg></span><div className="character-top"><CharacterIcon name={c.name}/><ElementBadge element={c.element}/><strong><CharacterBuildLink name={c.name}/></strong></div><label className="level-control"><span>Level</span><select aria-label={`${c.name} level`} value={ownership[c.name]?.level??90} onChange={e=>setCharacterLevel(c.name,Number(e.target.value))}>{LEVEL_OPTIONS.map(level=><option key={level} value={level}>{level}</option>)}</select></label></div>)}</div>
   <div className="bottom"><button className="primary" onClick={()=>setStep(2)}>Continue to Challenge Setup →</button></div>
 </section>}
-{step===2&&<section>
+{step===2&&<section className="challenge-setup">
   <h2>Challenge Setup</h2>
   <p>Configure the current rotation. You can edit these settings at any time. Only one elemental Traveler version can be used per Theater run.</p>
   <div className="lineup-source">
@@ -690,7 +694,7 @@ return <main><SiteHeader stickyHeaderRef={stickyHeaderRef} step={step} canContin
   {import.meta.env.DEV&&<BossOverrideEditor data={bossData} seasons={appSeasons} bossCatalog={theaterLineups.bossCatalog} onChange={setBossData}/>}
   <div className="bottom"><button onClick={()=>setStep(1)}>← Characters</button><div className="continue-control">{!canContinueToPlanner&&<p className="selection-help" role="status">{!hasThreeElements?'Select all three featured elements first.':`You need at least ${requirement.minimum} eligible characters at Level ${requirement.minimumLevel}+; currently ${eligibleCount} qualify.`}</p>}<button className="primary" disabled={!canContinueToPlanner} onClick={()=>{if(canContinueToPlanner)setStep(3);}}>Continue to Planner →</button></div></div>
 </section>}
-{step===3&&<section>
+{step===3&&<section className="theater-planner">
   <h2>Theater Planner</h2>
   <p>Select your cast, then assign up to four characters to each act. Changes are saved locally.</p>
   <div className="planner-character-controls">

@@ -24,9 +24,13 @@ const enemiesById=enemyCatalog as Record<string,Enemy>;
 function ResistanceLabels({value}:{value:string}){
   const tooltipId=React.useId();
   const elements=new Set(['Physical','Pyro','Hydro','Electro','Cryo','Dendro','Anemo','Geo']);
-  return <span className="resistance-hint" tabIndex={0} aria-describedby={tooltipId}><span className="act-enemy-resistances">{value.split(/\b(Physical|Pyro|Hydro|Electro|Cryo|Dendro|Anemo|Geo)\b/g).map((part,index)=>elements.has(part)
+  const renderValue=(text:string)=>text.split(/\b(Physical|Pyro|Hydro|Electro|Cryo|Dendro|Anemo|Geo)\b/g).map((part,index)=>elements.has(part)
     ? <img key={index} className="resistance-element-icon" src={part==='Physical'?physicalIcon:`${import.meta.env.BASE_URL}icons/elements/${part}_Icon.png`} alt={part} width="16" height="16"/>
-    : <React.Fragment key={index}>{part}</React.Fragment>)}</span><span className="resistance-tooltip" role="tooltip" id={tooltipId}>Resistances</span></span>;
+    : <React.Fragment key={index}>{part}</React.Fragment>);
+  return <span className="resistance-hint" tabIndex={0} aria-describedby={tooltipId}><span className="act-enemy-resistances">{value.split('\n').map((line,index)=>{
+    const state=line.match(/^([^:]+):\s*(.*)$/);
+    return <span className="resistance-line" key={index}>{state?<><span className="resistance-state-label">{state[1]}:</span> {renderValue(state[2])}</>:renderValue(line)}</span>;
+  })}</span><span className="resistance-tooltip" role="tooltip" id={tooltipId}>Resistances</span></span>;
 }
 
 function EnemyWaveText({value,enemiesByIdMap=enemiesById}:{value:string;enemiesByIdMap:Record<string,Enemy>}){
@@ -250,12 +254,24 @@ export function ActDetails({seasons,now,bossesForAct,difficulty,onDifficultyChan
             for(const enemy of lineup)if(enemy.baseResistances)baseResistances[enemy.name]=enemy.baseResistances;
             const resistances=groupedResistances(resistanceDetails.byEnemy,lineup.map(enemy=>enemy.name),baseResistances);
             const hasIndividual=!resistances.shared&&lineup.length>0;
-            const hasResistances=Boolean(resistances.shared)||hasIndividual;
             const columnStyle=(position:number)=>({'--enemy-column':position+1,'--mobile-column':position%2+1,'--mobile-row':Math.floor(position/2)+1,'--mobile-resistance-row':Math.floor(position/2)+(resistances.shared?2:1)} as React.CSSProperties);
-            const portraits=<div className={`act-enemy-lineup${hasIndividual?' has-resistances':''}${compact?' is-compact':''}`} style={{'--enemy-count':Math.max(1,lineup.length),'--mobile-count':Math.max(1,Math.min(2,lineup.length))} as React.CSSProperties} aria-label={hasChoices?`Choice ${index+1} enemy lineup`:`${actLabel} enemy lineup`}>{lineup.map((enemy,position)=><div className={`act-enemy-link${bountyNames.has(enemy.name)?' is-bounty':''}`} style={columnStyle(position)} key={enemy.name}><figure className={`act-enemy-portrait${compact&&isBoss?' is-compact-boss':''}`}>{!compact&&isBoss&&<figcaption><a href={enemy.wikiUrl} target="_blank" rel="noreferrer">{enemy.name}</a></figcaption>}<a href={enemy.wikiUrl} target="_blank" rel="noreferrer" aria-label={`View ${enemy.name}${bountyNames.has(enemy.name)?' (Bounty)':''} on Fandom`} title={`View ${enemy.name} on Fandom`}><img src={enemy.icon?enemyIcons[`./assets/enemies/${enemy.icon}`]:enemy.iconUrl} alt="" width="72" height="72" loading="lazy"/></a>{compact&&isBoss&&<figcaption><a href={enemy.wikiUrl} target="_blank" rel="noreferrer">{enemy.name}</a></figcaption>}{!compact&&!isBoss&&<figcaption><a href={enemy.wikiUrl} target="_blank" rel="noreferrer">{enemy.name}</a>{bountyNames.has(enemy.name)&&<span className="act-bounty-badge">Bounty</span>}</figcaption>}</figure></div>)}
-              {!compact&&hasResistances&&<div className={`act-resistance-section${resistances.shared?' has-shared':''}${hasIndividual?' has-individual':''}`} aria-label="Resistance exceptions">
-                {resistances.shared&&<div className="act-resistance-shared" aria-label="Resistances shared by all enemies"><span className="resistance-scope">{lineup.length===2?'Both enemies':'All enemies'}</span><ResistanceLabels value={resistances.shared}/></div>}
-                {hasIndividual&&lineup.map((enemy,position)=><div className="act-resistance-enemy" style={columnStyle(position)} key={enemy.name} aria-label={resistances.individual[enemy.name]?`${enemy.name} resistance exceptions`:undefined}>{resistances.individual[enemy.name]&&<ResistanceLabels value={resistances.individual[enemy.name]}/>}</div>)}
+            const portraits=<div className={`act-enemy-lineup${hasIndividual?' has-resistances':''}${compact?' is-compact':''}`} style={{'--enemy-count':Math.max(1,lineup.length),'--mobile-count':Math.max(1,Math.min(2,lineup.length))} as React.CSSProperties} aria-label={hasChoices?`Choice ${index+1} enemy lineup`:`${actLabel} enemy lineup`}>
+              {lineup.map((enemy,position)=><div className={`act-enemy-link${bountyNames.has(enemy.name)?' is-bounty':''}`} style={columnStyle(position)} key={enemy.name}>
+                <figure className={`act-enemy-portrait${compact&&isBoss?' is-compact-boss':''}`}>
+                  <a href={enemy.wikiUrl} target="_blank" rel="noreferrer" aria-label={`View ${enemy.name}${bountyNames.has(enemy.name)?' (Bounty)':''} on Fandom`} title={`View ${enemy.name} on Fandom`}>
+                    <img src={enemy.icon?enemyIcons[`./assets/enemies/${enemy.icon}`]:enemy.iconUrl} alt="" width="72" height="72" loading="lazy"/>
+                  </a>
+                  {(!compact||isBoss)&&<figcaption>
+                    <a href={enemy.wikiUrl} target="_blank" rel="noreferrer">{enemy.name}</a>
+                    {!compact&&bountyNames.has(enemy.name)&&<span className="act-bounty-badge">Bounty</span>}
+                  </figcaption>}
+                </figure>
+                {!compact&&hasIndividual&&resistances.individual[enemy.name]&&<div className="act-resistance-enemy" aria-label={`${enemy.name} resistance exceptions`}>
+                  <ResistanceLabels value={resistances.individual[enemy.name]}/>
+                </div>}
+              </div>)}
+              {!compact&&resistances.shared&&<div className="act-resistance-section has-shared" aria-label="Resistance exceptions">
+                <div className="act-resistance-shared" aria-label="Resistances shared by all enemies"><span className="resistance-scope">{lineup.length===2?'Both enemies':'All enemies'}</span><ResistanceLabels value={resistances.shared}/></div>
               </div>}
             </div>;
             const eliteAssault=isEliteAssault(encounter);

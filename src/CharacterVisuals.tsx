@@ -28,7 +28,7 @@ export function CharacterIcon({name}:{name:string}){
   return <span className="character-icon">{failed?<span className="icon-fallback">{name.charAt(0)}</span>:<img loading="lazy" alt={name} src={`${import.meta.env.BASE_URL}icons/characters/${file}`} onError={()=>setFailed(true)}/>}</span>;
 }
 export function ElementBadge({element}:{element:Element}){
-  return <span className={`element ${element}`}>{element}<img className="element-icon" src={`${import.meta.env.BASE_URL}icons/elements/${element}_Icon.png`} alt="" aria-hidden="true"/></span>;
+  return <span className={`element ${element}`} title={element}><span className="element-name">{element}</span><img className="element-icon" src={`${import.meta.env.BASE_URL}icons/elements/${element}_Icon.png`} alt="" aria-hidden="true"/></span>;
 }
 
 export function CharacterBuildLink({name}:{name:string}){return <a className="character-build-link" href={characterBuildGuideUrl(name)} target="_blank" rel="noopener noreferrer" draggable={false} aria-label={name+' build guide on CrimsonWitch (opens in a new tab)'} onClick={event=>event.stopPropagation()} onKeyDown={event=>event.stopPropagation()} onContextMenu={event=>event.stopPropagation()} onDragStart={event=>{event.preventDefault();event.stopPropagation();}}>{name}</a>;}
