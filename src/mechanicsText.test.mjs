@@ -23,6 +23,15 @@ test('ordinary text and Fury meter units remain ordinary text',()=>{
   assert.deepEqual(mechanicsTokens(text),[{kind:'text',text}]);
 });
 
+test('ordinary spread wording is not coloured as the Spread reaction',()=>{
+ for(const text of ['Heavy, spread-out Landcruisers.','Spread-out enemies stay apart.','Spread out across the arena.','Enemies spread around the arena.'])for(const reactionsOnly of [false,true]){
+  const tokens=mechanicsTokens(text,reactionsOnly);
+  assert.equal(tokens.some(token=>token.kind==='reaction'),false);
+  assert.equal(tokens.map(token=>token.text).join(''),text);
+ }
+ assert.equal(mechanicsTokens('Quicken, Aggravate and Spread.').filter(token=>token.kind==='reaction'&&token.reaction==='spread').length,1);
+});
+
 test('reaction names stay whole before matching individual element names',()=>{
   const tokens=mechanicsTokens('Electro-Charged, Lunar-Charged, Lunar damage, Stellar damage, and Freeze.');
   assert.deepEqual(tokens.filter(token=>token.kind==='reaction').map(token=>token.reaction),['electrocharged','lunarcharged','lunar','stellar','freeze']);

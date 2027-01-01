@@ -166,6 +166,12 @@ Call enemy defenses **Wards**, including named wards and ward breaks. Reserve
 **Shields** and **Shielding** for characters, even when a source calls an enemy
 defense a shield.
 
+For elemental Wards, keep the Ward's own gauge amount, a concise useful counter
+recommendation, and special interactions that change or bypass the mechanic.
+Do not enumerate breaking costs for every element or add exhaustive equivalent
+application/Poise tables to the public guide. Preserve those collected values
+in the archive and research records rather than discarding them.
+
 Mechanics notes must not repeat static resistances already shown with enemy
 portraits. Include resistance explanations only for conditional changes, such
 as transformations, elemental absorption, or weakened states. Preserve personal

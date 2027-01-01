@@ -13,7 +13,8 @@ test('approved video mechanics retain correct resistances and exclude held narra
  const lion=data.Lunar[6].encounters[0];
  assert.match(lion.resistances,/Electro and Anemo -20%/);
  assert.match(lion.mechanics,/Galeforce absorption.*15% of its maximum HP/);
- assert.match(lion.mechanics,/30U of Hydro gauge/);
+ assert.match(lion.mechanics,/12U of Electro gauge/);
+ assert.doesNotMatch(lion.mechanics,/corresponding amounts|requires 24U/);
  const husks=data.Lunar[7].encounters.find(e=>e.name.includes('Xuanwen Beast'));
  assert.match(husks.mechanics,/6U of Pyro gauge/);
  assert.match(husks.mechanics,/resets their durability/);
@@ -28,6 +29,20 @@ test('approved video mechanics retain correct resistances and exclude held narra
  const lunar=data.Lunar[11].encounters[0];
  assert.match(lunar.mechanics,/Pyro Scorpion/);
  assert.match(lunar.notes,/final two enemies simultaneously/);
+});
+
+test('Hunter-Seeker explains the useful laser window without verbose elemental Ward counter lists',()=>{
+ for(const mode of ['Easy','Normal','Hard','Visionary','Lunar']){
+  const hunter=encounter(mode,2,'40901');
+  assert.match(hunter.mechanics,/15-point increments/);
+  assert.match(hunter.mechanics,/100 points.*5s/);
+  assert.match(hunter.mechanics,/lower-resistance/);
+  assert.match(hunter.resistances,/4s afterwards: all damage types 10%/);
+ }
+ for(const acts of Object.values(data))for(const act of Object.values(acts))for(const e of act.encounters){
+  assert.doesNotMatch(e.mechanics??'',/Breaking it requires 4U|corresponding amounts|1,333 blunt Poise/);
+ }
+ const slime=encounter('Lunar',5,'109');assert.match(slime.mechanics,/8U of Cryo gauge/);
 });
 
 test('Season 31 has the announced cast and all difficulty-specific acts',()=>{

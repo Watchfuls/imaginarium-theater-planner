@@ -63,6 +63,15 @@ test('resistance exceptions attach to the correct portrait, including names with
   assert.equal(result.notes,'Shield strength changes during combat.');
 });
 
+test('a conditional return to 10% resistance remains visible and attaches to the right enemy',()=>{
+ const name='Secret Source Automaton: Hunter-Seeker';
+ const text=`${name}: all damage types 50%.\n${name}: During the special laser and for 4s afterwards: all damage types 10%.`;
+ const result=enemyResistanceDetails(text,[name]);
+ assert.match(result.byEnemy[name],/afterwards: all damage types 10%/);
+ assert.match(groupedResistances(result.byEnemy,[name]).individual[name],/All RES -40%/);
+ assert.equal(resistanceExceptions('Enemy: all damage types 10%.'),'');
+});
+
 test('mixed profiles retain their full resistance exceptions under each enemy',()=>{
   const grouped=groupedResistances({A:'Physical, Pyro 25%; Hydro immune.',B:'Physical, Geo 25%; Hydro immune.'},['A','B']);
   assert.equal(grouped.shared,'');
@@ -126,8 +135,6 @@ test('all curated gameplay fields are free from research attribution in player v
   for(const modes of Object.values(data.seasons))for(const acts of Object.values(modes))for(const act of Object.values(acts))for(const encounter of act.encounters){
     const visible=[playerActRequirements(act.requirements),playerDetailText(encounter.name),playerEnemyNotes(encounter.enemies),playerDetailText(encounter.requirements),playerDetailText(encounter.stageEffects??''),playerDetailText(encounter.mechanics??'')].join('\n');
     assert.doesNotMatch(visible,/\b(?:Alioth|Fandom|graphic|historical|inference|reference|confidence|artwork|caption)\b/i);
-    // Conditional changes back to 10% remain useful; omit static base values.
-    assert.doesNotMatch(resistanceExceptions(encounter.resistances),/\b(?:Physical|Pyro|Hydro|Electro|Cryo|Dendro|Anemo|Geo)\s+10%/);
   }
 });
 

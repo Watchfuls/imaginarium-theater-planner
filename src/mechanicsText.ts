@@ -13,7 +13,12 @@ export function mechanicsTokens(text:string,reactionsOnly=false):MechanicsToken[
     if(groups.gauge){
       const amount=match[0].match(/^\d+(?:\.\d+)?\s*(?:GU|U)/i)![0];
       tokens.push({kind:'gauge',text:amount,element:groups.gaugeElement[0].toUpperCase()+groups.gaugeElement.slice(1).toLowerCase()});
-    }else if(groups.reaction)tokens.push({kind:'reaction',text:match[0],reaction:match[0].toLowerCase().replace(/[- ]/g,'')});
+    }else if(groups.reaction){
+      // Spread is also ordinary prose. Curated reaction names use title case;
+      // spatial phrases such as "spread-out" never name the reaction.
+      const ordinarySpread=groups.reaction.toLowerCase()==='spread'&&(match[0]!=='Spread'||/^(?:[-\u2010-\u2015\s])+(?:out|apart|across|around|over|through)\b/i.test(text.slice(match.index+match[0].length)));
+      tokens.push(ordinarySpread?{kind:'text',text:match[0]}:{kind:'reaction',text:match[0],reaction:match[0].toLowerCase().replace(/[- ]/g,'')});
+    }
     else if(groups.state)tokens.push({kind:'state',text:match[0]});
     else if(groups.element)tokens.push({kind:'element',text:match[0],element:match[0][0].toUpperCase()+match[0].slice(1).toLowerCase()});
     else tokens.push({kind:'value',text:match[0]});

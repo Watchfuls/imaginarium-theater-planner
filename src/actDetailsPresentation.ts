@@ -106,11 +106,12 @@ export function resistanceExceptions(value:string):string {
     const match=line.match(/^(.+?:\s*)(?=(?:Physical|Pyro|Hydro|Electro|Cryo|Dendro|Anemo|Geo|all damage types)\b)(.*)$/);
     const label=match?.[1]??'';
     const body=match?.[2]??line;
+    const conditionalLabel=/:\s*(?:during|while|after|when|at|in|with|without|enhanced|weakened|exhausted|paralyzed|disabled)\b/i.test(label);
     const sentences=body.split(/\.\s+/).map(sentence=>{
       const state=sentence.match(/^([^:]+:\s*)(.*)$/);
       const heading=state?.[1]??'';
       const clauses=(state?.[2]??sentence).replace(/\.$/,'').split(';').map(part=>part.trim())
-        .filter(part=>part&&!/\s10%$/.test(part));
+        .filter(part=>part&&(conditionalLabel||Boolean(state)||!/\s10%$/.test(part)));
       return clauses.length?heading+clauses.join('; '):'';
     }).filter(Boolean);
     return sentences.length?label+sentences.join('. ')+'.':'';

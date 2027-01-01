@@ -2285,10 +2285,10 @@
                 "40901"
               ],
               "enemies": "2 enemies total.\nWave 1: 1 x Hydro Hilichurl Rogue.\nWave 2: 1 x Secret Source Automaton: Hunter-Seeker.",
-              "resistances": "Hydro Hilichurl Rogue: Hydro 50%.\nSecret Source Automaton: Hunter-Seeker: Physical 50%; Pyro 50%; Hydro 50%; Electro 50%; Cryo 50%; Dendro 50%; Anemo 50%; Geo 50%.",
+              "resistances": "Hydro Hilichurl Rogue: Hydro 50%.\nSecret Source Automaton: Hunter-Seeker: Physical 50%; Pyro 50%; Hydro 50%; Electro 50%; Cryo 50%; Dendro 50%; Anemo 50%; Geo 50%.\nSecret Source Automaton: Hunter-Seeker: During the special cluster laser and for 4s afterwards: all damage types 10%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 15s.",
               "notes": "",
-              "mechanics": "Secret Source Automaton: Hunter-Seeker: Nightsoul activity builds its combat charge and brings forward its laser attack.",
+              "mechanics": "Secret Source Automaton: Hunter-Seeker: Entering and maintaining Nightsoul's Blessing builds Adaptive Countermeasures in 15-point increments. At 100 points it fires its special cluster laser for 5s. Nightsoul activity brings forward this lower-resistance damage window.",
               "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
             },
             {
@@ -2417,10 +2417,10 @@
                 "40901"
               ],
               "enemies": "2 enemies total.\nWave 1: 1 x Hydro Hilichurl Rogue.\nWave 2: 1 x Secret Source Automaton: Hunter-Seeker.",
-              "resistances": "Hydro Hilichurl Rogue: Hydro 50%.\nSecret Source Automaton: Hunter-Seeker: Physical 50%; Pyro 50%; Hydro 50%; Electro 50%; Cryo 50%; Dendro 50%; Anemo 50%; Geo 50%.",
+              "resistances": "Hydro Hilichurl Rogue: Hydro 50%.\nSecret Source Automaton: Hunter-Seeker: Physical 50%; Pyro 50%; Hydro 50%; Electro 50%; Cryo 50%; Dendro 50%; Anemo 50%; Geo 50%.\nSecret Source Automaton: Hunter-Seeker: During the special cluster laser and for 4s afterwards: all damage types 10%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 15s.",
               "notes": "",
-              "mechanics": "Secret Source Automaton: Hunter-Seeker: Nightsoul activity builds its combat charge and brings forward its laser attack.",
+              "mechanics": "Secret Source Automaton: Hunter-Seeker: Entering and maintaining Nightsoul's Blessing builds Adaptive Countermeasures in 15-point increments. At 100 points it fires its special cluster laser for 5s. Nightsoul activity brings forward this lower-resistance damage window.",
               "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
             },
             {
@@ -2645,7 +2645,7 @@
               "resistances": "Rockfond Rifthound Whelp: Physical 20%; Pyro 20%; Hydro 20%; Electro 20%; Cryo 20%; Dendro 20%; Anemo 20%; Geo 20%.\nLarge Cryo Slime: Cryo Immune.\nLarge Hydro Slime: Hydro Immune.\nCryo Slime: Cryo Immune.\nHydro Slime: Hydro Immune.",
               "requirements": "Clear: Defeat at least 27 opponents within 2m.\nStar Challenge: Defeat 32 opponents.",
               "notes": "Both Whelp waves put all six Whelps on the field together. Bring broad AoE and avoid depending entirely on Cryo damage against the Cryo-immune slimes. Electro damage, Flins or an appropriate Mizuki / Vesna team can help. Slime auras provide reaction setup, but Cryo damage does not bypass Cryo immunity.",
-              "mechanics": "Rockfond Rifthound Whelp: Corrosion drains the whole party after a hit; bring healing. Its Geo damage buildup can trigger an aggressive state.\nLarge Cryo Slime: Its Cryo Ward has 8U of Cryo gauge. Breaking it requires 4U of Pyro gauge, 8U of Electro gauge, 16U of Anemo gauge or 16U of Geo gauge. Blunt attacks also damage the Ward; 1,333 blunt Poise DMG breaks it.",
+              "mechanics": "Rockfond Rifthound Whelp: Corrosion drains the whole party after a hit; bring healing. Its Geo damage buildup can trigger an aggressive state.\nLarge Cryo Slime: Its Cryo Ward has 8U of Cryo gauge.",
               "stageEffects": ""
             },
             {
@@ -2689,7 +2689,7 @@
               "resistances": "Chimeric Winged Lion: Electro 50%; Anemo 50%.\nChimeric Winged Lion: At the beginning of combat: Electro and Anemo 250%, all other damage types 210%. During either damage window: Electro and Anemo -20%, all other damage types -60%.",
               "requirements": "Clear: Defeat all opponents within 1m 45s.\nStar Challenge: Complete the main objective within 1m 10s.",
               "notes": "",
-              "mechanics": "Chimeric Winged Lion: Thundercall creates a Ward with 12U of Electro gauge. Cryo is effective against it; Stellar Glimmer during the sword pulses interrupts the attack and removes 4U. Breaking the Ward creates an approximately 12s damage window. During Galeforce, use elemental attacks on the five Anemo orbs to prevent three being absorbed; Stellar Glimmer can interrupt absorption immediately. Failed absorption creates a 16s damage window.\nChimeric Winged Lion: Interrupting Galeforce absorption with Stellar Glimmer deals true damage equal to 15% of its maximum HP, in addition to causing the mechanic to fail and opening its damage window.\nChimeric Winged Lion: Breaking the initial 12U Electro Ward requires 24U of Geo gauge, 24U of Anemo gauge, 30U of Hydro gauge, 12U of Pyro gauge, 12U of Cryo gauge or 12U of Dendro gauge. After the 4U Stellar interruption leaves an 8U Ward, the corresponding amounts are 16U of Geo gauge, 16U of Anemo gauge, 20U of Hydro gauge, 8U of Pyro gauge, 8U of Cryo gauge or 8U of Dendro gauge. These are elemental application amounts, not attack counts.",
+              "mechanics": "Chimeric Winged Lion: Thundercall creates a Ward with 12U of Electro gauge. Cryo is effective against it; Stellar Glimmer during the sword pulses interrupts the attack and removes 4U. Breaking the Ward creates an approximately 12s damage window. During Galeforce, use elemental attacks on the five Anemo orbs to prevent three being absorbed; Stellar Glimmer can interrupt absorption immediately. Failed absorption creates a 16s damage window.\nChimeric Winged Lion: Interrupting Galeforce absorption with Stellar Glimmer deals true damage equal to 15% of its maximum HP, in addition to causing the mechanic to fail and opening its damage window.",
               "stageEffects": ""
             }
           ]
@@ -2769,10 +2769,10 @@
                 "40901"
               ],
               "enemies": "2 enemies total.\nWave 1: 1 x Hydro Hilichurl Rogue.\nWave 2: 1 x Secret Source Automaton: Hunter-Seeker.",
-              "resistances": "Hydro Hilichurl Rogue: Hydro 50%.\nSecret Source Automaton: Hunter-Seeker: Physical 50%; Pyro 50%; Hydro 50%; Electro 50%; Cryo 50%; Dendro 50%; Anemo 50%; Geo 50%.",
+              "resistances": "Hydro Hilichurl Rogue: Hydro 50%.\nSecret Source Automaton: Hunter-Seeker: Physical 50%; Pyro 50%; Hydro 50%; Electro 50%; Cryo 50%; Dendro 50%; Anemo 50%; Geo 50%.\nSecret Source Automaton: Hunter-Seeker: During the special cluster laser and for 4s afterwards: all damage types 10%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 15s.",
               "notes": "",
-              "mechanics": "Secret Source Automaton: Hunter-Seeker: Nightsoul activity builds its combat charge and brings forward its laser attack.",
+              "mechanics": "Secret Source Automaton: Hunter-Seeker: Entering and maintaining Nightsoul's Blessing builds Adaptive Countermeasures in 15-point increments. At 100 points it fires its special cluster laser for 5s. Nightsoul activity brings forward this lower-resistance damage window.",
               "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
             },
             {
@@ -2997,7 +2997,7 @@
               "resistances": "Rockfond Rifthound Whelp: Physical 20%; Pyro 20%; Hydro 20%; Electro 20%; Cryo 20%; Dendro 20%; Anemo 20%; Geo 20%.\nLarge Cryo Slime: Cryo Immune.\nLarge Hydro Slime: Hydro Immune.\nCryo Slime: Cryo Immune.\nHydro Slime: Hydro Immune.",
               "requirements": "Clear: Defeat at least 27 opponents within 2m.\nStar Challenge: Defeat 32 opponents.",
               "notes": "Both Whelp waves put all six Whelps on the field together. Bring broad AoE and avoid depending entirely on Cryo damage against the Cryo-immune slimes. Electro damage, Flins or an appropriate Mizuki / Vesna team can help. Slime auras provide reaction setup, but Cryo damage does not bypass Cryo immunity.",
-              "mechanics": "Rockfond Rifthound Whelp: Corrosion drains the whole party after a hit; bring healing. Its Geo damage buildup can trigger an aggressive state.\nLarge Cryo Slime: Its Cryo Ward has 8U of Cryo gauge. Breaking it requires 4U of Pyro gauge, 8U of Electro gauge, 16U of Anemo gauge or 16U of Geo gauge. Blunt attacks also damage the Ward; 1,333 blunt Poise DMG breaks it.",
+              "mechanics": "Rockfond Rifthound Whelp: Corrosion drains the whole party after a hit; bring healing. Its Geo damage buildup can trigger an aggressive state.\nLarge Cryo Slime: Its Cryo Ward has 8U of Cryo gauge.",
               "stageEffects": ""
             },
             {
@@ -3041,7 +3041,7 @@
               "resistances": "Chimeric Winged Lion: Electro 50%; Anemo 50%.\nChimeric Winged Lion: At the beginning of combat: Electro and Anemo 250%, all other damage types 210%. During either damage window: Electro and Anemo -20%, all other damage types -60%.",
               "requirements": "Clear: Defeat all opponents within 1m 45s.\nStar Challenge: Complete the main objective within 1m 10s.",
               "notes": "",
-              "mechanics": "Chimeric Winged Lion: Thundercall creates a Ward with 12U of Electro gauge. Cryo is effective against it; Stellar Glimmer during the sword pulses interrupts the attack and removes 4U. Breaking the Ward creates an approximately 12s damage window. During Galeforce, use elemental attacks on the five Anemo orbs to prevent three being absorbed; Stellar Glimmer can interrupt absorption immediately. Failed absorption creates a 16s damage window.\nChimeric Winged Lion: Interrupting Galeforce absorption with Stellar Glimmer deals true damage equal to 15% of its maximum HP, in addition to causing the mechanic to fail and opening its damage window.\nChimeric Winged Lion: Breaking the initial 12U Electro Ward requires 24U of Geo gauge, 24U of Anemo gauge, 30U of Hydro gauge, 12U of Pyro gauge, 12U of Cryo gauge or 12U of Dendro gauge. After the 4U Stellar interruption leaves an 8U Ward, the corresponding amounts are 16U of Geo gauge, 16U of Anemo gauge, 20U of Hydro gauge, 8U of Pyro gauge, 8U of Cryo gauge or 8U of Dendro gauge. These are elemental application amounts, not attack counts.",
+              "mechanics": "Chimeric Winged Lion: Thundercall creates a Ward with 12U of Electro gauge. Cryo is effective against it; Stellar Glimmer during the sword pulses interrupts the attack and removes 4U. Breaking the Ward creates an approximately 12s damage window. During Galeforce, use elemental attacks on the five Anemo orbs to prevent three being absorbed; Stellar Glimmer can interrupt absorption immediately. Failed absorption creates a 16s damage window.\nChimeric Winged Lion: Interrupting Galeforce absorption with Stellar Glimmer deals true damage equal to 15% of its maximum HP, in addition to causing the mechanic to fail and opening its damage window.",
               "stageEffects": ""
             }
           ]
