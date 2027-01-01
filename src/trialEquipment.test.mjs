@@ -10,5 +10,5 @@ test('every published trial weapon and artifact has a bundled icon',()=>{
   assert.ok(icon,season+' '+character+' '+name+' has no icon mapping');
   assert.ok(existsSync(new URL('./assets/trial-equipment/'+icon+'.png',import.meta.url)),name+' has no bundled image');
  }
- assert.equal(strategy.trialBuilds['31'].Sandrone.artifactSet,'Disenchantment in Deep Shadow');
+ assert.equal(strategy.trialBuilds['31'].Sandrone.artifactSet,'4-piece Disenchantment in Deep Shadow');
 });

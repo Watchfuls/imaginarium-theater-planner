@@ -3193,7 +3193,7 @@
                 "30851"
               ],
               "resistances": "",
-              "requirements": "Clear: Defeat 2 Bounties within 1m 40s.\nStar Challenge: Complete the main objective within 1m 5s.",
+              "requirements": "Clear: Defeat 2 Bounties within 1m 40s.\nStar Challenge: Complete the main objective within 1m 5s.\nActive enemies: 3.",
               "notes": "",
               "mechanics": "",
               "stageEffects": ""
@@ -3306,7 +3306,7 @@
               "resistances": "Eremite Stone Enchanter: Physical -20%.\nEremite Stone Enchanter: Enhanced: Physical 30%, elemental damage types 60%. After summon defeat: Geo -50%.\nEremite Desert Clearwater: Physical -20%.\nEremite Scorching Loremaster: Physical -20%.\nEremite Scorching Loremaster: Enhanced: Physical 30%, elemental damage types 60%. After summon defeat: Pyro -50%.\nEremite Daythunder: Physical -20%.",
               "requirements": "Clear: Keep at least one character alive until the 6m countdown ends; each defeat removes 15-18s depending on the enemy.\nStar Challenge: Defeat 18 opponents.\nActive enemies: 2.",
               "notes": "",
-              "mechanics": "Eremite Stone Enchanter: Defeating its summoned Stone Drake ends the enhanced state, damages the summoner and Paralyzes it for 10s.\nEremite Scorching Loremaster: Defeating its summoned Pyro Scorpion ends the enhanced state, damages the summoner and Paralyzes it for 10s.",
+              "mechanics": "Eremite Stone Enchanter: Defeating its summoned Stone Drake ends the enhanced state, damages the summoner and Paralyzes it for 10s.\nEremite Scorching Loremaster: Defeating its summoned Pyro Scorpion ends the enhanced state, damages the summoner and Paralyzes it for 10s.\nDefeating summoned creatures does not count toward the defeat target or reduce the countdown.",
               "stageEffects": "Electro Discharge: Electro Bursts periodically damage only the active character."
             }
           ]
