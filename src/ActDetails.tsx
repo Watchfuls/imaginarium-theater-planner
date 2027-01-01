@@ -255,7 +255,7 @@ export function ActDetails({seasons,now,bossesForAct,difficulty,onDifficultyChan
             for(const enemy of lineup)if(enemy.baseResistances)baseResistances[enemy.name]=enemy.baseResistances;
             const resistances=groupedResistances(resistanceDetails.byEnemy,lineup.map(enemy=>enemy.name),baseResistances);
             const hasIndividual=!resistances.shared&&lineup.length>0;
-            const columnStyle=(position:number)=>({'--enemy-column':position+1,'--mobile-column':position%2+1,'--mobile-row':Math.floor(position/2)+1,'--mobile-resistance-row':Math.floor(position/2)+(resistances.shared?2:1)} as React.CSSProperties);
+            const columnStyle=(position:number)=>({'--enemy-column':position+1,'--mobile-column':position%2+1,'--mobile-row':Math.floor(position/2)*(hasIndividual&&!compact?2:1)+1,'--mobile-resistance-row':Math.floor(position/2)+(resistances.shared?2:1)} as React.CSSProperties);
             const portraits=<div className={`act-enemy-lineup${hasIndividual?' has-resistances':''}${compact?' is-compact':''}`} style={{'--enemy-count':Math.max(1,lineup.length),'--mobile-count':Math.max(1,Math.min(2,lineup.length))} as React.CSSProperties} aria-label={hasChoices?`Choice ${index+1} enemy lineup`:`${actLabel} enemy lineup`}>
               {lineup.map((enemy,position)=><div className={`act-enemy-link${bountyNames.has(enemy.name)?' is-bounty':''}`} style={columnStyle(position)} key={enemy.name}>
                 <figure className={`act-enemy-portrait${compact&&isBoss?' is-compact-boss':''}`}>

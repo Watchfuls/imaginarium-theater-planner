@@ -205,3 +205,6 @@
 }
 
 :root[data-layout='fine-lines'] .chosen-roster-header{background:var(--stage-page)}
+
+:root[data-layout='fine-lines'] .act-enemy-lineup.has-resistances:not(.is-compact)>.act-enemy-link { display: grid; }
+:root[data-layout='fine-lines'] .act-enemy-lineup.has-resistances:not(.is-compact)>.act-enemy-link>.act-resistance-enemy { margin-top: 0; }

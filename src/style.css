@@ -659,3 +659,9 @@ button:focus-visible{outline:2px solid var(--ink-e5cf9f);outline-offset:3px}
 /* Keep cast status and filters available while browsing the roster. */
 .chosen-roster-header{position:sticky;top:0;z-index:5;padding-bottom:12px;background:var(--ink-151b2a);border-bottom:1px solid var(--ink-30384d)}
 @media(max-width:900px){.chosen-roster-header{top:var(--app-header-height,0px)}}
+
+/* Share portrait and resistance rows so badges and wrapped names cannot offset panels. */
+.act-enemy-lineup.has-resistances:not(.is-compact)>.act-enemy-link{display:grid;grid-template-rows:subgrid;grid-row:1 / span 2;row-gap:6px;min-width:0}
+.act-enemy-lineup.has-resistances:not(.is-compact)>.act-enemy-link>.act-enemy-portrait{height:auto;align-self:stretch}
+.act-enemy-lineup.has-resistances:not(.is-compact)>.act-enemy-link>.act-resistance-enemy{grid-row:2;align-self:start}
+@media(max-width:850px){.act-enemy-lineup.has-resistances:not(.is-compact)>.act-enemy-link{grid-row:var(--mobile-row) / span 2}}
