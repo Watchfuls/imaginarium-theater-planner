@@ -69,3 +69,8 @@ test('user observations supersede the shooter timer and preserve repeating quota
  const land=data.Lunar[4].encounters.find(e=>/Landcruiser/.test(e.name));assert.match(land.requirements,/3m countdown/);assert.match(land.requirements,/each defeat removes 5s/);assert.match(land.requirements,/Active enemies: 3/);
  const skorp=data.Lunar[1].encounters.find(e=>/Skorp/.test(e.name));assert.match(skorp.mechanics,/3 Dendro particles/);assert.match(skorp.mechanics,/cannot perform that attack again/);
 });
+
+
+test('Wavebinder Valiant resistances match the user-confirmed Abyss values',()=>{
+ for(const mode of ['Visionary','Lunar']){const e=data[mode][8].encounters.find(e=>e.enemyIds.includes('51346'));assert.match(e.resistances,/Hydro 160%/);assert.match(e.resistances,/Electro 80%/);assert.match(e.resistances,/Geo 100%/);assert.doesNotMatch(e.resistances,/unconfirmed/);}
+});

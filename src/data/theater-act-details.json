@@ -3166,10 +3166,10 @@
               "recommendedElements": [
                 "Electro"
               ],
-              "resistances": "Wavebinder: Hydro 70%; Electro -10%. During Valiant, resistance increases; exact Theater values are unconfirmed.",
+              "resistances": "Wavebinder: Hydro 70%; Electro -10%.\nWavebinder: During Valiant: Hydro 160%; Electro 80%; Physical, Pyro, Cryo, Dendro, Anemo and Geo 100%.",
               "requirements": "Clear: Defeat all opponents within 1m 50s.\nStar Challenge: Complete the main objective within 1m 15s.",
               "notes": "",
-              "mechanics": "Wavebinder: Frequent Electro hits reduce Courage and shorten the Valiant state; Electro Stellar-Conduct is especially effective. Stellar Glimmer can interrupt drinking. The normal Valiant state lasts up to 1m 20s before Electro reductions. Exact Theater behavior still needs a live check.",
+              "mechanics": "Wavebinder: Frequent Electro hits reduce Courage and shorten the Valiant state; Electro Stellar-Conduct is especially effective. Stellar Glimmer can interrupt drinking. The normal Valiant state lasts up to 1m 20s before Electro reductions.",
               "stageEffects": ""
             }
           ]
