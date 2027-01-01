@@ -2645,7 +2645,7 @@
               "resistances": "Rockfond Rifthound Whelp: Physical 20%; Pyro 20%; Hydro 20%; Electro 20%; Cryo 20%; Dendro 20%; Anemo 20%; Geo 20%.\nLarge Cryo Slime: Cryo Immune.\nLarge Hydro Slime: Hydro Immune.\nCryo Slime: Cryo Immune.\nHydro Slime: Hydro Immune.",
               "requirements": "Clear: Defeat at least 27 opponents within 2m.\nStar Challenge: Defeat 32 opponents.",
               "notes": "",
-              "mechanics": "Rockfond Rifthound Whelp: Corrosion drains the whole party after a hit; bring healing. Its Geo damage buildup can trigger an aggressive state.",
+              "mechanics": "Rockfond Rifthound Whelp: Corrosion drains the whole party after a hit; bring healing. Its Geo damage buildup can trigger an aggressive state.\nLarge Cryo Slime: Its Cryo Ward has 8U of Cryo gauge. Breaking it requires 4U of Pyro gauge, 8U of Electro gauge, 16U of Anemo gauge or 16U of Geo gauge. Blunt attacks also damage the Ward; 1,333 blunt Poise DMG breaks it.",
               "stageEffects": ""
             },
             {
@@ -2997,7 +2997,7 @@
               "resistances": "Rockfond Rifthound Whelp: Physical 20%; Pyro 20%; Hydro 20%; Electro 20%; Cryo 20%; Dendro 20%; Anemo 20%; Geo 20%.\nLarge Cryo Slime: Cryo Immune.\nLarge Hydro Slime: Hydro Immune.\nCryo Slime: Cryo Immune.\nHydro Slime: Hydro Immune.",
               "requirements": "Clear: Defeat at least 27 opponents within 2m.\nStar Challenge: Defeat 32 opponents.",
               "notes": "",
-              "mechanics": "Rockfond Rifthound Whelp: Corrosion drains the whole party after a hit; bring healing. Its Geo damage buildup can trigger an aggressive state.",
+              "mechanics": "Rockfond Rifthound Whelp: Corrosion drains the whole party after a hit; bring healing. Its Geo damage buildup can trigger an aggressive state.\nLarge Cryo Slime: Its Cryo Ward has 8U of Cryo gauge. Breaking it requires 4U of Pyro gauge, 8U of Electro gauge, 16U of Anemo gauge or 16U of Geo gauge. Blunt attacks also damage the Ward; 1,333 blunt Poise DMG breaks it.",
               "stageEffects": ""
             },
             {
