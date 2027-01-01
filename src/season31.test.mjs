@@ -74,3 +74,6 @@ test('user observations supersede the shooter timer and preserve repeating quota
 test('Wavebinder Valiant resistances match the user-confirmed Abyss values',()=>{
  for(const mode of ['Visionary','Lunar']){const e=data[mode][8].encounters.find(e=>e.enemyIds.includes('51346'));assert.match(e.resistances,/Hydro 160%/);assert.match(e.resistances,/Electro 80%/);assert.match(e.resistances,/Geo 100%/);assert.doesNotMatch(e.resistances,/unconfirmed/);}
 });
+
+
+test('Wavebinder distinguishes non-applying hits, elemental application and Electro Stellar hits',()=>{for(const mode of ['Visionary','Lunar']){const e=data[mode][8].encounters.find(e=>e.enemyIds.includes('51346'));for(const amount of ['0.67%','1.67%','8.33%','0.53s','1.33s','6.67s'])assert.ok(e.mechanics.includes(amount),amount);assert.match(e.mechanics,/per 1U/);}});

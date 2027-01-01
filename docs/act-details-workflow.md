@@ -42,7 +42,16 @@ estimates.
 For mechanics explanations, prioritize the user's Theater and Abyss Markdown
 guides in `C:/Users/gregh/Documents/Genshin/Abyss Guides`, especially the guide
 for the current theater. Cross-check intrinsic enemy behavior against exact
-Fandom enemy pages or other official references. Transfer no Abyss chamber or
+Fandom enemy pages or other official references. Before writing a new guide or
+using vague wording such as "reduces the meter" or "duration unconfirmed",
+search the user's historical Abyss and Imaginarium Theater guides for exact
+mechanic values. Carry forward recorded meter changes, gauge amounts, control
+durations and other useful numbers for the same enemy variant, preserving
+qualifications and provenance. Do not omit numbers already collected just
+because the new season record is abbreviated. Confirmed user corrections
+supersede older qualified values. Keep this distinct from stage objectives,
+wave counts and clear/star timers, which must follow the same-act, difficulty
+and numbered Lunar-challenge matching rules. Transfer no Abyss chamber or
 different Theater act objectives, spawn orders, or timers. Keep variant-specific
 mechanics separate, and record conflicts without inventing a resolution.
 

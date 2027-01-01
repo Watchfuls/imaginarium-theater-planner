@@ -42,7 +42,7 @@ export function playerDetailText(value:string):string {
     .replace(/Shield durability is separate from its underlying Physical and Geo resistance\./g,'')
     .replace(/\s+percentage points?\b/gi,'%')
     .replace(/(\d)[ \t]+(s|ms|min)\b/g,'$1$2')
-    .replace(/\b(\d+)s\b/g,(text,seconds)=>Number(seconds)>60?`${Math.floor(Number(seconds)/60)}m${Number(seconds)%60?` ${Number(seconds)%60}s`:''}`:text)
+    .replace(/\b(\d+(?:\.\d+)?)s\b/g,(text,seconds)=>Number(seconds)>60?`${Math.floor(Number(seconds)/60)}m${Number(seconds)%60?` ${Number(seconds)%60}s`:''}`:text)
     .replace(/^Current enemy types \(Alioth:?\)?\s*:\s*/gm,'')
     .replace(/^.*\bgroup (\d+)$/gm,'Enemy lineup $1')
     .replace(/^Current enemy types \(Alioth:\s*/gm,'')

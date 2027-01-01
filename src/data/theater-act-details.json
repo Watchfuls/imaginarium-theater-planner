@@ -3169,7 +3169,7 @@
               "resistances": "Wavebinder: Hydro 70%; Electro -10%.\nWavebinder: During Valiant: Hydro 160%; Electro 80%; Physical, Pyro, Cryo, Dendro, Anemo and Geo 100%.",
               "requirements": "Clear: Defeat all opponents within 1m 50s.\nStar Challenge: Complete the main objective within 1m 15s.",
               "notes": "",
-              "mechanics": "Wavebinder: Frequent Electro hits reduce Courage and shorten the Valiant state; Electro Stellar-Conduct is especially effective. Stellar Glimmer can interrupt drinking. The normal Valiant state lasts up to 1m 20s before Electro reductions.",
+              "mechanics": "Wavebinder: Electro damage without elemental application removes 0.67% Courage per hit. Electro application removes 1.67% Courage per 1U of application. Electro Stellar-Conduct damage removes 8.33% Courage per hit.\nWavebinder: During Valiant, those interactions shorten the state by approximately 0.53s per non-applying hit, 1.33s per 1U of Electro application, or 6.67s per Electro Stellar-Conduct hit. Without these reductions, Valiant lasts up to 1m 20s.\nWavebinder: Stellar Glimmer can interrupt drinking.\nWavebinder: It first drinks after 1s, then uses a 16s drinking cooldown. Large drinks fill 96% Courage, or 72% when affected by Stellar reactions; alternating small drinks fill 49% / 42%.\nWavebinder: Electro hits also build Stagger: 0.8 points without application, 2 points with application, or 10 points for Electro Stellar-Conduct. At 90 points it is Interrupted and its drinking cooldown resets; only 45 points are needed during Valiant.",
               "stageEffects": ""
             }
           ]

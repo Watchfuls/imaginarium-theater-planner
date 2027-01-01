@@ -178,3 +178,6 @@ test('shipped act data contains gameplay and enemy IDs without source links or r
   assert.equal(cleaned.seasons[29].Lunar[3].encounters[0].notes,'My boss note');
   assert.deepEqual(cleaned.seasons[29].Lunar[3].encounters[0].enemyIds,['61101']);
 });
+
+
+test('decimal-second mechanic durations stay intact during player text formatting',()=>{assert.equal(playerDetailText('0.53s, 1.33s and 6.67s.'),'0.53s, 1.33s and 6.67s.');assert.equal(playerDetailText('80s'),'1m 20s');});
