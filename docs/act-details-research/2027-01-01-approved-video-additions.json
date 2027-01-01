@@ -1,0 +1,580 @@
+{
+  "season": 31,
+  "approvedOn": "2027-01-01",
+  "approval": "User: “This all looks good”, after review in chat and in the four-field document.",
+  "sources": {
+    "captions": "F:/Videos/Genshin Premiere/Season31.srt",
+    "project": "F:/Videos/Genshin Premiere/ITSeason31.prproj",
+    "historicalMechanics": "C:/Users/gregh/Documents/Genshin/Imaginarium Theater Guides/Imaginarium Theater Season 30.md"
+  },
+  "scope": "Approved user-authored narration, typed graphics and explicit corrections only. No video/audio reviewed. No objective/timer transfers; prior same-variant Husk mechanics retained.",
+  "items": [
+    {
+      "id": "B01",
+      "section": "Blessings",
+      "title": "Explain which reactions share a blessing tree",
+      "time": "00:16–00:47",
+      "proposal": "Stellar-Conduct and Superconduct share a blessing tree; Cryo Swirl and Stellar-Swirl share another. Electro Swirl has no corresponding special Stellar reaction.",
+      "coverage": "The website blessing section is still WIP; this explanation is absent from the MD.",
+      "target": "MD + website",
+      "source": "Captions + typed graphic at 00:21",
+      "implementedAt": [
+        "website brief blessing note; WIP retained",
+        "MD Blessings (WIP)"
+      ]
+    },
+    {
+      "id": "B02",
+      "section": "Blessings",
+      "title": "Give a practical blessing priority",
+      "time": "00:29–01:51",
+      "proposal": "Generally favour the Superconduct/Stellar-Conduct branch for this cast, with Cryo Swirl/Stellar-Swirl also valuable. Prefer the branch matching the characters and teams actually recruited; this is a recommendation, not a compulsory ranking.",
+      "coverage": "New season-specific recommendation.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website brief blessing note; WIP retained",
+        "MD Blessings (WIP)"
+      ]
+    },
+    {
+      "id": "B03",
+      "section": "Blessings",
+      "title": "Explain why Electro-Swirl buffs can be lower priority",
+      "time": "00:39–01:32",
+      "proposal": "The Electro-Swirl route leans towards energy support, whereas the other routes offer damage-oriented benefits such as Crit or resistance reduction. Take the plunge-enabling/enhancing blessing when the intended team can meaningfully use plunges. Do not invent missing blessing names or numerical effects.",
+      "coverage": "New advice. The captions lose the example character names, so those names are not proposed.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website brief blessing note; WIP retained",
+        "MD Blessings (WIP)"
+      ]
+    },
+    {
+      "id": "B04",
+      "section": "Blessings",
+      "title": "Warn about mixing Stellar reaction priorities",
+      "time": "01:07–01:32",
+      "proposal": "For characters whose Stellar damage can switch between Conduct and Swirl, adding Electro can prioritise Stellar-Conduct. A Swirl-focused team with few Conduct stacks can then lose damage. Keep this conditional on the character; do not claim every character switches this way.",
+      "coverage": "New interaction explanation; approve this wording before it becomes gameplay guidance.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Season 31 strategy tip",
+        "MD general / team-building tips"
+      ]
+    },
+    {
+      "id": "T01",
+      "section": "Opening characters",
+      "title": "Yae Miko trial limitations",
+      "time": "02:00–02:35",
+      "proposal": "The trial Yae does not have C1, so do not assume the additional Stellar support expected from an owned C1 version. Her two-piece Thundering Fury Electro DMG bonus does not improve her Stellar damage. She can still provide Electro for Sandrone.",
+      "coverage": "Weapon, R1 and artifact names are already recorded; these limitations and pairing are new.",
+      "target": "MD + website trial-build notes",
+      "source": "Captions",
+      "implementedAt": [
+        "website Yae Miko trial-build note",
+        "MD opening-character Yae Miko guidance"
+      ],
+      "userCorrection": "Trial Yae has Electro DMG goblet, not ATK."
+    },
+    {
+      "id": "T02",
+      "section": "Opening characters",
+      "title": "Sandrone as an easy-to-assemble carry",
+      "time": "02:35–03:18",
+      "proposal": "Sandrone enables Stellar reactions herself and needs an Electro teammate to get her intended team functioning. Her beam can hit multiple separated enemies, making her comfortable for non-boss stages. Save a use for later if the roster has few other Stellar carries.",
+      "coverage": "New role and encounter advice.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Season 31 strategy tip",
+        "MD opening-character Sandrone guidance"
+      ]
+    },
+    {
+      "id": "T03",
+      "section": "Opening characters",
+      "title": "Charlotte as an early-use healer",
+      "time": "03:19–03:31",
+      "proposal": "Charlotte remains a usable healer, but her Golden Troupe trial build is poorly suited to that role. She is a reasonable early use when stronger supports are needed later. Do not turn the narration’s general comment about low healing demand into a claim that Corrosion or Lunar damage requires no sustain.",
+      "coverage": "Her equipment is already listed; the assessment is new.",
+      "target": "MD + website trial-build notes",
+      "source": "Captions",
+      "implementedAt": [
+        "website Charlotte trial-build note",
+        "MD opening-character Charlotte guidance"
+      ]
+    },
+    {
+      "id": "T04",
+      "section": "Opening characters",
+      "title": "Beidou’s missing C6 and energy needs",
+      "time": "03:32–04:00",
+      "proposal": "The trial Beidou lacks the C6 Stellar-team benefit, and her trial build has limited Energy Recharge. Pair her with other Electro characters for energy; she can also supply Electro for Sandrone. Distinguish these trial limitations from the usefulness of an owned, invested Beidou.",
+      "coverage": "New trial assessment; equipment is already recorded.",
+      "target": "MD + website trial-build notes",
+      "source": "Captions",
+      "implementedAt": [
+        "website Beidou trial-build note",
+        "MD opening-character Beidou guidance"
+      ]
+    },
+    {
+      "id": "T05",
+      "section": "Opening characters",
+      "title": "Mizuki’s trial is a useful driver package",
+      "time": "04:04–04:28",
+      "proposal": "Wandering Evenstar supplies EM and team ATK support useful to partners such as Odette or Cryo Traveler. Viridescent Venerer can improve the team’s Cryo damage through resistance reduction. Mizuki is a comfortable on-field option, but still needs a teammate who enables the intended Stellar reaction.",
+      "coverage": "Set/weapon names are already listed; their practical role is not explained.",
+      "target": "MD + website trial-build notes",
+      "source": "Captions",
+      "implementedAt": [
+        "website Mizuki trial-build note",
+        "MD opening-character Mizuki guidance"
+      ]
+    },
+    {
+      "id": "T06",
+      "section": "Opening characters",
+      "title": "Jahoda’s role and the Sucrose trade-off",
+      "time": "04:30–05:06",
+      "proposal": "Treat trial Jahoda primarily as an Anemo healer, rather than assuming the full value of an owned version with constellations and more field time. In a suitable Flins/Ineffa/Aino team, Jahoda can fill the fourth slot and leave Sucrose available elsewhere. Clearly separate trial C0 advice from constellation-dependent benefits.",
+      "coverage": "New character-allocation advice.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Season 31 strategy tip",
+        "MD opening-character Jahoda guidance"
+      ]
+    },
+    {
+      "id": "C01",
+      "section": "Cast and borrowing",
+      "title": "Explain the Durin–Nicole core",
+      "time": "05:13–05:48",
+      "proposal": "Nicole supplies team ATK support and Durin supplies resistance reduction. Their core is valuable for non-Stellar carries such as Varka, Venti, Lohen and Chasca. Preserve the existing warning that their uses are heavily contested.",
+      "coverage": "The MD already names this core and its competition; the roles are new, and website season guidance is missing.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Season 31 strategy tip",
+        "MD guest-character guidance"
+      ]
+    },
+    {
+      "id": "C02",
+      "section": "Cast and borrowing",
+      "title": "Give Xilonen build options",
+      "time": "06:16–06:49",
+      "proposal": "Xilonen is a flexible resistance-reduction support where the team’s damage types and her activation conditions suit her. She does not shred Anemo. Depending on the team, consider Scroll or Instructor; Instructor’s team EM can be useful for Stellar-Conduct, while her resistance reduction does not depend on artifact substats.",
+      "coverage": "New advice. Do not describe her as literally universal or omit team activation requirements.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Season 31 strategy tip",
+        "MD guest-character guidance"
+      ]
+    },
+    {
+      "id": "C03",
+      "section": "Cast and borrowing",
+      "title": "Prioritise Anastasya and Odette as scarce Cryo supports",
+      "time": "06:50–07:23",
+      "proposal": "There are many Stellar carry options but fewer strong Cryo buffers. Anastasya and Odette can therefore be worth allocating as supports rather than spending all their uses as carries. Cryo Traveler is another useful enabler/support for Stellar-Swirl teams. Examples in the typed graphic include Cyno, Mitya, Wriothesley, Vesna, Mizuki and Sandrone.",
+      "coverage": "Cryo Traveler’s value is already in the MD. Anastasya/Odette’s allocation rationale and their place in the significant-character list are missing.",
+      "target": "MD + website",
+      "source": "Captions + typed support-selection graphics; earlier user character list",
+      "implementedAt": [
+        "website Season 31 strategy tip",
+        "MD significant / weaker characters"
+      ]
+    },
+    {
+      "id": "C04",
+      "section": "Cast and borrowing",
+      "title": "Add Ororon to the constrained-character discussion",
+      "time": "07:24–07:46",
+      "proposal": "Ororon has fewer convenient teams here because his contribution depends on Electro-Charged and/or compatible Natlan teammates. He is constrained, not unusable; the narration names Flins and Chasca as relevant options. Do not add the garbled third example without clarification.",
+      "coverage": "The graphics already put Ororon in Weaker, but the MD lacks his explanation. Citlali’s limitation is already covered.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Season 31 strategy tip",
+        "MD significant / weaker characters"
+      ]
+    },
+    {
+      "id": "C05",
+      "section": "Cast and borrowing",
+      "title": "Keep Skirk and Escoffier’s limitation nuanced",
+      "time": "07:47–08:03",
+      "proposal": "Limited Freeze access reduces their usual value, but they are not nonfunctional. Escoffier can still contribute resistance reduction to suitable Cryo Stellar teams, and Skirk can still obtain stacks from reactions such as Superconduct. Preserve Aino’s competition with Flins.",
+      "coverage": "The MD currently stresses the Hydro constraint without this qualification.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Season 31 strategy tip",
+        "MD significant / weaker characters"
+      ]
+    },
+    {
+      "id": "C06",
+      "section": "Cast and borrowing",
+      "title": "Make borrowing advice specific to the cast and Wavebinder",
+      "time": "08:04–08:50",
+      "proposal": "Consider Anastasya if the roster lacks her flexible support/carry role. If Stellar carries are already covered, a strong Electro Stellar-Conduct carry such as Mitya is a useful loan for Wavebinder; the narration particularly values early constellations and his own reaction enabling. Present this as roster-dependent advice, not a universal requirement to borrow one character.",
+      "coverage": "New borrowing priorities. Mitya’s identity is corroborated by the typed support graphic despite several caption mishearings.",
+      "target": "MD + website",
+      "source": "Captions + typed Mitya/Wavebinder graphic",
+      "implementedAt": [
+        "website Season 31 strategy tip",
+        "MD general / team-building tips"
+      ]
+    },
+    {
+      "id": "A01",
+      "section": "Act-by-act additions",
+      "title": "Act 1: recommend the Skorp choice for weaker early teams",
+      "time": "08:57–09:30",
+      "proposal": "The two Skorps naturally gather on the player and are a comfortable early choice. Use easier early encounters to spend less useful characters while keeping later-stage tools available.",
+      "coverage": "Their disarm/particles mechanic is already recorded. The website has general early-use advice, but the Skorp-specific assessment and MD wording are missing.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Act 1 challenge notes",
+        "MD Choice 1 — Chimeric Skorp"
+      ]
+    },
+    {
+      "id": "A02",
+      "section": "Act-by-act additions",
+      "title": "Act 2: explain the choice trade-off",
+      "time": "09:31–10:29",
+      "proposal": "Tatankasaurus’s 50% Electro resistance can hinder Electro-reliant teams; Hunter-Seeker’s recorded 50% base resistances also make its choice less comfortable. The early Mimesis choice need not be avoided automatically when the team has enough elemental hit frequency. Preserve the existing Nightsoul triple-hit rule.",
+      "coverage": "The numerical resistances and hit counts already exist; the choice assessment is new. No new resistance-removal claim is inferred from the unclear Nightsoul sentence.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Act 2 notes",
+        "MD Act 2 choice assessment"
+      ]
+    },
+    {
+      "id": "A03",
+      "section": "Act-by-act additions",
+      "title": "Act 3: bring the existing numeric Activation explanation onto the website",
+      "time": "10:40–11:05",
+      "proposal": "Carry the MD’s existing numbers into the website: Electro hits +2%; Quicken/Aggravate/Spread +15%; Pyro hits −34%; 100% activates the empowered sequence, followed by about 15s Exhausted. Its self-Dendro application can permit Catalyze without a Dendro teammate. Preserve the already-recorded Pyro/Fungi details.",
+      "coverage": "Already in the MD; the website still has the abbreviated nonnumeric explanation.",
+      "target": "Website; preserve existing MD detail",
+      "source": "Captions for +2/+15 and self-Dendro; existing MD for the other retained numbers",
+      "implementedAt": [
+        "website Jadeplume numeric mechanics; existing MD numbers preserved",
+        "MD numeric explanation already present; preserved"
+      ]
+    },
+    {
+      "id": "A04",
+      "section": "Act-by-act additions",
+      "title": "Act 3: optional restart tip for the charging pattern",
+      "time": "11:07–11:41",
+      "proposal": "For a tight star attempt, consider restarting if the activated attack is the long cross-arena charge, which wastes the team’s damage uptime. Keep this optional. Do not publish the uncertain “one in three or four” probability.",
+      "coverage": "New encounter-specific tip.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Act 3 challenge notes",
+        "MD Act 3 — Jadeplume Terrorshroom"
+      ]
+    },
+    {
+      "id": "L01",
+      "section": "Act-by-act additions",
+      "title": "Lunar I: defeat the final pair together near timeout",
+      "time": "12:35–13:04",
+      "proposal": "If one defeat would end the countdown before reaching the star quota, try to finish the final two enemies simultaneously. This can let both defeats count before the challenge ends, rather than losing the second enemy when the first removes the remaining time.",
+      "coverage": "New practical timing tactic; no request for more precise hazard measurements.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Act 11 challenge notes",
+        "MD Lunar Act 1 — Eremites"
+      ]
+    },
+    {
+      "id": "L02",
+      "section": "Act-by-act additions",
+      "title": "Lunar I: explain sustain and multi-target choices",
+      "time": "11:49–12:34; 13:06–13:21",
+      "proposal": "Only the active character needs protection from this stage’s discharge, so a suitable single-character healer or shielder can be enough for that hazard. Sandrone’s beam suits the two active enemies; Flins with Jahoda is another example within an otherwise functional team.",
+      "coverage": "Active-character damage is already recorded; the team implications are not. Do not generalise this to every other source of damage.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Act 11 challenge notes",
+        "MD Lunar Act 1 — Eremites"
+      ]
+    },
+    {
+      "id": "L03",
+      "section": "Act-by-act additions",
+      "title": "Lunar challenges: allow a later attempt",
+      "time": "13:22–13:31",
+      "proposal": "You can try an unlocked Lunar challenge, back out if needed and return with more blessings or a stronger cast. Retain the rule that both must be finished before Act 10.",
+      "coverage": "The planner already states the unlock/completion rule, but not this practical advice.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Season 31 strategy tip",
+        "MD general / team-building tips"
+      ]
+    },
+    {
+      "id": "A05",
+      "section": "Act-by-act additions",
+      "title": "Act 4: recommend Volkodlaks and explain their reaction counters",
+      "time": "13:57–14:53",
+      "proposal": "Prefer Volkodlaks over the spread-out heavy Landcruisers when choosing a controllable Monolith encounter. Stellar Glimmer disarms their attacks; Electro-Charged/Lunar-Charged can interrupt attacks. Keep these effects distinct. Their susceptibility to grouping is the main practical advantage in the narration.",
+      "coverage": "Landcruisers’ difficulties and the available CC/taunts already exist. Volkodlak mechanics and the positive choice recommendation are missing.",
+      "target": "MD + website",
+      "source": "Captions + typed graphic at 13:57",
+      "implementedAt": [
+        "website Act 4 mechanics",
+        "website Act 4 challenge notes",
+        "MD Choice 1 — Volkodlaks + Channel Contact",
+        "MD Choice 1 — Volkodlaks + Channel Contact"
+      ]
+    },
+    {
+      "id": "A06",
+      "section": "Act-by-act additions",
+      "title": "Act 5: distinguish the AoE Whelp/Slime choice",
+      "time": "15:00–15:46",
+      "proposal": "The Whelp waves put six Whelps on the field together. Bring broad AoE and avoid depending entirely on Cryo damage against Cryo-immune slimes. Electro damage, Flins or an appropriate Mizuki/Vesna team can be useful. Slime auras can provide reaction setup; that does not mean Cryo damage bypasses Cryo immunity. Do not infer one six-active cap for every later Slime wave.",
+      "coverage": "Wave compositions and immunities are already recorded; the explicit Whelp active count and team-choice reasoning are new.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Act 5 challenge notes",
+        "MD Choice 1 — Rockfond Rifthound Whelps + Hydro / Cryo Slimes"
+      ]
+    },
+    {
+      "id": "A07",
+      "section": "Act-by-act additions",
+      "title": "Act 5: choose Ruin machines for focused damage",
+      "time": "15:48–16:17",
+      "proposal": "The Ruin choice keeps two enemies active and suits focused/cleave damage. Its current 5-clear/7-star quota demands more damage than the older version. Choose the Whelp/Slime option when the team has stronger wide-area coverage.",
+      "coverage": "All counts and quotas already exist; this comparative recommendation does not.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Act 5 challenge notes",
+        "MD Choice 2 — Ruin Guards + Ruin Graders"
+      ]
+    },
+    {
+      "id": "A08",
+      "section": "Act-by-act additions",
+      "title": "Act 5: qualify Nobushi targeting in the elite choice",
+      "time": "16:19–16:46",
+      "proposal": "The weaker Nobushi can be convenient targets, but focusing only them may mean hitting just one of the three active enemies and slow the clear. Keep the existing simple “3 active” presentation; do not add the previously waived wave breakdown.",
+      "coverage": "New tactical qualification; no new quotas or wave assumptions.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Act 5 challenge notes",
+        "MD Choice 3 — Kairagi + Nobushi · Elite Assault"
+      ]
+    },
+    {
+      "id": "A09",
+      "section": "Act-by-act additions",
+      "title": "Act 6: add the Galeforce interruption damage",
+      "time": "17:34–17:49",
+      "proposal": "Interrupting the Galeforce/orb absorption with Stellar Glimmer deals true damage equal to 15% of the Lion’s maximum HP, in addition to the already-described mechanic failure/damage window.",
+      "coverage": "The current MD and website describe the interruption but omit the narrated damage value.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Act 6 mechanics",
+        "MD Act 6 — Chimeric Winged Lion"
+      ]
+    },
+    {
+      "id": "A10",
+      "section": "Act-by-act additions",
+      "title": "Act 6: retain the numeric Ward counter tables",
+      "time": "16:57–17:13",
+      "proposal": "The graphic shows a 12U Electro Ward, reduced to 8U after the 4U Stellar interruption. Its counter-application rows read: Geo 24U, Anemo 24U, Hydro 30U, Pyro 12U, Cryo 12U, Dendro 12U; after reduction: Geo 16U, Anemo 16U, Hydro 20U, Pyro 8U, Cryo 8U, Dendro 8U. Treat these as transcribed graphic values, distinct from attack-hit counts. Cryo remains the practical main-cast counter.",
+      "coverage": "The 12U/4U interaction is already recorded. The counter-application tables are absent. Element columns were resolved from the graphic icon asset names and their saved horizontal positions, not video frames.",
+      "target": "MD + website",
+      "source": "Typed Ward tables + saved graphic icon filenames/positions",
+      "implementedAt": [
+        "website Act 6 mechanics",
+        "MD Act 6 — Chimeric Winged Lion"
+      ]
+    },
+    {
+      "id": "L04",
+      "section": "Act-by-act additions",
+      "title": "Lunar II: describe the route without inventing a full spawn list",
+      "time": "18:22–19:07",
+      "proposal": "Enemies appear sequentially around the arena clockwise. The opening Ruin Grader is to the north, followed by a Ruin Guard; approach the Grader immediately to discourage its charge away from the next target. Do not invent an exact full ten-enemy order.",
+      "coverage": "Approaching the Grader is already noted; north/clockwise route information is new.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Act 12 challenge notes",
+        "MD Lunar Act 2 — Ruin Machines"
+      ]
+    },
+    {
+      "id": "L05",
+      "section": "Act-by-act additions",
+      "title": "Lunar II: add range and energy observations",
+      "time": "18:32–18:44; 19:23–20:07",
+      "proposal": "Sandrone’s range can reduce running between spawns. Mizuki avoids the specific exploration-dash issue already noted for Vesna. Quickly defeating the Ruin machines produces substantial energy, so burst recovery can be more forgiving here.",
+      "coverage": "The Vesna dash warning already exists; these alternatives and the energy observation do not.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Act 12 challenge notes",
+        "MD Lunar Act 2 — Ruin Machines"
+      ]
+    },
+    {
+      "id": "A11",
+      "section": "Act-by-act additions",
+      "title": "Act 7: restore previously collected Husk numbers",
+      "time": "20:39–20:53",
+      "proposal": "The Standard Bearer’s shield-hit response creates a 6U Pyro Ward. Preserve the existing 15s decay and carry forward the Season 30 guide’s reset-on-another-qualifying-hit detail. That guide also records a 15%-of-current-HP cost and the Line Breaker’s healing over 10s. Healing can avoid triggering these shield-hit benefits. Keep the Rockbreaker Ax’s existing Physical/Geo exceptions rather than flattening its resistance to 60%.",
+      "coverage": "The narration/graphic supply 6U; the older guide already contains additional intrinsic mechanics missing from Season 31. This reuses same-variant mechanics, not another stage’s objectives.",
+      "target": "MD + website",
+      "source": "Captions + typed 6U table; canonical Season 30 MD, Lunar I Husk mechanics",
+      "implementedAt": [
+        "website Act 7 same-variant Husk mechanics and defensive advice",
+        "MD Act 7 same-variant Husk mechanics"
+      ]
+    },
+    {
+      "id": "A12",
+      "section": "Act-by-act additions",
+      "title": "Act 7: recommend Matrix when Freeze-breaking is available",
+      "time": "20:54–21:36; 22:56–22:59",
+      "proposal": "The Matrix choice is recommended when the team can Freeze its Hydro aura and then remove Frozen, such as suitable Stellar teams. A non-Stellar damage core without those reactions has a harder time removing its resistance state. Do not state that all Varka/Chasca/Lohen teams are incapable: the issue is the actual reaction access.",
+      "coverage": "The mechanic is already complete; the team-selection assessment is new.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Act 7 challenge notes",
+        "MD Choice 2 — Secret Source Matrix"
+      ]
+    },
+    {
+      "id": "A13",
+      "section": "Act-by-act additions",
+      "title": "Act 7: add the awkward Hilichurl replacement pattern",
+      "time": "21:38–22:50",
+      "proposal": "Keep the strong warning against the rare Hilichurl choice. Replacements tend to appear away from/opposite the player’s current position, making a circular chase inefficient. Dendro obstacles and Anemo displacement add to the difficulty. Strong grouping such as Venti remains the recommendation. Keep “tend to” rather than inventing a guaranteed spawn rule.",
+      "coverage": "Four active, counts/waves, ring damage, Venti and the Lawachurl leap warning already exist. The replacement observation and extra obstacles are new.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Act 7 challenge notes",
+        "MD Choice 3 — Thunderhelm Lawachurl + Hilichurls · Elite Assault"
+      ]
+    },
+    {
+      "id": "A14",
+      "section": "Act-by-act additions",
+      "title": "Act 8: name practical Electro options",
+      "time": "23:01–23:56",
+      "proposal": "Reserve frequent Electro hits, especially Electro Stellar-Conduct, for Wavebinder. Mitya is a strong example; Cyno plus Fischl is another way to keep Courage low. Prefer preventing Valiant when possible, and keep attacking with Electro if it does activate to shorten it. Preserve all existing numeric meter and duration values.",
+      "coverage": "The mechanics and numbers are already detailed; named roster/borrowing implications are missing.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Act 8 challenge notes",
+        "MD Act 8 — Wavebinder"
+      ]
+    },
+    {
+      "id": "A15",
+      "section": "Act-by-act additions",
+      "title": "Act 9: turn the known mechanics into selection advice",
+      "time": "24:02–25:02",
+      "proposal": "Focus the marked Bounties rather than clearing every add. Saving Durin and Nicole for the Leshy choice can exploit its very low rooted Pyro resistance. Against Landcruisers, Electro-Charged can interrupt attacks without inherently increasing damage taken; Flins is a usable remaining option. The Ruin-machine choice is also relatively straightforward and produces useful energy.",
+      "coverage": "Quotas, active counts, Leshy resistance/healing and its Stellar interruption already exist. These team choices and the Landcruiser interruption explanation are new.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website Act 9 challenge notes",
+        "website Act 9 challenge notes",
+        "website Act 9 challenge notes",
+        "MD Act 9 choice guidance"
+      ]
+    },
+    {
+      "id": "A16",
+      "section": "Act-by-act additions",
+      "title": "Act 10: delay abilities until the marked sentinel is ready",
+      "time": "25:25–25:51",
+      "proposal": "When the Array splits, identify the sentinel with the glowing rune ring and wait for its spawn/vulnerability before spending important abilities. Only that sentinel needs defeating to expose the main body. Preserve the existing 20s damage window.",
+      "coverage": "Marked sentinel and 20s are already recorded; the warning about wasting abilities during its spawn is new.",
+      "target": "MD + website",
+      "source": "Captions",
+      "implementedAt": [
+        "website PMA encounter notes, including same-variant Hard Act 8",
+        "MD Act 10 — Perpetual Mechanical Array"
+      ]
+    }
+  ],
+  "resolutions": [
+    {
+      "id": "R01",
+      "status": "Resolved by user",
+      "title": "Lion weakened resistance",
+      "text": "Keep the guide’s Electro/Anemo −20% and other damage types −60%. The typed video graphic’s −10% Electro/Anemo is a video correction for the user’s pinned comment. No guide/site change proposed."
+    },
+    {
+      "id": "R02",
+      "status": "Resolved by user",
+      "title": "Wavebinder resistance increase",
+      "text": "Keep the guide/graphic’s +90% increase: ordinary 10% → 100%, Electro −10% → 80%, Hydro 70% → 160%. The captioned “gains 80 resistance” is a video correction. Do not replace the existing correct numbers."
+    },
+    {
+      "id": "H01",
+      "status": "Hold exact extra counter values",
+      "title": "Husk Pyro Ward table",
+      "text": "The 6U Ward amount is supported by the narration and the older guide. The graphic’s additional counter row reads Geo 12U / Anemo 12U / Hydro 6U / Electro 12U / Cryo 12U. These counter amounts are not proposed for publication until checked; the gauge amount and existing mechanics can be reviewed separately under A11."
+    },
+    {
+      "id": "H02",
+      "status": "Hold exact threshold",
+      "title": "Array phase trigger",
+      "text": "The captions say approximately 35% to 30% HP. Keep qualitative phase wording; do not turn this into an exact trigger or introduce a new HP lock claim."
+    },
+    {
+      "id": "H03",
+      "status": "Optional observation to approve separately",
+      "title": "Mizuki while Frozen",
+      "text": "At 15:44–15:46 the captions say Mizuki can continue doing her damage while Frozen. This is not included in A06’s proposed text. Confirm the intended skill/state scope before making a general gameplay claim."
+    },
+    {
+      "id": "H04",
+      "status": "Caption ambiguity; omit name",
+      "title": "Additional carry name",
+      "text": "The extra carry at approximately 05:25 / 07:45 is transcribed as “Voracek” / “for SF”. It may be Varesa, but no name is added on that guess. The clearly identified examples remain sufficient."
+    },
+    {
+      "id": "H05",
+      "status": "Do not import tentative slip",
+      "title": "Eremite summon",
+      "text": "At 12:12–12:18 the captions say the Scorching Loremaster summons a bird, with “I think”. Keep the existing Pyro Scorpion and Stone Enchanter/Stone Drake entries. Do not overwrite them with a tentative narration slip."
+    }
+  ]
+}

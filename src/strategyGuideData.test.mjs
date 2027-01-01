@@ -36,4 +36,25 @@ test('the author draft validator rejects malformed sections, duplicate IDs, inva
   ]){const data=populatedFixture();mutate(data);assert.equal(isStrategyData(data),false);}
 });
 
-test('WIP publication leaves blessing and cache guidance empty while retaining Markdown-derived tips',()=>{assert.deepEqual(publishedStrategy.sections.blessings.entries,[]);assert.deepEqual(publishedStrategy.sections.caches.entries,[]);assert.ok(visibleStrategyEntries(publishedStrategy,'tips',30,'Favonius').length>0);assert.equal(visibleStrategyEntries(publishedStrategy,'tips',29,'Mountain King').length,0);});
+test('brief approved Season 31 blessing notes retain WIP and stay scoped to that season',()=>{
+ assert.match(publishedStrategy.sections.blessings.intro,/WIP/);
+ const entries=visibleStrategyEntries(publishedStrategy,'blessings',31);
+ assert.equal(entries.length,3);
+ assert.ok(entries.every(entry=>entry.season===31&&entry.tags.includes('WIP')));
+ assert.equal(visibleStrategyEntries(publishedStrategy,'blessings',30).length,0);
+ assert.equal(visibleStrategyEntries(publishedStrategy,'blessings',undefined).length,0);
+ assert.deepEqual(publishedStrategy.sections.caches.entries,[]);
+ assert.ok(visibleStrategyEntries(publishedStrategy,'tips',30,'Favonius').length>0);
+ assert.equal(visibleStrategyEntries(publishedStrategy,'tips',29,'Mountain King').length,0);
+});
+
+test('approved Season 31 cast advice and Yae goblet correction preserve trial equipment',()=>{
+ const yae=trialBuildFor(publishedStrategy,31,'Yae Miko');
+ assert.match(yae.note,/Trial weapon refinement: R1/);
+ assert.match(yae.note,/Electro DMG goblet/);
+ assert.match(yae.note,/lacks C1/);
+ assert.equal(yae.weapon,'The Widsith');
+ const borrow=visibleStrategyEntries(publishedStrategy,'tips',31,'Mitya');
+ assert.ok(borrow.some(entry=>entry.effect.includes('Wavebinder')));
+ assert.equal(visibleStrategyEntries(publishedStrategy,'tips',30,'Mitya').length,0);
+});

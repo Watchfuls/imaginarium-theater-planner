@@ -3,7 +3,44 @@
   "sections": {
     "blessings": {
       "intro": "WIP - reaction blessing guidance is coming soon.",
-      "entries": []
+      "entries": [
+        {
+          "id": "s31-b01",
+          "title": "Shared reaction blessing trees",
+          "rank": "Unranked",
+          "effect": "Stellar-Conduct and Superconduct share one blessing tree. Cryo Swirl and Stellar-Swirl share another. Electro Swirl has no corresponding special Stellar reaction.",
+          "notes": "",
+          "tags": [
+            "Season 31",
+            "WIP"
+          ],
+          "season": 31
+        },
+        {
+          "id": "s31-b02",
+          "title": "Choose the branch for your Season 31 teams",
+          "rank": "High priority",
+          "effect": "Generally favour Superconduct / Stellar-Conduct for this cast, with Cryo Swirl / Stellar-Swirl also valuable. Choose the branch matching the characters recruited and the teams you plan to use.",
+          "notes": "",
+          "tags": [
+            "Season 31",
+            "WIP"
+          ],
+          "season": 31
+        },
+        {
+          "id": "s31-b03",
+          "title": "When to choose Electro-Swirl blessings",
+          "rank": "Situational",
+          "effect": "Electro-Swirl blessings lean towards energy support, while the other branches offer damage benefits such as Crit or resistance reduction. Take the plunge-enabling or plunge-enhancing blessing when the team can meaningfully use plunges.",
+          "notes": "",
+          "tags": [
+            "Season 31",
+            "WIP"
+          ],
+          "season": 31
+        }
+      ]
     },
     "caches": {
       "intro": "WIP - Mystery Cache guidance is coming soon.",
@@ -177,6 +214,118 @@
             "Rewinds",
             "Planning"
           ]
+        },
+        {
+          "id": "s31-b04",
+          "title": "Check mixed Stellar reaction priorities",
+          "rank": "Unranked",
+          "effect": "For characters whose damage can switch between Stellar-Conduct and Stellar-Swirl, adding Electro can prioritise Conduct. That can reduce damage in a Swirl-focused team with few Conduct stacks; this interaction does not apply to every character.",
+          "notes": "",
+          "tags": [
+            "Stellar reactions",
+            "Team building"
+          ],
+          "season": 31
+        },
+        {
+          "id": "s31-t02",
+          "title": "Use Sandrone’s flexible beam coverage",
+          "rank": "Unranked",
+          "effect": "Sandrone enables Stellar reactions herself and needs an Electro teammate for that setup. Her beam can hit separated enemies, making her useful for non-boss stages. Save a use for later if you have few other Stellar carries.",
+          "notes": "",
+          "tags": [
+            "Opening characters"
+          ],
+          "season": 31
+        },
+        {
+          "id": "s31-t06",
+          "title": "Use Jahoda to free a contested support",
+          "rank": "Unranked",
+          "effect": "Treat trial Jahoda mainly as an Anemo healer. In a suitable Flins / Ineffa / Aino team, she can fill the fourth slot and leave Sucrose available elsewhere. Do not assume the constellation-dependent benefits of an owned version.",
+          "notes": "",
+          "tags": [
+            "Opening characters",
+            "Healing"
+          ],
+          "season": 31
+        },
+        {
+          "id": "s31-c01",
+          "title": "Allocate the Durin and Nicole core",
+          "rank": "Unranked",
+          "effect": "Nicole supplies team ATK buffs and Durin supplies resistance reduction. They form a strong, heavily contested core for non-Stellar carries such as Varka, Venti, Lohen and Chasca. Plan their uses before committing those carries.",
+          "notes": "",
+          "tags": [
+            "Cast planning"
+          ],
+          "season": 31
+        },
+        {
+          "id": "s31-c02",
+          "title": "Build Xilonen for the team",
+          "rank": "Unranked",
+          "effect": "Xilonen is a flexible resistance-reduction support when the team’s damage types and her activation conditions suit her; she does not shred Anemo resistance. Consider Scroll of the Hero of Cinder City or Instructor according to the team. Instructor’s team EM can help Stellar-Conduct, and her resistance reduction does not depend on artifact substats.",
+          "notes": "",
+          "tags": [
+            "Cast planning"
+          ],
+          "season": 31
+        },
+        {
+          "id": "s31-c03",
+          "title": "Keep Cryo buffers available",
+          "rank": "Unranked",
+          "effect": "Anastasya and Odette are valuable Cryo buffers in a cast with many Stellar carries but fewer strong Cryo supports. Consider allocating them as supports rather than spending all their uses as carries. Cryo Traveler can also support and enable Stellar-Swirl teams for carries such as Cyno, Mitya, Wriothesley, Vesna, Mizuki and Sandrone where the team’s reaction requirements fit.",
+          "notes": "",
+          "tags": [
+            "Cast planning"
+          ],
+          "season": 31
+        },
+        {
+          "id": "s31-c04",
+          "title": "Check Ororon’s compatible teammates",
+          "rank": "Unranked",
+          "effect": "Ororon has fewer convenient teams here because his contribution depends on Electro-Charged and/or compatible Natlan teammates. He is constrained rather than unusable; Flins and Chasca are relevant team options.",
+          "notes": "",
+          "tags": [
+            "Cast planning"
+          ],
+          "season": 31
+        },
+        {
+          "id": "s31-c05",
+          "title": "Skirk and Escoffier remain partially functional",
+          "rank": "Unranked",
+          "effect": "Limited Freeze access reduces Skirk and Escoffier’s usual value, but they are not nonfunctional. Escoffier can still contribute resistance reduction in suitable Cryo Stellar teams, while Skirk can still obtain stacks from reactions such as Superconduct. Aino’s uses remain contested between these teams and Flins.",
+          "notes": "",
+          "tags": [
+            "Cast planning"
+          ],
+          "season": 31
+        },
+        {
+          "id": "s31-c06",
+          "title": "Borrow for the roster and Wavebinder",
+          "rank": "Unranked",
+          "effect": "Consider borrowing Anastasya if you lack her flexible support/carry role. If Stellar carries are already covered, Mitya is a useful Electro Stellar-Conduct loan for Wavebinder, especially with early constellations. He enables the reaction himself. Choose according to your roster rather than treating one loan as mandatory.",
+          "notes": "",
+          "tags": [
+            "Cast planning"
+          ],
+          "season": 31
+        },
+        {
+          "id": "s31-l03",
+          "title": "Return to Lunar challenges with a stronger cast",
+          "rank": "Unranked",
+          "effect": "You can try an unlocked Lunar challenge, back out if needed and return with more blessings or a stronger cast. Both Lunar challenges must be finished before Act 10.",
+          "notes": "",
+          "tags": [
+            "Lunar Arcana"
+          ],
+          "season": 31
         }
       ]
     }
@@ -213,12 +362,12 @@
       "Yae Miko": {
         "weapon": "The Widsith",
         "artifactSet": "2-piece Thundering Fury + 2-piece Shimenawa's Reminiscence",
-        "note": "Trial weapon refinement: R1."
+        "note": "Trial weapon refinement: R1.\nThe trial Yae lacks C1’s additional Stellar support. Neither the Electro DMG bonus from 2-piece Thundering Fury nor her Electro DMG goblet improves her Stellar damage; an ATK goblet would better support that damage. She can still supply Electro for Sandrone."
       },
       "Beidou": {
         "weapon": "Royal Greatsword",
         "artifactSet": "4-piece Thundering Fury",
-        "note": "Trial weapon refinement: R1."
+        "note": "Trial weapon refinement: R1.\nTrial Beidou lacks C6’s Stellar-team benefit and has limited Energy Recharge. Other Electro teammates can help with energy; she can supply Electro for Sandrone. An owned, invested Beidou can offer more than this trial version."
       },
       "Sandrone": {
         "weapon": "Mailed Flower",
@@ -228,12 +377,12 @@
       "Charlotte": {
         "weapon": "Flowing Purity",
         "artifactSet": "4-piece Golden Troupe",
-        "note": "Trial weapon refinement: R1."
+        "note": "Trial weapon refinement: R1.\nCharlotte is a usable healer, but Golden Troupe poorly suits that role. She is a reasonable early use when stronger supports are needed later. Keep suitable sustain available for Corrosion and the Lunar challenges."
       },
       "Mizuki": {
         "weapon": "Wandering Evenstar",
         "artifactSet": "4-piece Viridescent Venerer",
-        "note": "Trial weapon refinement: R1."
+        "note": "Trial weapon refinement: R1.\nWandering Evenstar provides EM and team ATK support, useful to partners such as Odette or Cryo Traveler. Viridescent Venerer can improve teammates’ Cryo damage through resistance reduction. Mizuki is a comfortable on-field option but needs a teammate to enable the intended Stellar reaction."
       },
       "Jahoda": {
         "weapon": "Rainbow Serpent's Rain Bow",

@@ -9,6 +9,27 @@ import {expandActDetails} from './actDetailsStorage.ts';
 const data=expandActDetails(raw).seasons['31'];
 const encounter=(mode,act,id)=>data[mode][act].encounters.find(e=>e.enemyIds.includes(id));
 
+test('approved video mechanics retain correct resistances and exclude held narration claims',()=>{
+ const lion=data.Lunar[6].encounters[0];
+ assert.match(lion.resistances,/Electro and Anemo -20%/);
+ assert.match(lion.mechanics,/Galeforce absorption.*15% of its maximum HP/);
+ assert.match(lion.mechanics,/30U of Hydro gauge/);
+ const husks=data.Lunar[7].encounters.find(e=>e.name.includes('Xuanwen Beast'));
+ assert.match(husks.mechanics,/6U of Pyro gauge/);
+ assert.match(husks.mechanics,/resets their durability/);
+ assert.doesNotMatch(husks.mechanics,/6U of Hydro gauge|12U of Electro gauge/);
+ const whelps=encounter('Lunar',5,'20401');
+ assert.match(whelps.notes,/six Whelps/);
+ assert.doesNotMatch(whelps.requirements,/Active enemies: 6/);
+ assert.doesNotMatch(whelps.notes,/damage while Frozen/);
+ const pma=data.Lunar[10].encounters[0];
+ assert.match(pma.notes,/finish spawning and become vulnerable/);
+ assert.doesNotMatch(pma.mechanics+pma.notes,/35%|30% HP/);
+ const lunar=data.Lunar[11].encounters[0];
+ assert.match(lunar.mechanics,/Pyro Scorpion/);
+ assert.match(lunar.notes,/final two enemies simultaneously/);
+});
+
 test('Season 31 has the announced cast and all difficulty-specific acts',()=>{
   assert.equal(lineups.current.season,31);
   assert.deepEqual(lineups.current.elements,['Electro','Cryo','Anemo']);

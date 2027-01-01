@@ -2245,7 +2245,7 @@
               "enemies": "2 enemies total.\nWave 1: 2 x Chimeric Skorp.",
               "resistances": "Chimeric Skorp: Dendro 30%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.",
-              "notes": "",
+              "notes": "The two Skorps naturally gather on the player and are a comfortable early choice. Use easier early encounters to spend less useful characters while preserving later-stage tools.",
               "mechanics": "Chimeric Skorp: Stellar Glimmer interrupts the culmination of its claw or tail attack, causing that attack to fail and generating 3 Dendro particles. Once an attack has failed this way, the Skorp cannot perform that attack again. This interruption does not change the damage it takes.",
               "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters.",
               "keyRecommendations": [
@@ -2276,7 +2276,7 @@
         "2": {
           "level": 75,
           "requirements": "",
-          "notes": "",
+          "notes": "Tatankasaurus can be less comfortable for Electro-reliant teams, while Hunter-Seeker also has high base resistances. The early Mimesis choice need not be avoided automatically if the team has enough elemental hit frequency; Nightsoul-aligned hits still count as three against its Void Ward.",
           "encounters": [
             {
               "name": "Normal - Hydro Hilichurl Rogue + Secret Source Automaton: Hunter-Seeker",
@@ -2336,8 +2336,8 @@
               "enemies": "1 enemy total.\nWave 1: 1 x Jadeplume Terrorshroom.",
               "resistances": "Jadeplume Terrorshroom: Physical 25%; Pyro 25%; Hydro 25%; Electro 25%; Cryo 25%; Dendro 80%; Anemo 25%; Geo 25%.\nJadeplume Terrorshroom: While Exhausted: Physical, Pyro, Hydro, Electro, Cryo, Anemo and Geo 0%; Dendro 55%.",
               "requirements": "Clear: Defeat all opponents within 1m 45s.\nStar Challenge: Complete the main objective within 1m 10s.",
-              "notes": "",
-              "mechanics": "Jadeplume Terrorshroom: Electro hits and Catalyze reactions build Activation; Pyro reduces it. After its activated attack it becomes Exhausted for about 15s, creating a damage window. Pyro-triggered Burning can instead cause it to spawn Fungi.",
+              "notes": "For a tight star attempt, consider restarting if the activated attack is the long cross-arena charge, which can waste damage uptime.",
+              "mechanics": "Jadeplume Terrorshroom: Electro hits add 2% Activation; Quicken, Aggravate and Spread add 15%; Pyro hits remove 34%. At 100% it enters its Activated state. Its self-Dendro application can allow Catalyze without a Dendro teammate. After its activated attack it becomes Exhausted for about 15s, creating a damage window. Pyro-triggered Burning can instead cause it to spawn Fungi.",
               "stageEffects": ""
             }
           ]
@@ -2377,7 +2377,7 @@
               "enemies": "2 enemies total.\nWave 1: 2 x Chimeric Skorp.",
               "resistances": "Chimeric Skorp: Dendro 30%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.",
-              "notes": "",
+              "notes": "The two Skorps naturally gather on the player and are a comfortable early choice. Use easier early encounters to spend less useful characters while preserving later-stage tools.",
               "mechanics": "Chimeric Skorp: Stellar Glimmer interrupts the culmination of its claw or tail attack, causing that attack to fail and generating 3 Dendro particles. Once an attack has failed this way, the Skorp cannot perform that attack again. This interruption does not change the damage it takes.",
               "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters.",
               "keyRecommendations": [
@@ -2408,7 +2408,7 @@
         "2": {
           "level": 80,
           "requirements": "",
-          "notes": "",
+          "notes": "Tatankasaurus can be less comfortable for Electro-reliant teams, while Hunter-Seeker also has high base resistances. The early Mimesis choice need not be avoided automatically if the team has enough elemental hit frequency; Nightsoul-aligned hits still count as three against its Void Ward.",
           "encounters": [
             {
               "name": "Normal - Hydro Hilichurl Rogue + Secret Source Automaton: Hunter-Seeker",
@@ -2468,8 +2468,8 @@
               "enemies": "1 enemy total.\nWave 1: 1 x Jadeplume Terrorshroom.",
               "resistances": "Jadeplume Terrorshroom: Physical 25%; Pyro 25%; Hydro 25%; Electro 25%; Cryo 25%; Dendro 80%; Anemo 25%; Geo 25%.\nJadeplume Terrorshroom: While Exhausted: Physical, Pyro, Hydro, Electro, Cryo, Anemo and Geo 0%; Dendro 55%.",
               "requirements": "Clear: Defeat all opponents within 1m 45s.\nStar Challenge: Complete the main objective within 1m 10s.",
-              "notes": "",
-              "mechanics": "Jadeplume Terrorshroom: Electro hits and Catalyze reactions build Activation; Pyro reduces it. After its activated attack it becomes Exhausted for about 15s, creating a damage window. Pyro-triggered Burning can instead cause it to spawn Fungi.",
+              "notes": "For a tight star attempt, consider restarting if the activated attack is the long cross-arena charge, which can waste damage uptime.",
+              "mechanics": "Jadeplume Terrorshroom: Electro hits add 2% Activation; Quicken, Aggravate and Spread add 15%; Pyro hits remove 34%. At 100% it enters its Activated state. Its self-Dendro application can allow Catalyze without a Dendro teammate. After its activated attack it becomes Exhausted for about 15s, creating a damage window. Pyro-triggered Burning can instead cause it to spawn Fungi.",
               "stageEffects": ""
             }
           ]
@@ -2583,8 +2583,8 @@
               "enemies": "",
               "resistances": "",
               "requirements": "Clear: Protect the Ley Line Monolith until the 4m 10s countdown ends; each defeat removes 5s.\nStar Challenge: Keep the Monolith at 35% HP or above.\nActive enemies: 5.",
-              "notes": "",
-              "mechanics": "",
+              "notes": "Prefer Volkodlaks over the heavy, spread-out Landcruisers when choosing a controllable Monolith encounter. They are easier to group, and their attacks are less awkward to manage.",
+              "mechanics": "Volkodlaks: Stellar Glimmer disarms their attacks. Electro-Charged and Lunar-Charged can interrupt attacks; this is distinct from the Stellar disarm.",
               "stageEffects": ""
             },
             {
@@ -2623,7 +2623,7 @@
               "enemies": "Wave 1: 2 x Ruin Guard.\nWave 2: 2 x Ruin Grader.\nRepeat Waves 1-2.",
               "resistances": "Ruin Guard: Physical 70%.\nRuin Grader: Physical 70%.",
               "requirements": "Clear: Defeat at least 5 opponents within 2m.\nStar Challenge: Defeat 7 opponents.\nActive enemies: 2.",
-              "notes": "",
+              "notes": "With two enemies active, the Ruin choice suits focused or cleave damage. The 5-clear / 7-star quota requires more damage than the older version. Choose the Whelp / Slime encounter when the team has stronger wide-area coverage.",
               "mechanics": "",
               "stageEffects": ""
             },
@@ -2644,7 +2644,7 @@
               ],
               "resistances": "Rockfond Rifthound Whelp: Physical 20%; Pyro 20%; Hydro 20%; Electro 20%; Cryo 20%; Dendro 20%; Anemo 20%; Geo 20%.\nLarge Cryo Slime: Cryo Immune.\nLarge Hydro Slime: Hydro Immune.\nCryo Slime: Cryo Immune.\nHydro Slime: Hydro Immune.",
               "requirements": "Clear: Defeat at least 27 opponents within 2m.\nStar Challenge: Defeat 32 opponents.",
-              "notes": "",
+              "notes": "Both Whelp waves put all six Whelps on the field together. Bring broad AoE and avoid depending entirely on Cryo damage against the Cryo-immune slimes. Electro damage, Flins or an appropriate Mizuki / Vesna team can help. Slime auras provide reaction setup, but Cryo damage does not bypass Cryo immunity.",
               "mechanics": "Rockfond Rifthound Whelp: Corrosion drains the whole party after a hit; bring healing. Its Geo damage buildup can trigger an aggressive state.\nLarge Cryo Slime: Its Cryo Ward has 8U of Cryo gauge. Breaking it requires 4U of Pyro gauge, 8U of Electro gauge, 16U of Anemo gauge or 16U of Geo gauge. Blunt attacks also damage the Ward; 1,333 blunt Poise DMG breaks it.",
               "stageEffects": ""
             },
@@ -2660,7 +2660,7 @@
               "battleType": "Elite Assault",
               "resistances": "Kairagi: Fiery Might: Physical -20%.\nKairagi: Dancing Thunder: Physical -20%.\nNobushi: Hitsukeban: Physical -20%.\nNobushi: Kikouban: Physical -20%.",
               "requirements": "Clear: Defeat at least 12 opponents within 2m.\nStar Challenge: Defeat 15 opponents.\nActive enemies: 3.",
-              "notes": "",
+              "notes": "The weaker Nobushi can be convenient targets, but focusing only them may mean hitting just one of the three active enemies and slowing the clear.",
               "mechanics": "Kairagi: Fiery Might: When another Kairagi is defeated, the survivor can heal 50% of its maximum HP and become immune to Freeze and petrification. Defeat the pair close together in time.\nKairagi: Dancing Thunder: When another Kairagi is defeated, the survivor can heal 50% of its maximum HP and become immune to Freeze and petrification. Defeat the pair close together in time.",
               "stageEffects": "Desolation: A pursuing Dendro cluster damages characters or enemies it touches. It shrinks and loses damage while gaining speed."
             }
@@ -2689,7 +2689,7 @@
               "resistances": "Chimeric Winged Lion: Electro 50%; Anemo 50%.\nChimeric Winged Lion: At the beginning of combat: Electro and Anemo 250%, all other damage types 210%. During either damage window: Electro and Anemo -20%, all other damage types -60%.",
               "requirements": "Clear: Defeat all opponents within 1m 45s.\nStar Challenge: Complete the main objective within 1m 10s.",
               "notes": "",
-              "mechanics": "Chimeric Winged Lion: Thundercall creates a Ward with 12U of Electro gauge. Cryo is effective against it; Stellar Glimmer during the sword pulses interrupts the attack and removes 4U. Breaking the Ward creates an approximately 12s damage window. During Galeforce, use elemental attacks on the five Anemo orbs to prevent three being absorbed; Stellar Glimmer can interrupt absorption immediately. Failed absorption creates a 16s damage window.",
+              "mechanics": "Chimeric Winged Lion: Thundercall creates a Ward with 12U of Electro gauge. Cryo is effective against it; Stellar Glimmer during the sword pulses interrupts the attack and removes 4U. Breaking the Ward creates an approximately 12s damage window. During Galeforce, use elemental attacks on the five Anemo orbs to prevent three being absorbed; Stellar Glimmer can interrupt absorption immediately. Failed absorption creates a 16s damage window.\nChimeric Winged Lion: Interrupting Galeforce absorption with Stellar Glimmer deals true damage equal to 15% of its maximum HP, in addition to causing the mechanic to fail and opening its damage window.\nChimeric Winged Lion: Breaking the initial 12U Electro Ward requires 24U of Geo gauge, 24U of Anemo gauge, 30U of Hydro gauge, 12U of Pyro gauge, 12U of Cryo gauge or 12U of Dendro gauge. After the 4U Stellar interruption leaves an 8U Ward, the corresponding amounts are 16U of Geo gauge, 16U of Anemo gauge, 20U of Hydro gauge, 8U of Pyro gauge, 8U of Cryo gauge or 8U of Dendro gauge. These are elemental application amounts, not attack counts.",
               "stageEffects": ""
             }
           ]
@@ -2729,7 +2729,7 @@
               "enemies": "2 enemies total.\nWave 1: 2 x Chimeric Skorp.",
               "resistances": "Chimeric Skorp: Dendro 30%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.",
-              "notes": "",
+              "notes": "The two Skorps naturally gather on the player and are a comfortable early choice. Use easier early encounters to spend less useful characters while preserving later-stage tools.",
               "mechanics": "Chimeric Skorp: Stellar Glimmer interrupts the culmination of its claw or tail attack, causing that attack to fail and generating 3 Dendro particles. Once an attack has failed this way, the Skorp cannot perform that attack again. This interruption does not change the damage it takes.",
               "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters.",
               "keyRecommendations": [
@@ -2760,7 +2760,7 @@
         "2": {
           "level": 85,
           "requirements": "",
-          "notes": "",
+          "notes": "Tatankasaurus can be less comfortable for Electro-reliant teams, while Hunter-Seeker also has high base resistances. The early Mimesis choice need not be avoided automatically if the team has enough elemental hit frequency; Nightsoul-aligned hits still count as three against its Void Ward.",
           "encounters": [
             {
               "name": "Normal - Hydro Hilichurl Rogue + Secret Source Automaton: Hunter-Seeker",
@@ -2820,8 +2820,8 @@
               "enemies": "1 enemy total.\nWave 1: 1 x Jadeplume Terrorshroom.",
               "resistances": "Jadeplume Terrorshroom: Physical 25%; Pyro 25%; Hydro 25%; Electro 25%; Cryo 25%; Dendro 80%; Anemo 25%; Geo 25%.\nJadeplume Terrorshroom: While Exhausted: Physical, Pyro, Hydro, Electro, Cryo, Anemo and Geo 0%; Dendro 55%.",
               "requirements": "Clear: Defeat all opponents within 1m 45s.\nStar Challenge: Complete the main objective within 1m 10s.",
-              "notes": "",
-              "mechanics": "Jadeplume Terrorshroom: Electro hits and Catalyze reactions build Activation; Pyro reduces it. After its activated attack it becomes Exhausted for about 15s, creating a damage window. Pyro-triggered Burning can instead cause it to spawn Fungi.",
+              "notes": "For a tight star attempt, consider restarting if the activated attack is the long cross-arena charge, which can waste damage uptime.",
+              "mechanics": "Jadeplume Terrorshroom: Electro hits add 2% Activation; Quicken, Aggravate and Spread add 15%; Pyro hits remove 34%. At 100% it enters its Activated state. Its self-Dendro application can allow Catalyze without a Dendro teammate. After its activated attack it becomes Exhausted for about 15s, creating a damage window. Pyro-triggered Burning can instead cause it to spawn Fungi.",
               "stageEffects": ""
             }
           ]
@@ -2935,8 +2935,8 @@
               "enemies": "",
               "resistances": "",
               "requirements": "Clear: Protect the Ley Line Monolith until the 4m 10s countdown ends; each defeat removes 5s.\nStar Challenge: Keep the Monolith at 35% HP or above.\nActive enemies: 5.",
-              "notes": "",
-              "mechanics": "",
+              "notes": "Prefer Volkodlaks over the heavy, spread-out Landcruisers when choosing a controllable Monolith encounter. They are easier to group, and their attacks are less awkward to manage.",
+              "mechanics": "Volkodlaks: Stellar Glimmer disarms their attacks. Electro-Charged and Lunar-Charged can interrupt attacks; this is distinct from the Stellar disarm.",
               "stageEffects": ""
             },
             {
@@ -2975,7 +2975,7 @@
               "enemies": "Wave 1: 2 x Ruin Guard.\nWave 2: 2 x Ruin Grader.\nRepeat Waves 1-2.",
               "resistances": "Ruin Guard: Physical 70%.\nRuin Grader: Physical 70%.",
               "requirements": "Clear: Defeat at least 5 opponents within 2m.\nStar Challenge: Defeat 7 opponents.\nActive enemies: 2.",
-              "notes": "",
+              "notes": "With two enemies active, the Ruin choice suits focused or cleave damage. The 5-clear / 7-star quota requires more damage than the older version. Choose the Whelp / Slime encounter when the team has stronger wide-area coverage.",
               "mechanics": "",
               "stageEffects": ""
             },
@@ -2996,7 +2996,7 @@
               ],
               "resistances": "Rockfond Rifthound Whelp: Physical 20%; Pyro 20%; Hydro 20%; Electro 20%; Cryo 20%; Dendro 20%; Anemo 20%; Geo 20%.\nLarge Cryo Slime: Cryo Immune.\nLarge Hydro Slime: Hydro Immune.\nCryo Slime: Cryo Immune.\nHydro Slime: Hydro Immune.",
               "requirements": "Clear: Defeat at least 27 opponents within 2m.\nStar Challenge: Defeat 32 opponents.",
-              "notes": "",
+              "notes": "Both Whelp waves put all six Whelps on the field together. Bring broad AoE and avoid depending entirely on Cryo damage against the Cryo-immune slimes. Electro damage, Flins or an appropriate Mizuki / Vesna team can help. Slime auras provide reaction setup, but Cryo damage does not bypass Cryo immunity.",
               "mechanics": "Rockfond Rifthound Whelp: Corrosion drains the whole party after a hit; bring healing. Its Geo damage buildup can trigger an aggressive state.\nLarge Cryo Slime: Its Cryo Ward has 8U of Cryo gauge. Breaking it requires 4U of Pyro gauge, 8U of Electro gauge, 16U of Anemo gauge or 16U of Geo gauge. Blunt attacks also damage the Ward; 1,333 blunt Poise DMG breaks it.",
               "stageEffects": ""
             },
@@ -3012,7 +3012,7 @@
               "battleType": "Elite Assault",
               "resistances": "Kairagi: Fiery Might: Physical -20%.\nKairagi: Dancing Thunder: Physical -20%.\nNobushi: Hitsukeban: Physical -20%.\nNobushi: Kikouban: Physical -20%.",
               "requirements": "Clear: Defeat at least 12 opponents within 2m.\nStar Challenge: Defeat 15 opponents.\nActive enemies: 3.",
-              "notes": "",
+              "notes": "The weaker Nobushi can be convenient targets, but focusing only them may mean hitting just one of the three active enemies and slowing the clear.",
               "mechanics": "Kairagi: Fiery Might: When another Kairagi is defeated, the survivor can heal 50% of its maximum HP and become immune to Freeze and petrification. Defeat the pair close together in time.\nKairagi: Dancing Thunder: When another Kairagi is defeated, the survivor can heal 50% of its maximum HP and become immune to Freeze and petrification. Defeat the pair close together in time.",
               "stageEffects": "Desolation: A pursuing Dendro cluster damages characters or enemies it touches. It shrinks and loses damage while gaining speed."
             }
@@ -3041,7 +3041,7 @@
               "resistances": "Chimeric Winged Lion: Electro 50%; Anemo 50%.\nChimeric Winged Lion: At the beginning of combat: Electro and Anemo 250%, all other damage types 210%. During either damage window: Electro and Anemo -20%, all other damage types -60%.",
               "requirements": "Clear: Defeat all opponents within 1m 45s.\nStar Challenge: Complete the main objective within 1m 10s.",
               "notes": "",
-              "mechanics": "Chimeric Winged Lion: Thundercall creates a Ward with 12U of Electro gauge. Cryo is effective against it; Stellar Glimmer during the sword pulses interrupts the attack and removes 4U. Breaking the Ward creates an approximately 12s damage window. During Galeforce, use elemental attacks on the five Anemo orbs to prevent three being absorbed; Stellar Glimmer can interrupt absorption immediately. Failed absorption creates a 16s damage window.",
+              "mechanics": "Chimeric Winged Lion: Thundercall creates a Ward with 12U of Electro gauge. Cryo is effective against it; Stellar Glimmer during the sword pulses interrupts the attack and removes 4U. Breaking the Ward creates an approximately 12s damage window. During Galeforce, use elemental attacks on the five Anemo orbs to prevent three being absorbed; Stellar Glimmer can interrupt absorption immediately. Failed absorption creates a 16s damage window.\nChimeric Winged Lion: Interrupting Galeforce absorption with Stellar Glimmer deals true damage equal to 15% of its maximum HP, in addition to causing the mechanic to fail and opening its damage window.\nChimeric Winged Lion: Breaking the initial 12U Electro Ward requires 24U of Geo gauge, 24U of Anemo gauge, 30U of Hydro gauge, 12U of Pyro gauge, 12U of Cryo gauge or 12U of Dendro gauge. After the 4U Stellar interruption leaves an 8U Ward, the corresponding amounts are 16U of Geo gauge, 16U of Anemo gauge, 20U of Hydro gauge, 8U of Pyro gauge, 8U of Cryo gauge or 8U of Dendro gauge. These are elemental application amounts, not attack counts.",
               "stageEffects": ""
             }
           ]
@@ -3059,7 +3059,7 @@
               "enemies": "2 enemies total.\nWave 1: 1 x Precursor's Secret Source Matrix of Overseer Network.\nWave 2: 1 x Precursor's Secret Source Matrix of Overseer Network.",
               "resistances": "Precursor's Secret Source Matrix of Overseer Network: During normal Convergence Field: all damage types 75%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.",
-              "notes": "",
+              "notes": "The Matrix choice is recommended when the team can Freeze its Hydro aura and then remove Frozen, as suitable Stellar teams can. A damage core without those reactions has a harder time removing its resistance state; check the actual reaction access rather than ruling out an entire carry archetype.",
               "mechanics": "Precursor's Secret Source Matrix of Overseer Network: During Convergence Field it gains a persistent Hydro aura. Freeze it, then remove Frozen with Shatter, Superconduct, Swirl, Melt or Crystallize to interrupt the field.",
               "stageEffects": "Survival Pressure: After a delay, all party members continuously lose small amounts of HP."
             },
@@ -3076,7 +3076,7 @@
               "battleType": "Elite Assault",
               "resistances": "Thunderhelm Lawachurl: Physical 50%; Electro 70%.\nDendro Samachurl: Dendro 50%.\nAnemo Samachurl: Anemo 50%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.\nActive enemies: 4.",
-              "notes": "Rare and very difficult. Grouping is highly recommended: the ranged enemies are spread out and do not move; Venti is particularly useful. Approach the Lawachurl as it spawns to avoid drawing its opening leap into the damaging ring.",
+              "notes": "Rare and very difficult. Grouping is highly recommended: the ranged enemies are spread out and do not move; Venti is particularly useful. Approach the Lawachurl as it spawns to avoid drawing its opening leap into the damaging ring.\nReplacements tend to appear away from or opposite the player’s current position, making a circular chase inefficient. Dendro obstacles and Anemo displacement add to the difficulty. Avoid this choice without strong grouping such as Venti.",
               "mechanics": "",
               "stageEffects": "Survival Pressure: After a delay, all party members continuously lose small amounts of HP.\nCrackling Cage: A ring around the arena slowly closes inward and steadily damages the active character while they stand inside it. Enemies do not spawn inside the ring; the Lawachurl may enter it with an opening leap toward a distant character.",
               "keyRecommendations": [
@@ -3104,9 +3104,14 @@
               "battleType": "Elite Assault",
               "resistances": "Black Serpent Knight: Rockbreaker Ax: Physical 30%; Geo 50%.\nBlack Serpent Knight: Rockbreaker Ax: During Rampage: Geo 100%, Physical 80%, other damage types 60%.\nShadowy Husk: Standard Bearer: Physical 30%; Pyro 30%.\nShadowy Husk: Line Breaker: Physical 30%; Hydro 30%.\nShadowy Husk: Defender: Physical 30%; Cryo 30%.\nXuanwen Beast: Hydro 50%; Anemo 50%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.",
-              "notes": "Common Elite Assault choice.",
-              "mechanics": "Black Serpent Knight: Rockbreaker Ax: A hit fully absorbed by a character Shield can trigger an 11s Rampage. Its directional Ward protects nearby Husks from frontal damage; attacks from behind bypass it.\nShadowy Husk: Standard Bearer: A hit fully absorbed by a character Shield can give nearby Husks Pyro Wards that decay over 15s.\nShadowy Husk: Line Breaker: A hit fully absorbed by a character Shield can trigger healing for it and nearby Husks.\nShadowy Husk: Defender: A hit fully absorbed by a character Shield can reinforce its frontal Ward and empower its attacks.\nXuanwen Beast: Freeze it, then remove Frozen using Superconduct, Swirl, Shatter, Melt or Crystallize to Paralyze it.",
-              "stageEffects": "Survival Pressure: After a delay, all party members continuously lose small amounts of HP.\nEnemy Stunt Double: Affected enemies periodically equalize their HP percentages to the highest affected enemy."
+              "notes": "Common Elite Assault choice.\nHealing is the more straightforward defensive option here: it avoids triggering the Husks’ shield-hit benefits.",
+              "mechanics": "Black Serpent Knight: Rockbreaker Ax: A hit fully absorbed by a character Shield can trigger an 11s Rampage. Its directional Ward protects nearby Husks from frontal damage; attacks from behind bypass it.\nShadowy Husk: Standard Bearer: A hit fully absorbed by a character Shield can make it sacrifice 15% of its current HP to give nearby Husks Wards with 6U of Pyro gauge. The Wards decay over 15s; another qualifying shield hit resets their durability.\nShadowy Husk: Line Breaker: A hit fully absorbed by a character Shield can make it sacrifice HP to heal itself and nearby Husks over 10s.\nShadowy Husk: Defender: A hit fully absorbed by a character Shield can reinforce its frontal Ward and empower its attacks.\nXuanwen Beast: Freeze it, then remove Frozen using Superconduct, Swirl, Shatter, Melt or Crystallize to Paralyze it.",
+              "stageEffects": "Survival Pressure: After a delay, all party members continuously lose small amounts of HP.\nEnemy Stunt Double: Affected enemies periodically equalize their HP percentages to the highest affected enemy.",
+              "keyRecommendations": [
+                {
+                  "label": "Healing"
+                }
+              ]
             }
           ]
         },
@@ -3123,7 +3128,7 @@
               "enemies": "1 enemy total.\nWave 1: 1 x Perpetual Mechanical Array.",
               "resistances": "Perpetual Mechanical Array: Physical 70%.\nPerpetual Mechanical Array: During the damage window: Physical 20%, all elemental damage -40%.",
               "requirements": "Clear: Defeat all opponents within 2m.\nStar Challenge: Complete the main objective within 1m 25s.",
-              "notes": "",
+              "notes": "Identify the sentinel with the glowing rune ring and wait for it to finish spawning and become vulnerable before spending important abilities. Only that sentinel needs defeating to expose the main body.",
               "mechanics": "Perpetual Mechanical Array: When it splits, defeat the sentinel marked by a golden ring to end the invulnerable phase. The main body then becomes Paralyzed for a 20s damage window.",
               "stageEffects": ""
             }
@@ -3168,7 +3173,7 @@
               ],
               "resistances": "Wavebinder: Hydro 70%; Electro -10%.\nWavebinder: During Valiant: Hydro 160%; Electro 80%; Physical, Pyro, Cryo, Dendro, Anemo and Geo 100%.",
               "requirements": "Clear: Defeat all opponents within 1m 50s.\nStar Challenge: Complete the main objective within 1m 15s.",
-              "notes": "",
+              "notes": "Reserve frequent Electro hits, especially Electro Stellar-Conduct, for Wavebinder. Mitya is a strong option; Cyno with Fischl is another way to keep Courage low. Prefer preventing Valiant when possible, and keep attacking with Electro if it activates to shorten the state.",
               "mechanics": "Wavebinder: Electro damage without elemental application removes 0.67% Courage per hit. Electro application removes 1.67% Courage per 1U of application. Electro Stellar-Conduct damage removes 8.33% Courage per hit.\nWavebinder: During Valiant, those interactions shorten the state by approximately 0.53s per non-applying hit, 1.33s per 1U of Electro application, or 6.67s per Electro Stellar-Conduct hit. Without these reductions, Valiant lasts up to 1m 20s.\nWavebinder: Stellar Glimmer can interrupt drinking.\nWavebinder: It first drinks after 1s, then uses a 16s drinking cooldown. Large drinks fill 96% Courage, or 72% when affected by Stellar reactions; alternating small drinks fill 49% / 42%.\nWavebinder: Electro hits also build Stagger: 0.8 points without application, 2 points with application, or 10 points for Electro Stellar-Conduct. At 90 points it is Interrupted and its drinking cooldown resets; only 45 points are needed during Valiant.",
               "stageEffects": ""
             }
@@ -3194,7 +3199,7 @@
               ],
               "resistances": "",
               "requirements": "Clear: Defeat 2 Bounties within 1m 40s.\nStar Challenge: Complete the main objective within 1m 5s.\nActive enemies: 3.",
-              "notes": "",
+              "notes": "Focus the marked Bounties rather than clearing every add. Electro-Charged can interrupt Landcruiser attacks without inherently increasing the damage they take; Flins is a usable remaining option.",
               "mechanics": "",
               "stageEffects": ""
             },
@@ -3210,7 +3215,7 @@
               ],
               "resistances": "Rugged Elder Leshy: Pyro -20%; Dendro 30%; Geo 30%.\nRugged Elder Leshy: While rooted: Pyro -220%.\nJuvenile Tree Segment: Pyro -20%; Dendro 20%; Geo 20%.",
               "requirements": "Clear: Defeat 2 Bounties within 1m 50s.\nStar Challenge: Complete the main objective within 1m 15s.\nActive enemies: 4.",
-              "notes": "",
+              "notes": "Focus the marked Bounties rather than clearing every add. Saving Durin and Nicole for this choice can exploit the Leshy’s rooted Pyro weakness.",
               "mechanics": "Rugged Elder Leshy: While rooted, it forms a Ward and attempts to restore approximately 33% of its maximum HP. Stellar Glimmer interrupts this healing without requiring the Ward to be destroyed.",
               "stageEffects": ""
             },
@@ -3232,7 +3237,7 @@
               ],
               "resistances": "Ruin Grader: Physical 70%.\nRuin Guard: Physical 70%.\nRuin Scout: Physical 50%.\nRuin Destroyer: Physical 30%.\nRuin Defender: Physical 50%.\nRuin Cruiser: Physical 30%.",
               "requirements": "Clear: Defeat 3 Bounties within 1m 40s.\nStar Challenge: Complete the main objective within 1m 5s.\nActive enemies: 4.",
-              "notes": "",
+              "notes": "The Ruin-machine choice is relatively straightforward to target and produces useful energy. Focus the marked Bounties rather than every add.",
               "mechanics": "",
               "stageEffects": "Thrilling Duel: The active character deals 40% more damage inside an elite's Duel Zone and takes damage every 2s outside it."
             }
@@ -3251,7 +3256,7 @@
               "enemies": "1 enemy total.\nWave 1: 1 x Perpetual Mechanical Array.",
               "resistances": "Perpetual Mechanical Array: Physical 70%.\nPerpetual Mechanical Array: During the damage window: Physical 20%, all elemental damage -40%.",
               "requirements": "Clear: Defeat all opponents within 2m.\nStar Challenge: Complete the main objective within 1m 20s.",
-              "notes": "",
+              "notes": "Identify the sentinel with the glowing rune ring and wait for it to finish spawning and become vulnerable before spending important abilities. Only that sentinel needs defeating to expose the main body.",
               "mechanics": "Perpetual Mechanical Array: When it splits, defeat the sentinel marked by a golden ring to end the invulnerable phase. The main body then becomes Paralyzed for a 20s damage window.",
               "stageEffects": ""
             }
@@ -3305,7 +3310,7 @@
               "enemies": "",
               "resistances": "Eremite Stone Enchanter: Physical -20%.\nEremite Stone Enchanter: Enhanced: Physical 30%, elemental damage types 60%. After summon defeat: Geo -50%.\nEremite Desert Clearwater: Physical -20%.\nEremite Scorching Loremaster: Physical -20%.\nEremite Scorching Loremaster: Enhanced: Physical 30%, elemental damage types 60%. After summon defeat: Pyro -50%.\nEremite Daythunder: Physical -20%.",
               "requirements": "Clear: Keep at least one character alive until the 6m countdown ends; each defeat removes 15-18s depending on the enemy.\nStar Challenge: Defeat 18 opponents.\nActive enemies: 2.",
-              "notes": "",
+              "notes": "If one defeat would end the countdown before the star quota is reached, try to finish the final two enemies simultaneously so both defeats can count before the challenge ends.\nOnly the active character needs protection from this stage’s Electro Discharge, so a suitable single-character healer or shielder can cover that hazard. Sandrone’s beam suits the two active enemies; Flins with Jahoda is another option within a functional team.",
               "mechanics": "Eremite Stone Enchanter: Defeating its summoned Stone Drake ends the enhanced state, damages the summoner and Paralyzes it for 10s.\nEremite Scorching Loremaster: Defeating its summoned Pyro Scorpion ends the enhanced state, damages the summoner and Paralyzes it for 10s.\nDefeating summoned creatures does not count toward the defeat target or reduce the countdown.",
               "stageEffects": "Electro Discharge: Electro Bursts periodically damage only the active character."
             }
@@ -3327,7 +3332,7 @@
               "enemies": "",
               "resistances": "Ruin Grader: Physical 70%.\nRuin Guard: Physical 70%.\nRuin Drake: Skywatch: Physical 50%.\nRuin Drake: Skywatch: Elemental absorption adds 40% RES to the absorbed element until it is Paralyzed.\nRuin Drake: Earthguard: Physical 50%.\nRuin Drake: Earthguard: Elemental absorption adds 40% RES to the absorbed element until it is Paralyzed.",
               "requirements": "Clear: Keep at least one character alive until the 6m countdown ends; each defeat removes 30s.\nStar Challenge: Defeat 10 opponents.\nActive enemies: 1.",
-              "notes": "Run toward the Ruin Grader. With Vesna, avoid dashing between enemies: her exploration dash can cancel her combat Skill.",
+              "notes": "Run toward the Ruin Grader. With Vesna, avoid dashing between enemies: her exploration dash can cancel her combat Skill.\nEnemies appear sequentially around the arena clockwise. The opening Ruin Grader is to the north, followed by a Ruin Guard. Approach the Grader immediately to discourage its charge away from the next target.\nSandrone’s range can reduce running between spawns. Mizuki avoids Vesna’s specific exploration-dash cancellation issue. Quickly defeating the Ruin machines produces substantial energy, so burst recovery can be more forgiving here.",
               "mechanics": "Ruin Drake: Skywatch: Hit the exposed head or chest weak point during the corresponding attack, or both wing weak points, to knock it down and Paralyze it.\nRuin Drake: Earthguard: Hit its exposed head during its charge-up attack to Paralyze it.",
               "stageEffects": "Cryo Discharge: Cryo Bursts periodically damage the active character."
             }

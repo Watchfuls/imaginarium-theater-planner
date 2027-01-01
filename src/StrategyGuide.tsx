@@ -5,10 +5,10 @@ import './strategyGuide.css';
 const titles:Record<GuideCategory,string>={blessings:'Reaction Blessings',caches:'Mystery Caches',tips:'General Tips'};
 
 const tipSections=[
-  {title:'Character and team management',ids:['plan-your-teams','save-tools-s30','balance-your-cast','alternate-team-members','reaction-dependent-characters','borrow-support','monolith-utility-s30']},
-  {title:'Blessings and buffs',ids:['team-dependent-blessings','buff-effects']},
-  {title:'Lunar Arcana and rewinds',ids:['arcana-timing','rewind-checkpoints']},
-  {title:'Character builds and equipment',ids:['build-for-role','equipment-priority','support-artifact-sets','energy-favonius']},
+  {title:'Character and team management',ids:['plan-your-teams','save-tools-s30','balance-your-cast','alternate-team-members','reaction-dependent-characters','borrow-support','monolith-utility-s30','s31-t02','s31-t06','s31-c01','s31-c03','s31-c04','s31-c05','s31-c06']},
+  {title:'Blessings and buffs',ids:['team-dependent-blessings','buff-effects','s31-b04']},
+  {title:'Lunar Arcana and rewinds',ids:['arcana-timing','rewind-checkpoints','s31-l03']},
+  {title:'Character builds and equipment',ids:['build-for-role','equipment-priority','support-artifact-sets','energy-favonius','s31-c02']},
 ];
 
 function TipsList({entries}:{entries:StrategyEntry[]}){
