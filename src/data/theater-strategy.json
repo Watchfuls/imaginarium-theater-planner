@@ -208,6 +208,32 @@
         "artifactSet": "4-piece Silken Moon's Serenade",
         "note": "The four-star trials are C0. Illuga does not apply Geo from off-field until C2, so Silken Moon's Serenade will have limited uptime on this trial build."
       }
+    },
+    "31": {
+      "Yae Miko": {
+        "weapon": "The Widsith",
+        "artifactSet": "2-piece Thundering Fury + 2-piece Shimenawa's Reminiscence"
+      },
+      "Beidou": {
+        "weapon": "Royal Greatsword",
+        "artifactSet": "Thundering Fury"
+      },
+      "Sandrone": {
+        "weapon": "Mailed Flower",
+        "artifactSet": "Disenchantment"
+      },
+      "Charlotte": {
+        "weapon": "Flowing Purity",
+        "artifactSet": "Golden Troupe"
+      },
+      "Mizuki": {
+        "weapon": "Wandering Evenstar",
+        "artifactSet": "Viridescent Venerer"
+      },
+      "Jahoda": {
+        "weapon": "Rainbow Serpent's Rain Bow",
+        "artifactSet": "Viridescent Venerer"
+      }
     }
   }
 }
