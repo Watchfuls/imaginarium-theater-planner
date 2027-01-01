@@ -31,7 +31,7 @@ import {OpeningTrialBuilds} from './OpeningTrialBuilds';
 import {publishedStrategy,isStrategyData,type StrategyData} from './strategyGuideData';
 import {DifficultySelect} from './DifficultySelect';
 import React, {useEffect,useLayoutEffect,useRef,useState} from 'react';
-import {CHARACTERS,ELEMENTS,sortCharacters,type Character,type CharacterSortOrder,type Element} from './characters';
+import {CHARACTERS,ELEMENTS,sortCharacters,characterMatchesSearch,type Character,type CharacterSortOrder,type Element} from './characters';
 import {ROSTER_SORT_OPTIONS,rosterSortOrder,sortRoster} from './rosterSort';
 import {countEligibleCharacters} from './eligibility';
 import {canBorrowCharacter} from './borrowing';
@@ -414,7 +414,7 @@ const toggleElement=(element:Element)=>updateCustomSetup(current=>{
   return {...current,elements,opening:current.opening.filter(name=>openingNames.has(name)),guests:current.guests.filter(name=>guestNames.has(name))};
 });
 const filtered=sortRoster(CHARACTERS.filter(c=>
-  c.name.toLowerCase().includes(search.toLowerCase())
+  characterMatchesSearch(c.name,search)
   &&(ownedElements.length===0||ownedElements.includes(c.element))
   &&(ownedRarities.length===0||ownedRarities.includes(c.rarity))
   &&(!ownedOnly||ownership[c.name]?.owned)
@@ -426,7 +426,7 @@ const unallocatedCharacters=sortCharacters(chosenCharacters.filter(character=>
   Object.values(activePlanActs).filter(names=>names.includes(character.name)).length<2
 ),plannerCharacterOrder,[],plannerCharacterLevel);
 const filteredPlannerCharacters=sortCharacters(plannerCharacters.filter(character=>
-  character.name.toLocaleLowerCase().includes(chosenSearch.toLocaleLowerCase())
+  characterMatchesSearch(character.name,chosenSearch)
   &&(chosenElements.length===0||chosenElements.includes(character.element))
   &&(chosenRarities.length===0||chosenRarities.includes(character.rarity))
   &&(!chosenSelectedOnly||chosen.includes(character.name))

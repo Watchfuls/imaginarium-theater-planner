@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { CHARACTERS, sortCharacters, plannerCharacterName } from './characters.ts';
+import { CHARACTERS, sortCharacters, plannerCharacterName, characterMatchesSearch } from './characters.ts';
 
 test('recommendation names resolve to the ownership roster without using level', () => {
   const ownership = {Kokomi:{owned:true,level:10},Barbara:{owned:false,level:90}};
@@ -61,4 +61,22 @@ test('Cryo Traveler uses the version 7.0 release date', () => {
   const characters = CHARACTERS.filter(character => ['Cryo Traveler', 'Eula'].includes(character.name));
   assert.equal(CHARACTERS.find(character => character.name === 'Cryo Traveler').releaseDate, '2026-08-12');
   assert.deepEqual(sortCharacters(characters, 'game').map(character => character.name), ['Cryo Traveler', 'Eula']);
+});
+
+
+test('Version 7.3 characters are eligible roster entries and Tsaritsa resolves to Anastasya',()=>{
+  for(const [name,element]of [['Danica','Electro'],['Anastasya','Cryo']]){
+    const character=CHARACTERS.find(c=>c.name===name);
+    assert.ok(character,name);
+    assert.equal(character.element,element);
+    assert.equal(character.rarity,5);
+    assert.equal(character.releaseDate,'2026-12-16');
+    assert.equal(CHARACTERS.filter(c=>c.name===name).length,1);
+  }
+  assert.equal(plannerCharacterName('Tsaritsa'),'Anastasya');
+  assert.equal(plannerCharacterName('The Tsaritsa'),'Anastasya');
+  assert.ok(characterMatchesSearch('Anastasya','TSARITSA'));
+  assert.ok(characterMatchesSearch('Anastasya','anast'));
+  assert.ok(characterMatchesSearch('Danica','dan'));
+  assert.equal(characterMatchesSearch('Danica','tsaritsa'),false);
 });

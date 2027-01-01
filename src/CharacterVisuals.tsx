@@ -22,10 +22,14 @@ const CHARACTER_ICON_FILES: Record<string,string> = {
   'Hydro Traveler':'HydroTraveler_Icon.png',
   'Pyro Traveler':'PyroTraveler_Icon.png'
 };
+const characterPortraitUrls:Record<string,string>={
+  Danica:'https://static.wikia.nocookie.net/gensin-impact/images/2/2d/Danica_Icon.png/revision/latest?cb=20260923060858',
+  Anastasya:'https://static.wikia.nocookie.net/gensin-impact/images/a/ac/Anastasya_Icon.png/revision/latest?cb=20260923062337',
+};
 export function CharacterIcon({name}:{name:string}){
   const [failed,setFailed]=useState(false);
   const file=CHARACTER_ICON_FILES[name]??`${name.replace(/\s+/g,'_')}_Icon.webp`;
-  return <span className="character-icon">{failed?<span className="icon-fallback">{name.charAt(0)}</span>:<img loading="lazy" alt={name} src={`${import.meta.env.BASE_URL}icons/characters/${file}`} onError={()=>setFailed(true)}/>}</span>;
+  return <span className="character-icon">{failed?<span className="icon-fallback">{name.charAt(0)}</span>:<img loading="lazy" alt={name} src={characterPortraitUrls[name]??`${import.meta.env.BASE_URL}icons/characters/${file}`} onError={()=>setFailed(true)}/>}</span>;
 }
 export function ElementBadge({element}:{element:Element}){
   return <span className={`element ${element}`} title={element}><span className="element-name">{element}</span><img className="element-icon" src={`${import.meta.env.BASE_URL}icons/elements/${element}_Icon.png`} alt="" aria-hidden="true"/></span>;
