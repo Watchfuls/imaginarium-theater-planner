@@ -212,27 +212,33 @@
     "31": {
       "Yae Miko": {
         "weapon": "The Widsith",
-        "artifactSet": "2-piece Thundering Fury + 2-piece Shimenawa's Reminiscence"
+        "artifactSet": "2-piece Thundering Fury + 2-piece Shimenawa's Reminiscence",
+        "note": "Trial weapon refinement: R1."
       },
       "Beidou": {
         "weapon": "Royal Greatsword",
-        "artifactSet": "Thundering Fury"
+        "artifactSet": "4-piece Thundering Fury",
+        "note": "Trial weapon refinement: R1."
       },
       "Sandrone": {
         "weapon": "Mailed Flower",
-        "artifactSet": "Disenchantment in Deep Shadow"
+        "artifactSet": "4-piece Disenchantment in Deep Shadow",
+        "note": "Trial weapon refinement: R1."
       },
       "Charlotte": {
         "weapon": "Flowing Purity",
-        "artifactSet": "Golden Troupe"
+        "artifactSet": "4-piece Golden Troupe",
+        "note": "Trial weapon refinement: R1."
       },
       "Mizuki": {
         "weapon": "Wandering Evenstar",
-        "artifactSet": "Viridescent Venerer"
+        "artifactSet": "4-piece Viridescent Venerer",
+        "note": "Trial weapon refinement: R1."
       },
       "Jahoda": {
         "weapon": "Rainbow Serpent's Rain Bow",
-        "artifactSet": "Viridescent Venerer"
+        "artifactSet": "4-piece Viridescent Venerer",
+        "note": "Trial weapon refinement: R1."
       }
     }
   }

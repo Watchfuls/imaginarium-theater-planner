@@ -2318,7 +2318,7 @@
               "resistances": "Blazing Axe Mitachurl: Physical 30%.\nTepetlisaurus: Geo 50%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 15s.",
               "notes": "",
-              "mechanics": "Tenebrous Mimesis - Crackling Axe Mitachurl: Void Ward takes 70 elemental hits to break, with Nightsoul-aligned hits counting as three. Later Wards require 35 then 14. Ward-break paralysis duration is unconfirmed.\nTenebrous Mimesis: Tepetlisaurus: Void Ward takes 40 elemental hits to break, with Nightsoul-aligned hits counting as three. Later Wards require 20 then 8. Ward-break paralysis duration is unconfirmed.",
+              "mechanics": "Tenebrous Mimesis - Crackling Axe Mitachurl: Void Ward takes 70 elemental hits to break, with Nightsoul-aligned hits counting as three. Later Wards require 35 then 14. Breaking the Ward Paralyzes it.\nTenebrous Mimesis: Tepetlisaurus: Void Ward takes 40 elemental hits to break, with Nightsoul-aligned hits counting as three. Later Wards require 20 then 8. Breaking the Ward Paralyzes it.",
               "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters.\nTough Fight Scene: Each attendant grants the elite 10% ATK and 10% Physical and elemental RES, and heals it for 5% HP every 10s. Defeat attendants to remove these benefits."
             }
           ]
@@ -2450,7 +2450,7 @@
               "resistances": "Blazing Axe Mitachurl: Physical 30%.\nTepetlisaurus: Geo 50%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 15s.",
               "notes": "",
-              "mechanics": "Tenebrous Mimesis - Crackling Axe Mitachurl: Void Ward takes 70 elemental hits to break, with Nightsoul-aligned hits counting as three. Later Wards require 35 then 14. Ward-break paralysis duration is unconfirmed.\nTenebrous Mimesis: Tepetlisaurus: Void Ward takes 40 elemental hits to break, with Nightsoul-aligned hits counting as three. Later Wards require 20 then 8. Ward-break paralysis duration is unconfirmed.",
+              "mechanics": "Tenebrous Mimesis - Crackling Axe Mitachurl: Void Ward takes 70 elemental hits to break, with Nightsoul-aligned hits counting as three. Later Wards require 35 then 14. Breaking the Ward Paralyzes it.\nTenebrous Mimesis: Tepetlisaurus: Void Ward takes 40 elemental hits to break, with Nightsoul-aligned hits counting as three. Later Wards require 20 then 8. Breaking the Ward Paralyzes it.",
               "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters.\nTough Fight Scene: Each attendant grants the elite 10% ATK and 10% Physical and elemental RES, and heals it for 5% HP every 10s. Defeat attendants to remove these benefits."
             }
           ]
@@ -2802,7 +2802,7 @@
               "resistances": "Blazing Axe Mitachurl: Physical 30%.\nTepetlisaurus: Geo 50%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 15s.",
               "notes": "",
-              "mechanics": "Tenebrous Mimesis - Crackling Axe Mitachurl: Void Ward takes 70 elemental hits to break, with Nightsoul-aligned hits counting as three. Later Wards require 35 then 14. Ward-break paralysis duration is unconfirmed.\nTenebrous Mimesis: Tepetlisaurus: Void Ward takes 40 elemental hits to break, with Nightsoul-aligned hits counting as three. Later Wards require 20 then 8. Ward-break paralysis duration is unconfirmed.",
+              "mechanics": "Tenebrous Mimesis - Crackling Axe Mitachurl: Void Ward takes 70 elemental hits to break, with Nightsoul-aligned hits counting as three. Later Wards require 35 then 14. Breaking the Ward Paralyzes it.\nTenebrous Mimesis: Tepetlisaurus: Void Ward takes 40 elemental hits to break, with Nightsoul-aligned hits counting as three. Later Wards require 20 then 8. Breaking the Ward Paralyzes it.",
               "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters.\nTough Fight Scene: Each attendant grants the elite 10% ATK and 10% Physical and elemental RES, and heals it for 5% HP every 10s. Defeat attendants to remove these benefits."
             }
           ]
@@ -3060,7 +3060,7 @@
               "resistances": "Precursor's Secret Source Matrix of Overseer Network: During normal Convergence Field: all damage types 75%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.",
               "notes": "",
-              "mechanics": "Precursor's Secret Source Matrix of Overseer Network: During Convergence Field it gains a persistent Hydro aura. Freeze it, then remove Frozen with Shatter, Superconduct, Swirl, Melt or Crystallize to interrupt the field. This is the normal variant; its interruption duration is unconfirmed.",
+              "mechanics": "Precursor's Secret Source Matrix of Overseer Network: During Convergence Field it gains a persistent Hydro aura. Freeze it, then remove Frozen with Shatter, Superconduct, Swirl, Melt or Crystallize to interrupt the field.",
               "stageEffects": "Survival Pressure: After a delay, all party members continuously lose small amounts of HP."
             },
             {
@@ -3105,7 +3105,7 @@
               "resistances": "Black Serpent Knight: Rockbreaker Ax: Physical 30%; Geo 50%.\nBlack Serpent Knight: Rockbreaker Ax: During Rampage: Geo 100%, Physical 80%, other damage types 60%.\nShadowy Husk: Standard Bearer: Physical 30%; Pyro 30%.\nShadowy Husk: Line Breaker: Physical 30%; Hydro 30%.\nShadowy Husk: Defender: Physical 30%; Cryo 30%.\nXuanwen Beast: Hydro 50%; Anemo 50%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.",
               "notes": "Common Elite Assault choice.",
-              "mechanics": "Black Serpent Knight: Rockbreaker Ax: A hit fully absorbed by a character Shield can trigger an 11s Rampage. Its directional Ward protects nearby Husks from frontal damage; attacks from behind bypass it.\nShadowy Husk: Standard Bearer: A hit fully absorbed by a character Shield can give nearby Husks Pyro Wards that decay over 15s.\nShadowy Husk: Line Breaker: A hit fully absorbed by a character Shield can trigger healing for it and nearby Husks.\nShadowy Husk: Defender: A hit fully absorbed by a character Shield can reinforce its frontal Ward and empower its attacks.\nXuanwen Beast: Freeze it, then remove Frozen using Superconduct, Swirl, Shatter, Melt or Crystallize to Paralyze it; the duration is unconfirmed.",
+              "mechanics": "Black Serpent Knight: Rockbreaker Ax: A hit fully absorbed by a character Shield can trigger an 11s Rampage. Its directional Ward protects nearby Husks from frontal damage; attacks from behind bypass it.\nShadowy Husk: Standard Bearer: A hit fully absorbed by a character Shield can give nearby Husks Pyro Wards that decay over 15s.\nShadowy Husk: Line Breaker: A hit fully absorbed by a character Shield can trigger healing for it and nearby Husks.\nShadowy Husk: Defender: A hit fully absorbed by a character Shield can reinforce its frontal Ward and empower its attacks.\nXuanwen Beast: Freeze it, then remove Frozen using Superconduct, Swirl, Shatter, Melt or Crystallize to Paralyze it.",
               "stageEffects": "Survival Pressure: After a delay, all party members continuously lose small amounts of HP.\nEnemy Stunt Double: Affected enemies periodically equalize their HP percentages to the highest affected enemy."
             }
           ]
@@ -3211,7 +3211,7 @@
               "resistances": "Rugged Elder Leshy: Pyro -20%; Dendro 30%; Geo 30%.\nRugged Elder Leshy: While rooted: Pyro -220%.\nJuvenile Tree Segment: Pyro -20%; Dendro 20%; Geo 20%.",
               "requirements": "Clear: Defeat 2 Bounties within 1m 50s.\nStar Challenge: Complete the main objective within 1m 15s.\nActive enemies: 4.",
               "notes": "",
-              "mechanics": "Rugged Elder Leshy: While rooted, it forms a Ward and attempts to heal. Stellar Glimmer interrupts this healing without requiring the Ward to be destroyed. The normal healing deadline is unconfirmed.",
+              "mechanics": "Rugged Elder Leshy: While rooted, it forms a Ward and attempts to heal. Stellar Glimmer interrupts this healing without requiring the Ward to be destroyed.",
               "stageEffects": ""
             },
             {
@@ -3328,7 +3328,7 @@
               "resistances": "Ruin Grader: Physical 70%.\nRuin Guard: Physical 70%.\nRuin Drake: Skywatch: Physical 50%.\nRuin Drake: Skywatch: Elemental absorption adds 40% RES to the absorbed element until it is Paralyzed.\nRuin Drake: Earthguard: Physical 50%.\nRuin Drake: Earthguard: Elemental absorption adds 40% RES to the absorbed element until it is Paralyzed.",
               "requirements": "Clear: Keep at least one character alive until the 6m countdown ends; each defeat removes 30s.\nStar Challenge: Defeat 10 opponents.\nActive enemies: 1.",
               "notes": "Run toward the Ruin Grader. With Vesna, avoid dashing between enemies: her exploration dash can cancel her combat Skill.",
-              "mechanics": "Ruin Drake: Skywatch: Hit the exposed head or chest weak point during the corresponding attack, or both wing weak points, to knock it down and Paralyze it. The paralysis duration is unconfirmed.\nRuin Drake: Earthguard: Hit its exposed head during its charge-up attack to Paralyze it. The paralysis duration is unconfirmed.",
+              "mechanics": "Ruin Drake: Skywatch: Hit the exposed head or chest weak point during the corresponding attack, or both wing weak points, to knock it down and Paralyze it.\nRuin Drake: Earthguard: Hit its exposed head during its charge-up attack to Paralyze it.",
               "stageEffects": "Cryo Discharge: Cryo Bursts periodically damage the active character."
             }
           ]
