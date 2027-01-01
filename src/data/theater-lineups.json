@@ -1,37 +1,14 @@
 {
   "source": "Fandom MediaWiki Action API (community-maintained season templates)",
-  "generatedAt": "2027-01-01T05:04:11.496Z",
+  "generatedAt": "2027-01-01T02:41:59Z",
   "current": {
-    "id": "2027-01-01",
-    "season": 31,
-    "startsAt": "2027-01-01T04:00:00.000Z",
-    "endsAt": "2027-02-01T03:59:59.000Z",
-    "elements": [
-      "Electro",
-      "Cryo",
-      "Anemo"
-    ],
-    "openingCharacters": [
-      "Yae Miko",
-      "Beidou",
-      "Sandrone",
-      "Charlotte",
-      "Mizuki",
-      "Jahoda"
-    ],
-    "specialGuests": [
-      "Nicole",
-      "Durin",
-      "Xilonen",
-      "Aino"
-    ],
     "bossStages": [
       {
         "act": 3,
         "bosses": [
           {
             "name": "Jadeplume Terrorshroom",
-            "iconUrl": null
+            "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/e/e8/Jadeplume_Terrorshroom_Icon.png/revision/latest?cb=20220824024707"
           }
         ]
       },
@@ -58,12 +35,35 @@
         "bosses": [
           {
             "name": "Perpetual Mechanical Array",
-            "iconUrl": null
+            "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/b/b3/Perpetual_Mechanical_Array_Icon.png/revision/latest?cb=20210721055430"
           }
         ]
       }
     ],
-    "sourceUrl": ""
+    "sourceUrl": "https://genshin-impact.fandom.com/wiki/Imaginarium_Theater%2FSeasons%2F2027-01-01",
+    "id": "2027-01-01",
+    "season": 31,
+    "startsAt": "2027-01-01T04:00:00.000Z",
+    "endsAt": "2027-02-01T03:59:59.000Z",
+    "elements": [
+      "Electro",
+      "Cryo",
+      "Anemo"
+    ],
+    "openingCharacters": [
+      "Yae Miko",
+      "Beidou",
+      "Sandrone",
+      "Charlotte",
+      "Mizuki",
+      "Jahoda"
+    ],
+    "specialGuests": [
+      "Nicole",
+      "Durin",
+      "Xilonen",
+      "Aino"
+    ]
   },
   "next": null,
   "bossCatalog": [
@@ -533,5 +533,5 @@
       "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/d/dd/Frost_Operative_Icon.png/revision/latest?cb=20230927021137"
     }
   ],
-  "nextUnavailableReason": "The next season has not been announced."
+  "nextUnavailableReason": null
 }
