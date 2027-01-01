@@ -4,8 +4,49 @@
     "season": 30,
     "startsAt": "2026-12-01T04:00:00.000Z",
     "endsAt": "2027-01-01T03:59:59.000Z",
-    "elements": ["Pyro", "Hydro", "Geo"],
-    "openingCharacters": ["Arlecchino", "Bennett", "Furina", "Xingqiu", "Navia", "Illuga"],
-    "specialGuests": ["Chasca", "Varesa", "Kinich", "Iansan"]
+    "elements": [
+      "Pyro",
+      "Hydro",
+      "Geo"
+    ],
+    "openingCharacters": [
+      "Arlecchino",
+      "Bennett",
+      "Furina",
+      "Xingqiu",
+      "Navia",
+      "Illuga"
+    ],
+    "specialGuests": [
+      "Chasca",
+      "Varesa",
+      "Kinich",
+      "Iansan"
+    ]
+  },
+  {
+    "id": "2027-01-01",
+    "season": 31,
+    "startsAt": "2027-01-01T04:00:00.000Z",
+    "endsAt": "2027-02-01T03:59:59.000Z",
+    "elements": [
+      "Electro",
+      "Cryo",
+      "Anemo"
+    ],
+    "openingCharacters": [
+      "Yae Miko",
+      "Beidou",
+      "Sandrone",
+      "Charlotte",
+      "Mizuki",
+      "Jahoda"
+    ],
+    "specialGuests": [
+      "Nicole",
+      "Durin",
+      "Xilonen",
+      "Aino"
+    ]
   }
 ]

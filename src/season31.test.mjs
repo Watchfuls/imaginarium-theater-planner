@@ -1,0 +1,47 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import raw from './data/theater-act-details.json' with {type:'json'};
+import lineups from './data/theater-lineups.json' with {type:'json'};
+import enemies from './data/theater-enemies.json' with {type:'json'};
+import {expandActDetails} from './actDetailsStorage.ts';
+const data=expandActDetails(raw).seasons['31'];
+const encounter=(mode,act,id)=>data[mode][act].encounters.find(e=>e.enemyIds.includes(id));
+
+test('Season 31 has the announced cast and all difficulty-specific acts',()=>{
+  assert.equal(lineups.current.season,31);
+  assert.deepEqual(lineups.current.elements,['Electro','Cryo','Anemo']);
+  assert.deepEqual(lineups.current.openingCharacters,['Yae Miko','Beidou','Sandrone','Charlotte','Mizuki','Jahoda']);
+  for(const[mode,count]of Object.entries({Easy:3,Normal:6,Hard:8,Visionary:10,Lunar:12}))assert.equal(Object.keys(data[mode]).length,count);
+});
+test('current Act 1 verifies two Skorps and the 80-second star target',()=>{
+  const e=encounter('Visionary',1,'63108');assert.match(e.enemies,/2 x Chimeric Skorp/);assert.match(e.requirements,/1m 20s/);
+});
+test('current Monolith choices keep distinct countdowns and the 35-percent star',()=>{
+  assert.match(encounter('Visionary',4,'30805').requirements,/3m countdown/);
+  assert.match(encounter('Visionary',4,'51328').requirements,/4m 10s countdown/);
+  for(const e of data.Visionary[4].encounters)assert.match(e.requirements,/35%/);
+});
+test('current Act 5 corrects the Ruin-machine quota without borrowing the old 4/5 target',()=>{
+  const e=encounter('Visionary',5,'40101');assert.match(e.requirements,/at least 5 opponents within 2m/);assert.match(e.requirements,/Defeat 7 opponents/);
+  const w=encounter('Visionary',5,'20401');assert.match(w.requirements,/at least 27 opponents/);assert.match(w.requirements,/Defeat 32 opponents/);
+});
+test('Hard final boss uses same-act Hard history rather than Visionary Act 10 timings',()=>{
+  assert.deepEqual(data.Hard[8].encounters[0].enemyIds,['40211']);assert.match(data.Hard[8].encounters[0].requirements,/1m 25s/);
+  assert.deepEqual(data.Visionary[8].encounters[0].enemyIds,['51346']);assert.match(data.Visionary[8].encounters[0].requirements,/1m 50s/);
+  assert.match(data.Visionary[10].encounters[0].requirements,/1m 20s/);
+});
+test('Lunar challenges retain their own hazards and objectives without inventing spawn details',()=>{
+  const one=data.Lunar[11].encounters[0],two=data.Lunar[12].encounters[0];
+  assert.match(one.requirements,/6m/);assert.match(one.requirements,/18 opponents/);assert.match(one.stageEffects,/Electro Bursts/);
+  assert.match(two.requirements,/10 opponents/);assert.match(two.stageEffects,/Cryo Bursts/);
+  assert.equal(one.enemies,'');assert.equal(two.enemies,'');
+});
+test('public Season 31 has registered exact enemy IDs and excludes research payloads',()=>{
+  assert.ok(expandActDetails(raw).seasons['29']);assert.ok(expandActDetails(raw).seasons['30']);
+  for(const acts of Object.values(data))for(const act of Object.values(acts))for(const e of act.encounters){
+    for(const id of e.enemyIds){const enemy=enemies[id];assert.ok(enemy,id);assert.equal(new URL(enemy.wikiUrl).hostname,'genshin-impact.fandom.com');if(enemy.icon)assert.ok(fs.existsSync(new URL('./assets/enemies/'+enemy.icon,import.meta.url)));else assert.equal(new URL(enemy.iconUrl).hostname,'static.wikia.nocookie.net');}
+    for(const field of ['sources','status','inference','graphicSources'])assert.equal(e[field],undefined);
+  }
+  assert.doesNotMatch(JSON.stringify(data),/alioth|private-local|https:\/\//i);
+});

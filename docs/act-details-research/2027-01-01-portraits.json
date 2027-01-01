@@ -1,0 +1,502 @@
+[
+  {
+    "id": "10103",
+    "name": "Wooden Shield Hilichurl Guard",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Wooden_Shield_Hilichurl_Guard",
+    "title": "File:Enemy Wooden Shield Hilichurl Guard Icon.png",
+    "icon": "Season31_10103.png",
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/7/71/Hilichurl_Icon.png/revision/latest?cb=20200724110949",
+    "downloadUrl": "Existing bundled official-game portrait: src/assets/enemies/UI_MonsterIcon_Hili_None_01.png",
+    "bytes": 71233,
+    "status": "Fandom enemy/icon identity verified; official-game portrait bundled. The game-asset mirror supplies images only, never gameplay claims."
+  },
+  {
+    "id": "10104",
+    "name": "Hilichurl Shooter",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Hilichurl_Shooter",
+    "title": "File:Enemy Hilichurl Shooter Icon.png",
+    "icon": "Season31_10104.png",
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/7/71/Hilichurl_Icon.png/revision/latest?cb=20200724110949",
+    "downloadUrl": "Existing bundled official-game portrait: src/assets/enemies/UI_MonsterIcon_Hili_None_01.png",
+    "bytes": 71233,
+    "status": "Fandom enemy/icon identity verified; official-game portrait bundled. The game-asset mirror supplies images only, never gameplay claims."
+  },
+  {
+    "id": "10201",
+    "name": "Wooden Shieldwall Mitachurl",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Wooden_Shieldwall_Mitachurl",
+    "title": "File:Enemy Wooden Shieldwall Mitachurl Icon.png",
+    "icon": "Season31_10201.png",
+    "baseResistances": {
+      "Physical": 30
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/4/47/Mitachurl_Icon.png/revision/latest?cb=20200724112619",
+    "downloadUrl": "Existing bundled official-game portrait: src/assets/enemies/UI_MonsterIcon_Brute_None_01.png",
+    "bytes": 80160,
+    "status": "Fandom enemy/icon identity verified; official-game portrait bundled. The game-asset mirror supplies images only, never gameplay claims."
+  },
+  {
+    "id": "20401",
+    "name": "Rockfond Rifthound Whelp",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Rockfond_Rifthound_Whelp",
+    "title": "File:Enemy Rockfond Rifthound Whelp Icon.png",
+    "icon": "Season31_20401.png",
+    "baseResistances": {
+      "Physical": 20,
+      "Pyro": 20,
+      "Hydro": 20,
+      "Electro": 20,
+      "Cryo": 20,
+      "Dendro": 20,
+      "Anemo": 20,
+      "Geo": 20
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/2/27/Rockfond_Rifthound_Whelp_Icon.png/revision/latest?cb=20230412030529",
+    "downloadUrl": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Hound_Kanis_Rock.png",
+    "bytes": 80715,
+    "status": "Fandom enemy/icon identity verified; official-game portrait bundled. The game-asset mirror supplies images only, never gameplay claims."
+  },
+  {
+    "id": "10304",
+    "name": "Geo Samachurl",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Geo_Samachurl",
+    "title": "File:Enemy Geo Samachurl Icon.png",
+    "icon": "Season31_10304.png",
+    "baseResistances": {
+      "Geo": 50
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/c/c3/Geo_Samachurl_Icon.png/revision/latest?cb=20200724112427",
+    "downloadUrl": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Shaman_Rock_01.png",
+    "bytes": 95223,
+    "status": "Fandom enemy/icon identity verified; official-game portrait bundled. The game-asset mirror supplies images only, never gameplay claims."
+  },
+  {
+    "id": "40302",
+    "name": "Ruin Drake: Earthguard",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Ruin_Drake:_Earthguard",
+    "title": "File:Enemy Ruin Drake Icon.png",
+    "icon": "Season31_40302.png",
+    "baseResistances": {
+      "Physical": 50
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/e/e8/Ruin_Drake_Icon.png/revision/latest?cb=20220824024709",
+    "downloadUrl": "Existing bundled official-game portrait: src/assets/enemies/UI_MonsterIcon_Gargoyle.png",
+    "bytes": 105219,
+    "status": "Fandom enemy/icon identity verified; official-game portrait bundled. The game-asset mirror supplies images only, never gameplay claims."
+  },
+  {
+    "id": "40612",
+    "name": "Construction Specialist Mek - Ousia",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Construction_Specialist_Mek",
+    "title": "File:Construction Specialist Mek Icon.png",
+    "icon": "Season31_40612.png",
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/2/2f/Construction_Specialist_Mek_Icon.png/revision/latest?cb=20230816022741",
+    "downloadUrl": "Existing bundled official-game portrait: src/assets/enemies/UI_MonsterIcon_MachinaIustitia_Excavator.png",
+    "bytes": 23599,
+    "status": "Fandom enemy/icon identity verified; official-game portrait bundled. The game-asset mirror supplies images only, never gameplay claims."
+  },
+  {
+    "id": "40211",
+    "name": "Perpetual Mechanical Array",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Perpetual_Mechanical_Array",
+    "title": "File:Enemy Perpetual Mechanical Array Icon.png",
+    "icon": "Season31_40211.png",
+    "baseResistances": {
+      "Physical": 70
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/b/b3/Perpetual_Mechanical_Array_Icon.png/revision/latest?cb=20210721055430",
+    "downloadUrl": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Apparatus_Perpetual.png",
+    "bytes": 107077,
+    "status": "Fandom enemy/icon identity verified; official-game portrait bundled. The game-asset mirror supplies images only, never gameplay claims."
+  },
+  {
+    "id": "54101",
+    "name": "Eremite Stone Enchanter",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Eremite_Stone_Enchanter",
+    "title": "File:Enemy Eremite Stone Enchanter Icon.png",
+    "icon": "Season31_54101.png",
+    "baseResistances": {
+      "Physical": -20
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/b/bd/Eremite_Stone_Enchanter_Icon.png/revision/latest?cb=20220928021502",
+    "downloadUrl": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Eremite_Male_Strong_Katar.png",
+    "bytes": 78083,
+    "status": "Fandom enemy/icon identity verified; official-game portrait bundled. The game-asset mirror supplies images only, never gameplay claims."
+  },
+  {
+    "id": "54103",
+    "name": "Eremite Scorching Loremaster",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Eremite_Scorching_Loremaster",
+    "title": "File:Eremite Scorching Loremaster Icon.png",
+    "icon": "Season31_54103.png",
+    "baseResistances": {
+      "Physical": -20
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/5/55/Eremite_Scorching_Loremaster_Icon.png/revision/latest?cb=20230118020550",
+    "downloadUrl": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Eremite_Female_Standard_Oracle.png",
+    "bytes": 85639,
+    "status": "Fandom enemy/icon identity verified; official-game portrait bundled. The game-asset mirror supplies images only, never gameplay claims."
+  },
+  {
+    "id": "60901",
+    "name": "Floating Hydro Fungus",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Floating_Hydro_Fungus",
+    "title": "File:Enemy Floating Hydro Fungus Icon.png",
+    "icon": "Season31_60901.png",
+    "baseResistances": {
+      "Hydro": 20,
+      "Dendro": 20
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/c/c2/Floating_Hydro_Fungus_Icon.png/revision/latest?cb=20220330064925",
+    "downloadUrl": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Fungus_Un_Gamma_Water.png",
+    "bytes": 78582,
+    "status": "Fandom enemy/icon identity verified; official-game portrait bundled. The game-asset mirror supplies images only, never gameplay claims."
+  },
+  {
+    "id": "60904",
+    "name": "Whirling Electro Fungus",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Whirling_Electro_Fungus",
+    "title": "File:Enemy Whirling Electro Fungus Icon.png",
+    "icon": "Season31_60904.png",
+    "baseResistances": {
+      "Electro": 20,
+      "Dendro": 20
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/1/1e/Whirling_Electro_Fungus_Icon.png/revision/latest?cb=20220824024718",
+    "downloadUrl": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Fungus_Trois_Epsilon_Electric.png",
+    "bytes": 70607,
+    "status": "Fandom enemy/icon identity verified; official-game portrait bundled. The game-asset mirror supplies images only, never gameplay claims."
+  },
+  {
+    "id": "60905",
+    "name": "Whirling Cryo Fungus",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Whirling_Cryo_Fungus",
+    "title": "File:Enemy Whirling Cryo Fungus Icon.png",
+    "icon": "Season31_60905.png",
+    "baseResistances": {
+      "Cryo": 20,
+      "Dendro": 20
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/8/85/Whirling_Cryo_Fungus_Icon.png/revision/latest?cb=20220824024716",
+    "downloadUrl": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Fungus_Trois_Alpha_Ice.png",
+    "bytes": 76371,
+    "status": "Fandom enemy/icon identity verified; official-game portrait bundled. The game-asset mirror supplies images only, never gameplay claims."
+  },
+  {
+    "id": "53101",
+    "name": "Eremite Desert Clearwater",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Eremite_Desert_Clearwater",
+    "title": "File:Enemy Eremite Desert Clearwater Icon.png",
+    "icon": "Season31_53101.png",
+    "baseResistances": {
+      "Physical": -20
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/0/0d/Eremite_Desert_Clearwater_Icon.png/revision/latest?cb=20220824024655",
+    "downloadUrl": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Eremite_Female_Slim_PushDagger.png",
+    "bytes": 101470,
+    "status": "Fandom enemy/icon identity verified; official-game portrait bundled. The game-asset mirror supplies images only, never gameplay claims."
+  },
+  {
+    "id": "53103",
+    "name": "Eremite Daythunder",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Eremite_Daythunder",
+    "title": "File:Enemy Eremite Daythunder Icon.png",
+    "icon": "Season31_53103.png",
+    "baseResistances": {
+      "Physical": -20
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/6/66/Eremite_Daythunder_Icon.png/revision/latest?cb=20220824024653",
+    "downloadUrl": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Eremite_Male_Standard_Polearm.png",
+    "bytes": 70379,
+    "status": "Fandom enemy/icon identity verified; official-game portrait bundled. The game-asset mirror supplies images only, never gameplay claims."
+  },
+  {
+    "id": "60902",
+    "name": "Floating Dendro Fungus",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Floating_Dendro_Fungus",
+    "title": "File:Enemy Floating Dendro Fungus Icon.png",
+    "icon": "Season31_60902.png",
+    "baseResistances": {
+      "Dendro": 25
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/b/b1/Floating_Dendro_Fungus_Icon.png/revision/latest?cb=20220824032712",
+    "downloadUrl": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Fungus_Un_Delta_Grass.png",
+    "bytes": 63828,
+    "status": "Fandom enemy/icon identity verified; official-game portrait bundled. The game-asset mirror supplies images only, never gameplay claims."
+  },
+  {
+    "id": "61202",
+    "name": "Winged Cryoshroom",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Winged_Cryoshroom",
+    "title": "File:Enemy Winged Cryoshroom Icon.png",
+    "icon": "Season31_61202.png",
+    "baseResistances": {
+      "Cryo": 30,
+      "Dendro": 30
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/1/16/Winged_Cryoshroom_Icon.png/revision/latest?cb=20220824024719",
+    "downloadUrl": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Fungus_Amanita_Unu_Svarita_Ice.png",
+    "bytes": 81929,
+    "status": "Fandom enemy/icon identity verified; official-game portrait bundled. The game-asset mirror supplies images only, never gameplay claims."
+  },
+  {
+    "id": "61203",
+    "name": "Grounded Hydroshroom",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Grounded_Hydroshroom",
+    "title": "File:Enemy Grounded Hydroshroom Icon.png",
+    "icon": "Season31_61203.png",
+    "baseResistances": {
+      "Hydro": 30,
+      "Dendro": 30
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/7/78/Grounded_Hydroshroom_Icon.png/revision/latest?cb=20220824024706",
+    "downloadUrl": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Fungus_Amanita_Du_Anudatta_Water.png",
+    "bytes": 101550,
+    "status": "Fandom enemy/icon identity verified; official-game portrait bundled. The game-asset mirror supplies images only, never gameplay claims."
+  },
+  {
+    "id": "61204",
+    "name": "Grounded Geoshroom",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Grounded_Geoshroom",
+    "title": "File:Enemy Grounded Geoshroom Icon.png",
+    "icon": "Season31_61204.png",
+    "baseResistances": {
+      "Dendro": 30,
+      "Geo": 30
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/8/86/Grounded_Geoshroom_Icon.png/revision/latest?cb=20220928021506",
+    "downloadUrl": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Fungus_Amanita_Du_Udatta_Rock.png",
+    "bytes": 56987,
+    "status": "Fandom enemy/icon identity verified; official-game portrait bundled. The game-asset mirror supplies images only, never gameplay claims."
+  },
+  {
+    "id": "61201",
+    "name": "Winged Dendroshroom",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Winged_Dendroshroom",
+    "title": "File:Enemy Winged Dendroshroom Icon.png",
+    "icon": "Season31_61201.png",
+    "baseResistances": {
+      "Dendro": 40
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/f/f6/Winged_Dendroshroom_Icon.png/revision/latest?cb=20220824024721",
+    "downloadUrl": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Fungus_Amanita_Unu_Anudatta_Grass.png",
+    "bytes": 100295,
+    "status": "Fandom enemy/icon identity verified; official-game portrait bundled. The game-asset mirror supplies images only, never gameplay claims."
+  },
+  {
+    "id": "60906",
+    "name": "Whirling Pyro Fungus",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Whirling_Pyro_Fungus",
+    "title": "File:Enemy Whirling Pyro Fungus Icon.png",
+    "icon": "Season31_60906.png",
+    "baseResistances": {
+      "Pyro": 20,
+      "Dendro": 20
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/4/41/Whirling_Pyro_Fungus_Icon.png/revision/latest?cb=20220928021454",
+    "downloadUrl": "https://raw.githubusercontent.com/CMHopeSunshine/GenshinWikiMap/master/resources/monster/UI_MonsterIcon_Fungus_Trois_Gamma_Fire.png",
+    "bytes": 70154,
+    "status": "Fandom enemy/icon identity verified; official-game portrait bundled. The game-asset mirror supplies images only, never gameplay claims."
+  },
+  {
+    "id": "21206",
+    "name": "Tenebrous Mimesis - Crackling Axe Mitachurl",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Tenebrous_Mimesis_-_Crackling_Axe_Mitachurl",
+    "title": "File:Tenebrous Mimiflora Icon.png",
+    "icon": "Season31_21206.png",
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/c/c7/Tenebrous_Mimiflora_Icon.png/revision/latest?cb=20241009013838",
+    "status": "Verified Fandom portrait URL retained for browser display; CDN download blocked during publication. No unofficial preview asset substituted."
+  },
+  {
+    "id": "21207",
+    "name": "Tenebrous Mimesis: Tepetlisaurus",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Tenebrous_Mimesis:_Tepetlisaurus",
+    "title": "File:Tenebrous Mimiflora Icon.png",
+    "icon": "Season31_21207.png",
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/c/c7/Tenebrous_Mimiflora_Icon.png/revision/latest?cb=20241009013838",
+    "status": "Verified Fandom portrait URL retained for browser display; CDN download blocked during publication. No unofficial preview asset substituted."
+  },
+  {
+    "id": "20802",
+    "name": "Black Serpent Knight: Rockbreaker Ax",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Black_Serpent_Knight:_Rockbreaker_Ax",
+    "title": "File:Black Serpent Knight: Rockbreaker Ax Icon.png",
+    "icon": "Season31_20802.png",
+    "baseResistances": {
+      "Physical": 30,
+      "Geo": 50
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/6/66/Black_Serpent_Knight_Rockbreaker_Ax_Icon.png/revision/latest?cb=20230301034023",
+    "status": "Verified Fandom portrait URL retained for browser display; CDN download blocked during publication. No unofficial preview asset substituted."
+  },
+  {
+    "id": "40608",
+    "name": "Assault Specialist Mek - Ousia",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Assault_Specialist_Mek",
+    "title": "File:Assault Specialist Mek Icon.png",
+    "icon": "Season31_40608.png",
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/2/26/Assault_Specialist_Mek_Icon.png/revision/latest?cb=20230816022725",
+    "status": "Verified Fandom portrait URL retained for browser display; CDN download blocked during publication. No unofficial preview asset substituted."
+  },
+  {
+    "id": "40906",
+    "name": "Precursor's Secret Source Matrix of Overseer Network",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Precursor's_Secret_Source_Matrix_of_Overseer_Network",
+    "title": "File:Precursor's Secret Source Matrix of Overseer Network Icon.png",
+    "icon": "Season31_40906.png",
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/9/94/Precursor%27s_Secret_Source_Matrix_of_Overseer_Network_Icon.png/revision/latest?cb=20260701131709",
+    "status": "Verified Fandom portrait URL retained for browser display; CDN download blocked during publication. No unofficial preview asset substituted."
+  },
+  {
+    "id": "30805",
+    "name": "Force Recon Ground Effect Landcruiser",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Force_Recon_Ground_Effect_Landcruiser",
+    "title": "File:Force Recon Ground Effect Landcruiser Icon.png",
+    "icon": "Season31_30805.png",
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/1/10/Force_Recon_Ground_Effect_Landcruiser_Icon.png/revision/latest?cb=20250910024457",
+    "status": "Verified Fandom portrait URL retained for browser display; CDN download blocked during publication. No unofficial preview asset substituted."
+  },
+  {
+    "id": "40901",
+    "name": "Secret Source Automaton: Hunter-Seeker",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Secret_Source_Automaton:_Hunter-Seeker",
+    "title": "File:Secret Source Automaton: Hunter-Seeker Icon.png",
+    "icon": "Season31_40901.png",
+    "baseResistances": {
+      "Physical": 50,
+      "Pyro": 50,
+      "Hydro": 50,
+      "Electro": 50,
+      "Cryo": 50,
+      "Dendro": 50,
+      "Anemo": 50,
+      "Geo": 50
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/d/d5/Secret_Source_Automaton_Hunter-Seeker_Icon.png/revision/latest?cb=20240828020125",
+    "status": "Verified Fandom portrait URL retained for browser display; CDN download blocked during publication. No unofficial preview asset substituted."
+  },
+  {
+    "id": "51314",
+    "name": "Volkodlak Raider",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Volkodlak_Raider",
+    "title": "File:Volkodlak Raider Icon.png",
+    "icon": "Season31_51314.png",
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/0/00/Volkodlak_Raider_Icon.png/revision/latest?cb=20260812175438",
+    "status": "Verified Fandom portrait URL retained for browser display; CDN download blocked during publication. No unofficial preview asset substituted."
+  },
+  {
+    "id": "51316",
+    "name": "Volkodlak Sharpshooter",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Volkodlak_Sharpshooter",
+    "title": "File:Volkodlak Sharpshooter Icon.png",
+    "icon": "Season31_51316.png",
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/2/24/Volkodlak_Sharpshooter_Icon.png/revision/latest?cb=20260812180415",
+    "status": "Verified Fandom portrait URL retained for browser display; CDN download blocked during publication. No unofficial preview asset substituted."
+  },
+  {
+    "id": "51312",
+    "name": "Volkodlak Basher",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Volkodlak_Basher",
+    "title": "File:Volkodlak Basher Icon.png",
+    "icon": "Season31_51312.png",
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/0/0c/Volkodlak_Basher_Icon.png/revision/latest?cb=20260812181201",
+    "status": "Verified Fandom portrait URL retained for browser display; CDN download blocked during publication. No unofficial preview asset substituted."
+  },
+  {
+    "id": "51310",
+    "name": "Volkodlak Lobber",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Volkodlak_Lobber",
+    "title": "File:Volkodlak Lobber Icon.png",
+    "icon": "Season31_51310.png",
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/e/ed/Volkodlak_Lobber_Icon.png/revision/latest?cb=20260812180654",
+    "status": "Verified Fandom portrait URL retained for browser display; CDN download blocked during publication. No unofficial preview asset substituted."
+  },
+  {
+    "id": "51370",
+    "name": "Rugged Elder Leshy",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Rugged_Elder_Leshy",
+    "title": "File:Rugged Elder Leshy Icon.png",
+    "icon": "Season31_51370.png",
+    "baseResistances": {
+      "Pyro": -20,
+      "Dendro": 30,
+      "Geo": 30
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/5/59/Rugged_Elder_Leshy_Icon.png/revision/latest?cb=20260812181434",
+    "status": "Verified Fandom portrait URL retained for browser display; CDN download blocked during publication. No unofficial preview asset substituted."
+  },
+  {
+    "id": "51380",
+    "name": "Juvenile Tree Segment",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Juvenile_Tree_Segment",
+    "title": "File:Juvenile Tree Segment Icon.png",
+    "icon": "Season31_51380.png",
+    "baseResistances": {
+      "Pyro": -20,
+      "Dendro": 20,
+      "Geo": 20
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/3/31/Juvenile_Tree_Segment_Icon.png/revision/latest?cb=20260812181330",
+    "status": "Verified Fandom portrait URL retained for browser display; CDN download blocked during publication. No unofficial preview asset substituted."
+  },
+  {
+    "id": "51328",
+    "name": "Channel Contact",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Channel_Contact",
+    "title": "File:Channel Contact Icon.png",
+    "icon": "Season31_51328.png",
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/2/20/Channel_Contact_Icon.png/revision/latest?cb=20260812181718",
+    "status": "Verified Fandom portrait URL retained for browser display; CDN download blocked during publication. No unofficial preview asset substituted."
+  },
+  {
+    "id": "51346",
+    "name": "Wavebinder",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Wavebinder",
+    "title": "File:Wavebinder Icon.png",
+    "icon": "Season31_51346.png",
+    "baseResistances": {
+      "Hydro": 70,
+      "Electro": -10
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/3/32/Wavebinder_Icon.png/revision/latest?cb=20261104063219",
+    "status": "Verified Fandom portrait URL retained for browser display; CDN download blocked during publication. No unofficial preview asset substituted."
+  },
+  {
+    "id": "61902",
+    "name": "Xuanwen Beast",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Xuanwen_Beast",
+    "title": "File:Xuanwen Beast Icon.png",
+    "icon": "Season31_61902.png",
+    "baseResistances": {
+      "Hydro": 50,
+      "Anemo": 50
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/6/6f/Xuanwen_Beast_Icon.png/revision/latest?cb=20240131020653",
+    "status": "Verified Fandom portrait URL retained for browser display; CDN download blocked during publication. No unofficial preview asset substituted."
+  },
+  {
+    "id": "63105",
+    "name": "Chimeric Winged Lion",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Chimeric_Winged_Lion",
+    "title": "File:Chimeric Winged Lion Icon.png",
+    "icon": "Season31_63105.png",
+    "baseResistances": {
+      "Electro": 50,
+      "Anemo": 50
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/f/fa/Chimeric_Winged_Lion_Icon.png/revision/latest?cb=20260810043855",
+    "status": "Verified Fandom portrait URL retained for browser display; CDN download blocked during publication. No unofficial preview asset substituted."
+  },
+  {
+    "id": "63108",
+    "name": "Chimeric Skorp",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Chimeric_Skorp",
+    "title": "File:Chimeric Skorp Icon.png",
+    "icon": "Season31_63108.png",
+    "baseResistances": {
+      "Dendro": 30
+    },
+    "url": "https://static.wikia.nocookie.net/gensin-impact/images/3/3b/Chimeric_Skorp_Icon.png/revision/latest?cb=20261105101509",
+    "status": "Verified Fandom portrait URL retained for browser display; CDN download blocked during publication. No unofficial preview asset substituted."
+  }
+]

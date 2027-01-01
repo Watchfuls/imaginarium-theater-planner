@@ -462,6 +462,10 @@ const importCustomSeason=async(file:File)=>{
     if(file.size>5_000_000)throw new Error('Custom season files must be smaller than 5 MB.');
     const imported=parseCustomSeasonPackage(JSON.parse(await file.text()));
     if(customSeasonPackage&&!window.confirm(`Replace the locally saved custom season with Season ${imported.season.season}?`))return;
+    const localOnlyKey='itp-act-details-local-only-seasons-v1';
+    const localOnly=new Set(storedText(localOnlyKey,'').split(',').map(Number).filter(number=>Number.isInteger(number)&&number>0));
+    localOnly.add(imported.season.season);
+    saveText(localOnlyKey,[...localOnly].join(','));
     setCustomSeasonPackage(imported);
     setCustomSeasonDirty(true);
     setCustomSeasonStatus(`Custom Season ${imported.season.season} loaded in this browser. The file is not uploaded.`);

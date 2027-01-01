@@ -167,6 +167,16 @@
       "Geo": 10
     }
   },
+  "10103": {
+    "name": "Wooden Shield Hilichurl Guard",
+    "icon": "Season31_10103.png",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Wooden_Shield_Hilichurl_Guard"
+  },
+  "10104": {
+    "name": "Hilichurl Shooter",
+    "icon": "Season31_10104.png",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Hilichurl_Shooter"
+  },
   "10105": {
     "name": "Pyro Hilichurl Shooter",
     "icon": "UI_MonsterIcon_Hili_Fire_Range.png",
@@ -260,6 +270,14 @@
       "Geo": 10
     }
   },
+  "10201": {
+    "name": "Wooden Shieldwall Mitachurl",
+    "icon": "Season31_10201.png",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Wooden_Shieldwall_Mitachurl",
+    "baseResistances": {
+      "Physical": 30
+    }
+  },
   "10202": {
     "name": "Blazing Axe Mitachurl",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/4/47/Mitachurl_Icon.png/revision/latest?cb=20200724112619",
@@ -343,6 +361,14 @@
     "wikiUrl": "https://genshin-impact.fandom.com/wiki/Anemo_Samachurl",
     "icon": "UI_MonsterIcon_Shaman_Wind_01.png"
   },
+  "10304": {
+    "name": "Geo Samachurl",
+    "icon": "Season31_10304.png",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Geo_Samachurl",
+    "baseResistances": {
+      "Geo": 50
+    }
+  },
   "10308": {
     "name": "Battle-Hardened Samachurl",
     "icon": "UI_MonsterIcon_Shaman_None_01.png",
@@ -396,6 +422,21 @@
     "wikiUrl": "https://genshin-impact.fandom.com/wiki/Abyss_Lector%3A_Fathomless_Flames",
     "icon": "UI_MonsterIcon_Invoker_Deacon_Fire.png"
   },
+  "20401": {
+    "name": "Rockfond Rifthound Whelp",
+    "icon": "Season31_20401.png",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Rockfond_Rifthound_Whelp",
+    "baseResistances": {
+      "Physical": 20,
+      "Pyro": 20,
+      "Hydro": 20,
+      "Electro": 20,
+      "Cryo": 20,
+      "Dendro": 20,
+      "Anemo": 20,
+      "Geo": 20
+    }
+  },
   "20402": {
     "name": "Thundercraven Rifthound Whelp",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/7/76/Thundercraven_Rifthound_Whelp_Icon.png/revision/latest?cb=20230412030503",
@@ -426,6 +467,15 @@
     "wikiUrl": "https://genshin-impact.fandom.com/wiki/Shadowy_Husk%3A_Defender",
     "icon": "UI_MonsterIcon_ForlornVessel_Strong_Chargebow_Ice.png"
   },
+  "20802": {
+    "name": "Black Serpent Knight: Rockbreaker Ax",
+    "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/6/66/Black_Serpent_Knight_Rockbreaker_Ax_Icon.png/revision/latest?cb=20230301034023",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Black_Serpent_Knight:_Rockbreaker_Ax",
+    "baseResistances": {
+      "Physical": 30,
+      "Geo": 50
+    }
+  },
   "21101": {
     "name": "Large Shatterstone Breacher Primus",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/2/2b/Large_Shatterstone_Breacher_Primus_Icon.png/revision/latest?cb=20230816022758",
@@ -437,6 +487,16 @@
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/e/e7/Shatterstone_Breacher_Primus_Icon.png/revision/latest?cb=20230816022805",
     "wikiUrl": "https://genshin-impact.fandom.com/wiki/Shatterstone_Breacher_Primus",
     "icon": "UI_MonsterIcon_Ovacua_Order_02.png"
+  },
+  "21206": {
+    "name": "Tenebrous Mimesis - Crackling Axe Mitachurl",
+    "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/c/c7/Tenebrous_Mimiflora_Icon.png/revision/latest?cb=20241009013838",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Tenebrous_Mimesis_-_Crackling_Axe_Mitachurl"
+  },
+  "21207": {
+    "name": "Tenebrous Mimesis: Tepetlisaurus",
+    "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/c/c7/Tenebrous_Mimiflora_Icon.png/revision/latest?cb=20241009013838",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Tenebrous_Mimesis:_Tepetlisaurus"
   },
   "21310": {
     "name": "Wilderness Hunter",
@@ -603,6 +663,11 @@
       "Geo": 10
     }
   },
+  "30805": {
+    "name": "Force Recon Ground Effect Landcruiser",
+    "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/1/10/Force_Recon_Ground_Effect_Landcruiser_Icon.png/revision/latest?cb=20250910024457",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Force_Recon_Ground_Effect_Landcruiser"
+  },
   "30851": {
     "name": "Cutting Edge All-Purpose Storm Landcruiser",
     "icon": "UI_MonsterIcon_Fatuimecha_CoreC_MoveD_AttackA_AttackC_AttackB_Electric.png",
@@ -739,6 +804,14 @@
       "Geo": 10
     }
   },
+  "40211": {
+    "name": "Perpetual Mechanical Array",
+    "icon": "Season31_40211.png",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Perpetual_Mechanical_Array",
+    "baseResistances": {
+      "Physical": 70
+    }
+  },
   "40301": {
     "name": "Ruin Drake: Skywatch",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/e/e8/Ruin_Drake_Icon.png/revision/latest?cb=20220824024709",
@@ -754,6 +827,24 @@
       "Geo": 10
     },
     "icon": "UI_MonsterIcon_Gargoyle.png"
+  },
+  "40302": {
+    "name": "Ruin Drake: Earthguard",
+    "icon": "Season31_40302.png",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Ruin_Drake:_Earthguard",
+    "baseResistances": {
+      "Physical": 50
+    }
+  },
+  "40608": {
+    "name": "Assault Specialist Mek - Ousia",
+    "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/2/26/Assault_Specialist_Mek_Icon.png/revision/latest?cb=20230816022725",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Assault_Specialist_Mek"
+  },
+  "40612": {
+    "name": "Construction Specialist Mek - Ousia",
+    "icon": "Season31_40612.png",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Construction_Specialist_Mek"
   },
   "40613": {
     "name": "Veteran Arithmetic Enhancer Mek",
@@ -784,6 +875,26 @@
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/a/a9/Prototype_Cal._Breguet_Icon.png/revision/latest?cb=20230927021140",
     "wikiUrl": "https://genshin-impact.fandom.com/wiki/Experimental_Field_Generator",
     "icon": "UI_MonsterIcon_MachinaIustitia_Gravitas.png"
+  },
+  "40901": {
+    "name": "Secret Source Automaton: Hunter-Seeker",
+    "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/d/d5/Secret_Source_Automaton_Hunter-Seeker_Icon.png/revision/latest?cb=20240828020125",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Secret_Source_Automaton:_Hunter-Seeker",
+    "baseResistances": {
+      "Physical": 50,
+      "Pyro": 50,
+      "Hydro": 50,
+      "Electro": 50,
+      "Cryo": 50,
+      "Dendro": 50,
+      "Anemo": 50,
+      "Geo": 50
+    }
+  },
+  "40906": {
+    "name": "Precursor's Secret Source Matrix of Overseer Network",
+    "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/9/94/Precursor%27s_Secret_Source_Matrix_of_Overseer_Network_Icon.png/revision/latest?cb=20260701131709",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Precursor's_Secret_Source_Matrix_of_Overseer_Network"
   },
   "50801": {
     "name": "Nobushi: Jintouban",
@@ -849,6 +960,92 @@
       "Dendro": 10,
       "Anemo": 10,
       "Geo": 10
+    }
+  },
+  "51310": {
+    "name": "Volkodlak Lobber",
+    "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/e/ed/Volkodlak_Lobber_Icon.png/revision/latest?cb=20260812180654",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Volkodlak_Lobber"
+  },
+  "51312": {
+    "name": "Volkodlak Basher",
+    "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/0/0c/Volkodlak_Basher_Icon.png/revision/latest?cb=20260812181201",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Volkodlak_Basher"
+  },
+  "51314": {
+    "name": "Volkodlak Raider",
+    "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/0/00/Volkodlak_Raider_Icon.png/revision/latest?cb=20260812175438",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Volkodlak_Raider"
+  },
+  "51316": {
+    "name": "Volkodlak Sharpshooter",
+    "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/2/24/Volkodlak_Sharpshooter_Icon.png/revision/latest?cb=20260812180415",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Volkodlak_Sharpshooter"
+  },
+  "51328": {
+    "name": "Channel Contact",
+    "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/2/20/Channel_Contact_Icon.png/revision/latest?cb=20260812181718",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Channel_Contact"
+  },
+  "51346": {
+    "name": "Wavebinder",
+    "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/3/32/Wavebinder_Icon.png/revision/latest?cb=20261104063219",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Wavebinder",
+    "baseResistances": {
+      "Hydro": 70,
+      "Electro": -10
+    }
+  },
+  "51370": {
+    "name": "Rugged Elder Leshy",
+    "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/5/59/Rugged_Elder_Leshy_Icon.png/revision/latest?cb=20260812181434",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Rugged_Elder_Leshy",
+    "baseResistances": {
+      "Pyro": -20,
+      "Dendro": 30,
+      "Geo": 30
+    }
+  },
+  "51380": {
+    "name": "Juvenile Tree Segment",
+    "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/3/31/Juvenile_Tree_Segment_Icon.png/revision/latest?cb=20260812181330",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Juvenile_Tree_Segment",
+    "baseResistances": {
+      "Pyro": -20,
+      "Dendro": 20,
+      "Geo": 20
+    }
+  },
+  "53101": {
+    "name": "Eremite Desert Clearwater",
+    "icon": "Season31_53101.png",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Eremite_Desert_Clearwater",
+    "baseResistances": {
+      "Physical": -20
+    }
+  },
+  "53103": {
+    "name": "Eremite Daythunder",
+    "icon": "Season31_53103.png",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Eremite_Daythunder",
+    "baseResistances": {
+      "Physical": -20
+    }
+  },
+  "54101": {
+    "name": "Eremite Stone Enchanter",
+    "icon": "Season31_54101.png",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Eremite_Stone_Enchanter",
+    "baseResistances": {
+      "Physical": -20
+    }
+  },
+  "54103": {
+    "name": "Eremite Scorching Loremaster",
+    "icon": "Season31_54103.png",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Eremite_Scorching_Loremaster",
+    "baseResistances": {
+      "Physical": -20
     }
   },
   "55101": {
@@ -1043,6 +1240,50 @@
       "Geo": 10
     }
   },
+  "60901": {
+    "name": "Floating Hydro Fungus",
+    "icon": "Season31_60901.png",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Floating_Hydro_Fungus",
+    "baseResistances": {
+      "Hydro": 20,
+      "Dendro": 20
+    }
+  },
+  "60902": {
+    "name": "Floating Dendro Fungus",
+    "icon": "Season31_60902.png",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Floating_Dendro_Fungus",
+    "baseResistances": {
+      "Dendro": 25
+    }
+  },
+  "60904": {
+    "name": "Whirling Electro Fungus",
+    "icon": "Season31_60904.png",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Whirling_Electro_Fungus",
+    "baseResistances": {
+      "Electro": 20,
+      "Dendro": 20
+    }
+  },
+  "60905": {
+    "name": "Whirling Cryo Fungus",
+    "icon": "Season31_60905.png",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Whirling_Cryo_Fungus",
+    "baseResistances": {
+      "Cryo": 20,
+      "Dendro": 20
+    }
+  },
+  "60906": {
+    "name": "Whirling Pyro Fungus",
+    "icon": "Season31_60906.png",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Whirling_Pyro_Fungus",
+    "baseResistances": {
+      "Pyro": 20,
+      "Dendro": 20
+    }
+  },
   "61001": {
     "name": "Consecrated Horned Crocodile",
     "icon": "UI_MonsterIcon_Gator_Sacred_Water.png",
@@ -1118,11 +1359,55 @@
       "Geo": 25
     }
   },
+  "61201": {
+    "name": "Winged Dendroshroom",
+    "icon": "Season31_61201.png",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Winged_Dendroshroom",
+    "baseResistances": {
+      "Dendro": 40
+    }
+  },
+  "61202": {
+    "name": "Winged Cryoshroom",
+    "icon": "Season31_61202.png",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Winged_Cryoshroom",
+    "baseResistances": {
+      "Cryo": 30,
+      "Dendro": 30
+    }
+  },
+  "61203": {
+    "name": "Grounded Hydroshroom",
+    "icon": "Season31_61203.png",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Grounded_Hydroshroom",
+    "baseResistances": {
+      "Hydro": 30,
+      "Dendro": 30
+    }
+  },
+  "61204": {
+    "name": "Grounded Geoshroom",
+    "icon": "Season31_61204.png",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Grounded_Geoshroom",
+    "baseResistances": {
+      "Dendro": 30,
+      "Geo": 30
+    }
+  },
   "61402": {
     "name": "Praetorian Golem",
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/f/f2/Praetorian_Golem_Icon.png/revision/latest?cb=20240424020344",
     "wikiUrl": "https://genshin-impact.fandom.com/wiki/Praetorian_Golem",
     "icon": "UI_MonsterIcon_Golem_Legion.png"
+  },
+  "61902": {
+    "name": "Xuanwen Beast",
+    "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/6/6f/Xuanwen_Beast_Icon.png/revision/latest?cb=20240131020653",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Xuanwen_Beast",
+    "baseResistances": {
+      "Hydro": 50,
+      "Anemo": 50
+    }
   },
   "62002": {
     "name": "Tepetlisaurus",
@@ -1262,5 +1547,22 @@
     "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/2/20/Radiant_Moongecko_Icon.png/revision/latest?cb=20260225052747",
     "wikiUrl": "https://genshin-impact.fandom.com/wiki/Radiant_Moongecko",
     "icon": "UI_MonsterIcon_Magbeast_Gecko.png"
+  },
+  "63105": {
+    "name": "Chimeric Winged Lion",
+    "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/f/fa/Chimeric_Winged_Lion_Icon.png/revision/latest?cb=20260810043855",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Chimeric_Winged_Lion",
+    "baseResistances": {
+      "Electro": 50,
+      "Anemo": 50
+    }
+  },
+  "63108": {
+    "name": "Chimeric Skorp",
+    "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/3/3b/Chimeric_Skorp_Icon.png/revision/latest?cb=20261105101509",
+    "wikiUrl": "https://genshin-impact.fandom.com/wiki/Chimeric_Skorp",
+    "baseResistances": {
+      "Dendro": 30
+    }
   }
 }

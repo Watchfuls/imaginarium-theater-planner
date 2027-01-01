@@ -1,14 +1,37 @@
 {
   "source": "Fandom MediaWiki Action API (community-maintained season templates)",
-  "generatedAt": "2026-12-01T05:00:07Z",
+  "generatedAt": "2027-01-01T05:04:11.496Z",
   "current": {
+    "id": "2027-01-01",
+    "season": 31,
+    "startsAt": "2027-01-01T04:00:00.000Z",
+    "endsAt": "2027-02-01T03:59:59.000Z",
+    "elements": [
+      "Electro",
+      "Cryo",
+      "Anemo"
+    ],
+    "openingCharacters": [
+      "Yae Miko",
+      "Beidou",
+      "Sandrone",
+      "Charlotte",
+      "Mizuki",
+      "Jahoda"
+    ],
+    "specialGuests": [
+      "Nicole",
+      "Durin",
+      "Xilonen",
+      "Aino"
+    ],
     "bossStages": [
       {
         "act": 3,
         "bosses": [
           {
-            "name": "Experimental Field Generator",
-            "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/a/a9/Prototype_Cal._Breguet_Icon.png/revision/latest?cb=20230927021140"
+            "name": "Jadeplume Terrorshroom",
+            "iconUrl": null
           }
         ]
       },
@@ -16,8 +39,8 @@
         "act": 6,
         "bosses": [
           {
-            "name": "Veteran Arithmetic Enhancer Mek",
-            "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/a/a5/Arithmetic_Enhancer_Mek_Icon.png/revision/latest?cb=20230816022723"
+            "name": "Chimeric Winged Lion",
+            "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/f/fa/Chimeric_Winged_Lion_Icon.png/revision/latest?cb=20260810043855"
           }
         ]
       },
@@ -25,8 +48,8 @@
         "act": 8,
         "bosses": [
           {
-            "name": "Radiant Moongecko",
-            "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/2/20/Radiant_Moongecko_Icon.png/revision/latest?cb=20260225052747"
+            "name": "Wavebinder",
+            "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/3/32/Wavebinder_Icon.png/revision/latest?cb=20261104063219"
           }
         ]
       },
@@ -34,36 +57,13 @@
         "act": 10,
         "bosses": [
           {
-            "name": "Gluttonous Yumkasaur Mountain King",
-            "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/c/c2/Kongamato_Icon.png/revision/latest?cb=20240828020122"
+            "name": "Perpetual Mechanical Array",
+            "iconUrl": null
           }
         ]
       }
     ],
-    "sourceUrl": "https://genshin-impact.fandom.com/wiki/Imaginarium_Theater%2FSeasons%2F2026-12-01",
-    "id": "2026-12-01",
-    "season": 30,
-    "startsAt": "2026-12-01T04:00:00.000Z",
-    "endsAt": "2027-01-01T03:59:59.000Z",
-    "elements": [
-      "Pyro",
-      "Hydro",
-      "Geo"
-    ],
-    "openingCharacters": [
-      "Arlecchino",
-      "Bennett",
-      "Furina",
-      "Xingqiu",
-      "Navia",
-      "Illuga"
-    ],
-    "specialGuests": [
-      "Chasca",
-      "Varesa",
-      "Kinich",
-      "Iansan"
-    ]
+    "sourceUrl": ""
   },
   "next": null,
   "bossCatalog": [
@@ -533,5 +533,5 @@
       "iconUrl": "https://static.wikia.nocookie.net/gensin-impact/images/d/dd/Frost_Operative_Icon.png/revision/latest?cb=20230927021137"
     }
   ],
-  "nextUnavailableReason": null
+  "nextUnavailableReason": "The next season has not been announced."
 }
