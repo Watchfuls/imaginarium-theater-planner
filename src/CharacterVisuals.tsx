@@ -22,9 +22,10 @@ const CHARACTER_ICON_FILES: Record<string,string> = {
   'Hydro Traveler':'HydroTraveler_Icon.png',
   'Pyro Traveler':'PyroTraveler_Icon.png'
 };
+export const characterIconFile=(name:string)=>CHARACTER_ICON_FILES[name]??`${name.replace(/\s+/g,'_')}_Icon.webp`;
 export function CharacterIcon({name}:{name:string}){
   const [failed,setFailed]=useState(false);
-  const file=CHARACTER_ICON_FILES[name]??`${name.replace(/\s+/g,'_')}_Icon.webp`;
+  const file=characterIconFile(name);
   return <span className="character-icon">{failed?<span className="icon-fallback">{name.charAt(0)}</span>:<img loading="lazy" alt={name} src={`${import.meta.env.BASE_URL}icons/characters/${file}`} onError={()=>setFailed(true)}/>}</span>;
 }
 export function ElementBadge({element}:{element:Element}){

@@ -1,3 +1,4 @@
+import {characterIconFile} from './CharacterVisuals';
 import {canonicalEnemyName} from './enemyIdentity';
 import React from 'react';
 import published from './publishedActDetails';
@@ -67,13 +68,13 @@ function Recommendations({choice,ownership,compact=false}:{ownership:Ownership;c
     if(compact&&!choice.notableCharacters?.length&&!choice.recommendedElements?.length)return choice.keyRecommendations?.length?<KeyRecommendations items={choice.keyRecommendations}/>:null;
     if(compact&&choice.notableCharacters?.length)return <details className="planner-recommendation-dropdown" onKeyDown={event=>{if(event.key==='Escape'){event.currentTarget.open=false;event.currentTarget.querySelector('summary')?.focus();event.stopPropagation();}}} onBlur={event=>{if(!event.currentTarget.contains(event.relatedTarget as Node|null))event.currentTarget.open=false;}}>
       <summary aria-label="Show recommended characters"><Recommendations ownership={ownership} choice={{...choice,notableCharacters:undefined}}/>{!choice.keyRecommendations?.length&&!choice.recommendedElements?.length&&<span>Characters</span>}<span aria-hidden="true">▾</span></summary>
-      <div className="planner-character-panel"><strong>Recommended Characters</strong>{characters.map((character,index)=><div className={`planner-character-recommendation${ownershipClass(index)}`} key={character.name}><img src={`${import.meta.env.BASE_URL}icons/characters/${(character.name==='Itto'?'Arataki_Itto':character.name.replaceAll(' ','_'))}_Icon.webp`} alt="" width="32" height="32" loading="lazy"/><div><strong>{character.name}</strong>{character.reason&&<p>{character.reason}</p>}</div></div>)}</div>
+      <div className="planner-character-panel"><strong>Recommended Characters</strong>{characters.map((character,index)=><div className={`planner-character-recommendation${ownershipClass(index)}`} key={character.name}><img src={`${import.meta.env.BASE_URL}icons/characters/${characterIconFile(character.name)}`} alt="" width="32" height="32" loading="lazy"/><div><strong>{character.name}</strong>{character.reason&&<p>{character.reason}</p>}</div></div>)}</div>
     </details>;
     if(!choice.recommendedElements?.length&&!choice.keyRecommendations?.length&&!choice.notableCharacters?.length)return null;
     return <span className="planner-option-recommendations" aria-label="Recommendations">
       {!!choice.recommendedElements?.length&&<span className="key-recommendations">{choice.recommendedElements.map(element=><span className={`element ${element}`} key={element} title={`Recommended Element: ${element}`}><img className="element-icon" src={`${import.meta.env.BASE_URL}icons/elements/${element}_Icon.png`} alt="" width="16" height="16"/>{element}</span>)}</span>}
       {!!choice.keyRecommendations?.length&&<KeyRecommendations items={choice.keyRecommendations}/>}
-      {characters.map((character,index)=><span className={`planner-notable-character${ownershipClass(index)}`} key={character.name} title={`${character.name}: ${character.reason}`}><img src={`${import.meta.env.BASE_URL}icons/characters/${(character.name==='Itto'?'Arataki_Itto':character.name.replaceAll(' ','_'))}_Icon.webp`} alt="" width="24" height="24" loading="lazy"/>{character.name}</span>)}
+      {characters.map((character,index)=><span className={`planner-notable-character${ownershipClass(index)}`} key={character.name} title={`${character.name}: ${character.reason}`}><img src={`${import.meta.env.BASE_URL}icons/characters/${characterIconFile(character.name)}`} alt="" width="24" height="24" loading="lazy"/>{character.name}</span>)}
     </span>;
 }
 

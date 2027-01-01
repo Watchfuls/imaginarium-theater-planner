@@ -1,3 +1,4 @@
+import {CHARACTERS} from './characters.ts';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -44,4 +45,17 @@ test('public Season 31 has registered exact enemy IDs and excludes research payl
     for(const field of ['sources','status','inference','graphicSources'])assert.equal(e[field],undefined);
   }
   assert.doesNotMatch(JSON.stringify(data),/alioth|private-local|https:\/\//i);
+});
+
+
+test('Act 4 names eligible taunts, grouping options and the Aino Cryo Freeze pairing',()=>{
+ for(const mode of ['Normal','Hard','Visionary','Lunar']){
+  const act=data[mode]['4'];assert.deepEqual(act.keyRecommendations.map(x=>x.label),['Taunts','CC / Grouping','Freeze']);
+  const names=act.notableCharacters.map(x=>x.name);
+  for(const name of ['Ganyu','Lynette','Ororon','Alyosha','Kazuha','Venti','Sucrose','Aino','Charlotte']){
+   assert.ok(names.includes(name),mode+' '+name);
+   const character=CHARACTERS.find(c=>c.name===name);assert.ok(character,name);
+   assert.ok(lineups.current.elements.includes(character.element)||lineups.current.specialGuests.includes(name),name+' is ineligible');
+  }
+ }
 });

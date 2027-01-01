@@ -267,11 +267,6 @@
                 "30805"
               ],
               "enemies": "",
-              "keyRecommendations": [
-                {
-                  "label": "Taunts"
-                }
-              ],
               "resistances": "",
               "requirements": "Clear: Protect the Ley Line Monolith until the 3m countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
               "notes": "",
@@ -288,11 +283,6 @@
                 "51328"
               ],
               "enemies": "",
-              "keyRecommendations": [
-                {
-                  "label": "Taunts"
-                }
-              ],
               "resistances": "",
               "requirements": "Clear: Protect the Ley Line Monolith until the 4m 10s countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
               "notes": "",
@@ -313,11 +303,6 @@
                 "10104"
               ],
               "enemies": "",
-              "keyRecommendations": [
-                {
-                  "label": "Taunts"
-                }
-              ],
               "resistances": "Wooden Shieldwall Mitachurl: Physical 30%.\nGeo Samachurl: Geo 50%.\nHydro Hilichurl Rogue: Hydro 50%.",
               "requirements": "Clear: Protect the Ley Line Monolith until the 4m countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
               "notes": "",
@@ -328,6 +313,50 @@
           "keyRecommendations": [
             {
               "label": "Taunts"
+            },
+            {
+              "label": "CC / Grouping"
+            },
+            {
+              "label": "Freeze"
+            }
+          ],
+          "notableCharacters": [
+            {
+              "name": "Ganyu",
+              "reason": "Taunt: her Elemental Skill leaves an Ice Lotus that attracts nearby opponents."
+            },
+            {
+              "name": "Lynette",
+              "reason": "Taunt: her Elemental Burst creates a Bogglecat Box that attracts nearby opponents."
+            },
+            {
+              "name": "Ororon",
+              "reason": "Taunt: his Elemental Burst creates a Supersonic Oculus that attracts nearby opponents."
+            },
+            {
+              "name": "Alyosha",
+              "reason": "Taunt: his Elemental Burst creates a Fulgurite Hunting Field that attracts nearby opponents."
+            },
+            {
+              "name": "Kazuha",
+              "reason": "Crowd control / grouping: pulls susceptible attackers together, offering a strong alternative to taunts."
+            },
+            {
+              "name": "Venti",
+              "reason": "Crowd control / grouping: his Elemental Burst gathers susceptible attackers, offering a strong alternative to taunts."
+            },
+            {
+              "name": "Sucrose",
+              "reason": "Crowd control / grouping: gathers susceptible attackers, offering a strong alternative to taunts."
+            },
+            {
+              "name": "Aino",
+              "reason": "Freeze: pair her Hydro application with a Cryo character to control freezable attackers."
+            },
+            {
+              "name": "Charlotte",
+              "reason": "Freeze: this opening Cryo character can be paired with Aino to control freezable attackers."
             }
           ]
         },
@@ -557,11 +586,6 @@
                 "30805"
               ],
               "enemies": "",
-              "keyRecommendations": [
-                {
-                  "label": "Taunts"
-                }
-              ],
               "resistances": "",
               "requirements": "Clear: Protect the Ley Line Monolith until the 3m countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
               "notes": "",
@@ -578,11 +602,6 @@
                 "51328"
               ],
               "enemies": "",
-              "keyRecommendations": [
-                {
-                  "label": "Taunts"
-                }
-              ],
               "resistances": "",
               "requirements": "Clear: Protect the Ley Line Monolith until the 4m 10s countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
               "notes": "",
@@ -603,11 +622,6 @@
                 "10104"
               ],
               "enemies": "",
-              "keyRecommendations": [
-                {
-                  "label": "Taunts"
-                }
-              ],
               "resistances": "Wooden Shieldwall Mitachurl: Physical 30%.\nGeo Samachurl: Geo 50%.\nHydro Hilichurl Rogue: Hydro 50%.",
               "requirements": "Clear: Protect the Ley Line Monolith until the 4m countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
               "notes": "",
@@ -618,6 +632,50 @@
           "keyRecommendations": [
             {
               "label": "Taunts"
+            },
+            {
+              "label": "CC / Grouping"
+            },
+            {
+              "label": "Freeze"
+            }
+          ],
+          "notableCharacters": [
+            {
+              "name": "Ganyu",
+              "reason": "Taunt: her Elemental Skill leaves an Ice Lotus that attracts nearby opponents."
+            },
+            {
+              "name": "Lynette",
+              "reason": "Taunt: her Elemental Burst creates a Bogglecat Box that attracts nearby opponents."
+            },
+            {
+              "name": "Ororon",
+              "reason": "Taunt: his Elemental Burst creates a Supersonic Oculus that attracts nearby opponents."
+            },
+            {
+              "name": "Alyosha",
+              "reason": "Taunt: his Elemental Burst creates a Fulgurite Hunting Field that attracts nearby opponents."
+            },
+            {
+              "name": "Kazuha",
+              "reason": "Crowd control / grouping: pulls susceptible attackers together, offering a strong alternative to taunts."
+            },
+            {
+              "name": "Venti",
+              "reason": "Crowd control / grouping: his Elemental Burst gathers susceptible attackers, offering a strong alternative to taunts."
+            },
+            {
+              "name": "Sucrose",
+              "reason": "Crowd control / grouping: gathers susceptible attackers, offering a strong alternative to taunts."
+            },
+            {
+              "name": "Aino",
+              "reason": "Freeze: pair her Hydro application with a Cryo character to control freezable attackers."
+            },
+            {
+              "name": "Charlotte",
+              "reason": "Freeze: this opening Cryo character can be paired with Aino to control freezable attackers."
             }
           ]
         },
@@ -919,11 +977,6 @@
                 "30805"
               ],
               "enemies": "",
-              "keyRecommendations": [
-                {
-                  "label": "Taunts"
-                }
-              ],
               "resistances": "",
               "requirements": "Clear: Protect the Ley Line Monolith until the 3m countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
               "notes": "",
@@ -940,11 +993,6 @@
                 "51328"
               ],
               "enemies": "",
-              "keyRecommendations": [
-                {
-                  "label": "Taunts"
-                }
-              ],
               "resistances": "",
               "requirements": "Clear: Protect the Ley Line Monolith until the 4m 10s countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
               "notes": "",
@@ -965,11 +1013,6 @@
                 "10104"
               ],
               "enemies": "",
-              "keyRecommendations": [
-                {
-                  "label": "Taunts"
-                }
-              ],
               "resistances": "Wooden Shieldwall Mitachurl: Physical 30%.\nGeo Samachurl: Geo 50%.\nHydro Hilichurl Rogue: Hydro 50%.",
               "requirements": "Clear: Protect the Ley Line Monolith until the 4m countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
               "notes": "",
@@ -980,6 +1023,50 @@
           "keyRecommendations": [
             {
               "label": "Taunts"
+            },
+            {
+              "label": "CC / Grouping"
+            },
+            {
+              "label": "Freeze"
+            }
+          ],
+          "notableCharacters": [
+            {
+              "name": "Ganyu",
+              "reason": "Taunt: her Elemental Skill leaves an Ice Lotus that attracts nearby opponents."
+            },
+            {
+              "name": "Lynette",
+              "reason": "Taunt: her Elemental Burst creates a Bogglecat Box that attracts nearby opponents."
+            },
+            {
+              "name": "Ororon",
+              "reason": "Taunt: his Elemental Burst creates a Supersonic Oculus that attracts nearby opponents."
+            },
+            {
+              "name": "Alyosha",
+              "reason": "Taunt: his Elemental Burst creates a Fulgurite Hunting Field that attracts nearby opponents."
+            },
+            {
+              "name": "Kazuha",
+              "reason": "Crowd control / grouping: pulls susceptible attackers together, offering a strong alternative to taunts."
+            },
+            {
+              "name": "Venti",
+              "reason": "Crowd control / grouping: his Elemental Burst gathers susceptible attackers, offering a strong alternative to taunts."
+            },
+            {
+              "name": "Sucrose",
+              "reason": "Crowd control / grouping: gathers susceptible attackers, offering a strong alternative to taunts."
+            },
+            {
+              "name": "Aino",
+              "reason": "Freeze: pair her Hydro application with a Cryo character to control freezable attackers."
+            },
+            {
+              "name": "Charlotte",
+              "reason": "Freeze: this opening Cryo character can be paired with Aino to control freezable attackers."
             }
           ]
         },
@@ -1367,11 +1454,6 @@
                 "30805"
               ],
               "enemies": "",
-              "keyRecommendations": [
-                {
-                  "label": "Taunts"
-                }
-              ],
               "resistances": "",
               "requirements": "Clear: Protect the Ley Line Monolith until the 3m countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
               "notes": "",
@@ -1388,11 +1470,6 @@
                 "51328"
               ],
               "enemies": "",
-              "keyRecommendations": [
-                {
-                  "label": "Taunts"
-                }
-              ],
               "resistances": "",
               "requirements": "Clear: Protect the Ley Line Monolith until the 4m 10s countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
               "notes": "",
@@ -1413,11 +1490,6 @@
                 "10104"
               ],
               "enemies": "",
-              "keyRecommendations": [
-                {
-                  "label": "Taunts"
-                }
-              ],
               "resistances": "Wooden Shieldwall Mitachurl: Physical 30%.\nGeo Samachurl: Geo 50%.\nHydro Hilichurl Rogue: Hydro 50%.",
               "requirements": "Clear: Protect the Ley Line Monolith until the 4m countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
               "notes": "",
@@ -1428,6 +1500,50 @@
           "keyRecommendations": [
             {
               "label": "Taunts"
+            },
+            {
+              "label": "CC / Grouping"
+            },
+            {
+              "label": "Freeze"
+            }
+          ],
+          "notableCharacters": [
+            {
+              "name": "Ganyu",
+              "reason": "Taunt: her Elemental Skill leaves an Ice Lotus that attracts nearby opponents."
+            },
+            {
+              "name": "Lynette",
+              "reason": "Taunt: her Elemental Burst creates a Bogglecat Box that attracts nearby opponents."
+            },
+            {
+              "name": "Ororon",
+              "reason": "Taunt: his Elemental Burst creates a Supersonic Oculus that attracts nearby opponents."
+            },
+            {
+              "name": "Alyosha",
+              "reason": "Taunt: his Elemental Burst creates a Fulgurite Hunting Field that attracts nearby opponents."
+            },
+            {
+              "name": "Kazuha",
+              "reason": "Crowd control / grouping: pulls susceptible attackers together, offering a strong alternative to taunts."
+            },
+            {
+              "name": "Venti",
+              "reason": "Crowd control / grouping: his Elemental Burst gathers susceptible attackers, offering a strong alternative to taunts."
+            },
+            {
+              "name": "Sucrose",
+              "reason": "Crowd control / grouping: gathers susceptible attackers, offering a strong alternative to taunts."
+            },
+            {
+              "name": "Aino",
+              "reason": "Freeze: pair her Hydro application with a Cryo character to control freezable attackers."
+            },
+            {
+              "name": "Charlotte",
+              "reason": "Freeze: this opening Cryo character can be paired with Aino to control freezable attackers."
             }
           ]
         },
