@@ -3211,7 +3211,7 @@
               "resistances": "Rugged Elder Leshy: Pyro -20%; Dendro 30%; Geo 30%.\nRugged Elder Leshy: While rooted: Pyro -220%.\nJuvenile Tree Segment: Pyro -20%; Dendro 20%; Geo 20%.",
               "requirements": "Clear: Defeat 2 Bounties within 1m 50s.\nStar Challenge: Complete the main objective within 1m 15s.\nActive enemies: 4.",
               "notes": "",
-              "mechanics": "Rugged Elder Leshy: While rooted, it forms a Ward and attempts to heal. Stellar Glimmer interrupts this healing without requiring the Ward to be destroyed.",
+              "mechanics": "Rugged Elder Leshy: While rooted, it forms a Ward and attempts to restore approximately 33% of its maximum HP. Stellar Glimmer interrupts this healing without requiring the Ward to be destroyed.",
               "stageEffects": ""
             },
             {
