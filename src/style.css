@@ -655,3 +655,7 @@ button:focus-visible{outline:2px solid var(--ink-e5cf9f);outline-offset:3px}
 .app-header header>.header-right{display:flex;flex-direction:column;align-items:flex-end;gap:12px;flex-shrink:0}
 .app-header header .related-sites{justify-self:auto;font-size:12px}
 @media(max-width:700px){.app-header header{flex-direction:column}.app-header header>.header-right{align-items:flex-start;gap:8px}.app-header header .related-sites{font-size:11px}}
+
+/* Keep cast status and filters available while browsing the roster. */
+.chosen-roster-header{position:sticky;top:0;z-index:5;padding-bottom:12px;background:var(--ink-151b2a);border-bottom:1px solid var(--ink-30384d)}
+@media(max-width:900px){.chosen-roster-header{top:var(--app-header-height,0px)}}

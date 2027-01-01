@@ -722,6 +722,7 @@ return <main><SiteHeader stickyHeaderRef={stickyHeaderRef} step={step} canContin
   </div>
   <div className="planner-layout">
     <section className="chosen-section">
+      <div className="chosen-roster-header">
       <div className="sectionhead"><div><h3 className={`cast-count ${castStatus}`}>Chosen ({chosen.length}/{requirement.cap})</h3><div className={`cast-status ${castStatus}`} role="status"><strong>{chosenForRequirement}/{requirement.minimum} toward entry minimum</strong><p>{castMessage}</p></div><p>Supporting characters use a cast slot but do not count toward the entry minimum. Assigning every act does not replace this requirement.</p></div></div>
       <div className="chosen-filters">
         <input aria-label="Search chosen characters" placeholder="Search characters…" value={chosenSearch} onChange={event=>setChosenSearch(event.target.value)}/>
@@ -735,6 +736,7 @@ return <main><SiteHeader stickyHeaderRef={stickyHeaderRef} step={step} canContin
         </div>
         <div className="chosen-rarity-filters"><button type="button" className={chosenSelectedOnly?'selected':''} aria-pressed={chosenSelectedOnly} onClick={()=>setChosenSelectedOnly(current=>!current)}>Selected</button></div>
         </div>
+      </div>
       </div>
       <h4 className="chosen-group-title">Opening Characters ({plannerCharacters.filter(character=>openingNames.has(character.name)).length}/6)</h4>
       <div className="characters chosen-grid opening-grid">{sortCharacters(filteredPlannerCharacters.filter(character=>openingNames.has(character.name)),plannerCharacterOrder,selectedOpening).map(renderPlannerCharacter)}</div>
