@@ -103,7 +103,7 @@ function EnemyDetails({value,requirements,enemiesByIdMap}:{value:string;requirem
   const waves=lines.filter(line=>/^Wave \d+:/i.test(line));
   const total=value.match(/(\d+) enem(?:y|ies) (?:total|in (?:one|1) wave)/i)?.[1];
   const waveCount=waves.length||(/in (?:one|1) wave/i.test(value)?1:undefined);
-  const summary=[total?total+' '+(total==='1'?'Enemy':'Enemies'):null,waveCount?waveCount+' '+(waveCount===1?'Wave':'Waves'):null].filter(Boolean).join(' | ');
+  const summary=[total?total+' '+(total==='1'?'Enemy':'Enemies'):null,waveCount?waveCount+' '+(waveCount===1?'Wave':'Waves')+(/Repeat Waves/i.test(value)?' per Cycle':''):null].filter(Boolean).join(' | ');
   const details=[...lines.filter(line=>!/^\d+ enemies total\.?$/i.test(line)),...splitChallengeRequirements(requirements).details];
   if(!summary&&!details.length)return null;
   return <div className="act-detail-field act-enemy-details"><strong>Details</strong>{summary&&<div className="act-wave-summary">{summary}</div>}{details.map((line,index)=><div key={index} className="act-wave-row"><EnemyWaveText value={line.replace(/^\d+ enemies in (?:one|1) wave[^:]*:\s*/i,'Wave 1: ').replace(/\.$/,'')} enemiesByIdMap={enemiesByIdMap}/></div>)}</div>;
@@ -231,13 +231,14 @@ export function ActDetails({seasons,now,bossesForAct,difficulty,onDifficultyChan
         const actKey=`${season.season}-${difficulty}-${number}`;
         const actLabel=number>10?`Arcana ${number-10} · Arcanum Challenge`:`Act ${number}`;
         const actCollapsed=!editing&&Boolean(collapsedActs[actKey]);
-        const sharedThunder=[1,2].includes(number)&&act.encounters.length>0&&act.encounters.every(encounter=>/Treacherous Thunder/.test(encounter.stageEffects??''));
+        const thunderChoices=act.encounters.flatMap((encounter,index)=>/Treacherous Thunder/.test(encounter.stageEffects??'')?[index+1]:[]);
+        const sharedThunder=[1,2].includes(number)&&thunderChoices.length>0;
         return <article id={`act-details-act-${number}`} tabIndex={-1} className={`act-detail-card${actCollapsed?' is-collapsed':''}`} key={actKey}>
           <div className="act-detail-heading"><button type="button" className="details-toggle" disabled={editing} aria-label={`${actCollapsed?'Expand':'Collapse'} ${actLabel}`} aria-expanded={!actCollapsed} aria-controls={`act-content-${actKey}`} onClick={()=>setCollapsedActs(current=>({...current,[actKey]:!actCollapsed}))}><span aria-hidden="true">{actCollapsed?'▸':'▾'}</span></button><h3>{actLabel}</h3>{headingBosses.length>0&&<span className="act-objective">Boss</span>}{act.level!==undefined&&<span className="act-level">Level {act.level}</span>}</div>
           <div id={`act-content-${actKey}`}>
           {!actCollapsed&&bosses.length>0&&!act.encounters.some(encounter=>encounterEnemyIds(encounter).length)&&<div><strong>Bosses</strong>{bosses.map((boss,index)=><a className="boss-preview-entry" key={index} href={`https://genshin-impact.fandom.com/wiki/${encodeURIComponent(boss.name.replaceAll(' ','_'))}`} target="_blank" rel="noreferrer" title={`View ${boss.name} on Fandom`}>{bossPortrait(boss.name,boss.iconUrl)&&<img src={bossPortrait(boss.name,boss.iconUrl)} alt="" loading="lazy"/>}<span>{boss.name}</span></a>)}</div>}
           {!actCollapsed&&field('Act Requirements',editing?act.requirements:playerActRequirements(act.requirements),value=>update(number,{...act,requirements:value}))}
-          {!actCollapsed&&!editing&&sharedThunder&&<div className="act-detail-field act-shared-stage-effect"><strong>Stage Effect · All Choices</strong><p><strong>Treacherous Thunder:</strong> Thunder starts roughly 5–15s after the star time limit, then escalates about every 15s up to Level V.</p></div>}
+          {!actCollapsed&&!editing&&sharedThunder&&<div className="act-detail-field act-shared-stage-effect"><strong>Stage Effect · All Choices</strong><p><strong>Treacherous Thunder:</strong> After a delay, thunder periodically strikes characters.</p></div>}
           {!actCollapsed&&!!act.keyRecommendations?.length&&<div className="act-recommended-elements"><strong>Key Recommendation</strong><KeyRecommendations items={act.keyRecommendations}/></div>}
           {!actCollapsed&&!!act.notableCharacters?.length&&<NotableCharacters characters={act.notableCharacters}/>}
           {!act.encounters.length&&<p>No encounter choices recorded yet.</p>}

@@ -199,7 +199,14 @@ boilerplate; retain provenance and uncertainty in the repository research.
 Only show additional Stage Effects for Elite Assault and Lunar challenge stages.
 When Treacherous Thunder is recorded for all choices in Acts 1 and 2, show it
 once as a shared act-level effect, explicitly stating that it begins after a
-delay. Keep additional elite hazards within the corresponding choice.
+delay. For Treacherous Thunder, prefer timing-neutral public wording:
+"After a delay, thunder periodically strikes characters." Leave the onset
+unspecified unless a rough observed estimate is useful. Do not imply that the
+repeat interval or duration varies between encounters; the user identifies the
+onset as the variable of interest. Do not request precise first-strike timing,
+repeat intervals, or total duration from the user. Preserve existing verified
+measurements in the research records without making further measurement a
+completion requirement. Keep additional elite hazards within the corresponding choice.
 Do not invent missing counts or wave orders to fill the compact summary.
 
 Do not display enemy HP values in Act Details, including boss cards or clear

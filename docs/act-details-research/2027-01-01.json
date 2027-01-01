@@ -3,9 +3,9 @@
     "31": {
       "Easy": {
         "1": {
+          "level": 75,
           "requirements": "",
           "notes": "",
-          "level": 75,
           "encounters": [
             {
               "name": "Normal - Winged Dendroshroom + Grounded Hydroshroom",
@@ -20,7 +20,7 @@
                 "61204",
                 "60904"
               ],
-              "enemies": "18 enemies total.\nWave 1: 1 x Winged Dendroshroom + 1 x Grounded Hydroshroom + 2 x Floating Dendro Fungus + 2 x Whirling Pyro Fungus.\nWave 2: 1 x Winged Cryoshroom + 1 x Grounded Hydroshroom + 2 x Whirling Cryo Fungus + 2 x Floating Hydro Fungus.\nWave 3: 1 x Winged Dendroshroom + 1 x Winged Cryoshroom + 1 x Grounded Geoshroom + 1 x Grounded Hydroshroom + 2 x Whirling Electro Fungus.",
+              "enemies": "18 enemies total.\nWave 1: 1 x Winged Dendroshroom + 1 x Grounded Hydroshroom + 2 x Whirling Pyro Fungus + 2 x Floating Dendro Fungus.\nWave 2: 1 x Grounded Hydroshroom + 1 x Winged Cryoshroom + 2 x Whirling Cryo Fungus + 2 x Floating Hydro Fungus.\nWave 3: 1 x Grounded Hydroshroom + 1 x Winged Cryoshroom + 1 x Winged Dendroshroom + 1 x Grounded Geoshroom + 2 x Whirling Electro Fungus.",
               "resistances": "Winged Dendroshroom: Dendro 40%.\nWinged Cryoshroom: Cryo 30%; Dendro 30%.\nGrounded Geoshroom: Dendro 30%; Geo 30%.\nGrounded Hydroshroom: Hydro 30%; Dendro 30%.\nFloating Dendro Fungus: Dendro 25%.\nWhirling Pyro Fungus: Pyro 20%; Dendro 20%.\nWhirling Cryo Fungus: Cryo 20%; Dendro 20%.\nFloating Hydro Fungus: Hydro 20%; Dendro 20%.\nWhirling Electro Fungus: Electro 20%; Dendro 20%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.",
               "notes": "",
@@ -36,8 +36,14 @@
               "resistances": "Chimeric Skorp: Dendro 30%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.",
               "notes": "",
-              "mechanics": "",
-              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+              "mechanics": "Chimeric Skorp: Stellar Glimmer interrupts the culmination of its claw or tail attack, causing that attack to fail and generating 3 Dendro particles. Once an attack has failed this way, the Skorp cannot perform that attack again. This interruption does not change the damage it takes.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters.",
+              "keyRecommendations": [
+                {
+                  "label": "Stellar Glimmer",
+                  "icon": "stellarGlimmer"
+                }
+              ]
             },
             {
               "name": "Elite Assault - Ruin Grader + Ruin Destroyer",
@@ -51,16 +57,16 @@
               "battleType": "Elite Assault",
               "resistances": "Ruin Grader: Physical 70%.\nRuin Destroyer: Physical 30%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 25s.",
-              "notes": "",
+              "notes": "Run directly toward the Ruin Grader at the start so it does not distance itself.",
               "mechanics": "",
               "stageEffects": "Enemy En Garde: Nearby enemies gain 50% ATK and 30% Physical and elemental RES while inside the buff radius."
             }
           ]
         },
         "2": {
+          "level": 75,
           "requirements": "",
           "notes": "",
-          "level": 75,
           "encounters": [
             {
               "name": "Normal - Hydro Hilichurl Rogue + Secret Source Automaton: Hunter-Seeker",
@@ -108,9 +114,9 @@
           ]
         },
         "3": {
+          "level": 80,
           "requirements": "",
           "notes": "",
-          "level": 80,
           "encounters": [
             {
               "name": "Climactic Showdown - Jadeplume Terrorshroom",
@@ -129,9 +135,9 @@
       },
       "Normal": {
         "1": {
+          "level": 80,
           "requirements": "",
           "notes": "",
-          "level": 80,
           "encounters": [
             {
               "name": "Normal - Winged Dendroshroom + Grounded Hydroshroom",
@@ -146,7 +152,7 @@
                 "61204",
                 "60904"
               ],
-              "enemies": "18 enemies total.\nWave 1: 1 x Winged Dendroshroom + 1 x Grounded Hydroshroom + 2 x Floating Dendro Fungus + 2 x Whirling Pyro Fungus.\nWave 2: 1 x Winged Cryoshroom + 1 x Grounded Hydroshroom + 2 x Whirling Cryo Fungus + 2 x Floating Hydro Fungus.\nWave 3: 1 x Winged Dendroshroom + 1 x Winged Cryoshroom + 1 x Grounded Geoshroom + 1 x Grounded Hydroshroom + 2 x Whirling Electro Fungus.",
+              "enemies": "18 enemies total.\nWave 1: 1 x Winged Dendroshroom + 1 x Grounded Hydroshroom + 2 x Whirling Pyro Fungus + 2 x Floating Dendro Fungus.\nWave 2: 1 x Grounded Hydroshroom + 1 x Winged Cryoshroom + 2 x Whirling Cryo Fungus + 2 x Floating Hydro Fungus.\nWave 3: 1 x Grounded Hydroshroom + 1 x Winged Cryoshroom + 1 x Winged Dendroshroom + 1 x Grounded Geoshroom + 2 x Whirling Electro Fungus.",
               "resistances": "Winged Dendroshroom: Dendro 40%.\nWinged Cryoshroom: Cryo 30%; Dendro 30%.\nGrounded Geoshroom: Dendro 30%; Geo 30%.\nGrounded Hydroshroom: Hydro 30%; Dendro 30%.\nFloating Dendro Fungus: Dendro 25%.\nWhirling Pyro Fungus: Pyro 20%; Dendro 20%.\nWhirling Cryo Fungus: Cryo 20%; Dendro 20%.\nFloating Hydro Fungus: Hydro 20%; Dendro 20%.\nWhirling Electro Fungus: Electro 20%; Dendro 20%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.",
               "notes": "",
@@ -162,8 +168,14 @@
               "resistances": "Chimeric Skorp: Dendro 30%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.",
               "notes": "",
-              "mechanics": "",
-              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+              "mechanics": "Chimeric Skorp: Stellar Glimmer interrupts the culmination of its claw or tail attack, causing that attack to fail and generating 3 Dendro particles. Once an attack has failed this way, the Skorp cannot perform that attack again. This interruption does not change the damage it takes.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters.",
+              "keyRecommendations": [
+                {
+                  "label": "Stellar Glimmer",
+                  "icon": "stellarGlimmer"
+                }
+              ]
             },
             {
               "name": "Elite Assault - Ruin Grader + Ruin Destroyer",
@@ -177,16 +189,16 @@
               "battleType": "Elite Assault",
               "resistances": "Ruin Grader: Physical 70%.\nRuin Destroyer: Physical 30%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 25s.",
-              "notes": "",
+              "notes": "Run directly toward the Ruin Grader at the start so it does not distance itself.",
               "mechanics": "",
               "stageEffects": "Enemy En Garde: Nearby enemies gain 50% ATK and 30% Physical and elemental RES while inside the buff radius."
             }
           ]
         },
         "2": {
+          "level": 80,
           "requirements": "",
           "notes": "",
-          "level": 80,
           "encounters": [
             {
               "name": "Normal - Hydro Hilichurl Rogue + Secret Source Automaton: Hunter-Seeker",
@@ -234,9 +246,9 @@
           ]
         },
         "3": {
+          "level": 85,
           "requirements": "",
           "notes": "",
-          "level": 85,
           "encounters": [
             {
               "name": "Climactic Showdown - Jadeplume Terrorshroom",
@@ -253,63 +265,7 @@
           ]
         },
         "4": {
-          "requirements": "",
-          "notes": "",
           "level": 85,
-          "encounters": [
-            {
-              "name": "Defense Sequence - Force Recon Scout Landcruiser + Close Combat Storm Landcruiser",
-              "enemyIds": [
-                "30804",
-                "30801",
-                "30803",
-                "30802",
-                "30805"
-              ],
-              "enemies": "",
-              "resistances": "",
-              "requirements": "Clear: Protect the Ley Line Monolith until the 3m countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
-              "notes": "",
-              "mechanics": "",
-              "stageEffects": ""
-            },
-            {
-              "name": "Defense Sequence - Volkodlak Lobber + Volkodlak Sharpshooter",
-              "enemyIds": [
-                "51310",
-                "51316",
-                "51314",
-                "51312",
-                "51328"
-              ],
-              "enemies": "",
-              "resistances": "",
-              "requirements": "Clear: Protect the Ley Line Monolith until the 4m 10s countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
-              "notes": "",
-              "mechanics": "",
-              "stageEffects": ""
-            },
-            {
-              "name": "High-Pressure Defense - Wooden Shield Hilichurl Guard + Pyro Hilichurl Shooter",
-              "enemyIds": [
-                "10103",
-                "10105",
-                "10110",
-                "10201",
-                "10109",
-                "10304",
-                "10107",
-                "10402",
-                "10104"
-              ],
-              "enemies": "",
-              "resistances": "Wooden Shieldwall Mitachurl: Physical 30%.\nGeo Samachurl: Geo 50%.\nHydro Hilichurl Rogue: Hydro 50%.",
-              "requirements": "Clear: Protect the Ley Line Monolith until the 4m countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
-              "notes": "",
-              "mechanics": "",
-              "stageEffects": ""
-            }
-          ],
           "keyRecommendations": [
             {
               "label": "Taunts"
@@ -358,12 +314,95 @@
               "name": "Charlotte",
               "reason": "Freeze: this opening Cryo character can be paired with Aino to control freezable attackers."
             }
+          ],
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Defense Sequence - Force Recon Scout Landcruiser + Close Combat Storm Landcruiser",
+              "enemyIds": [
+                "30804",
+                "30801",
+                "30803",
+                "30802",
+                "30805"
+              ],
+              "enemies": "",
+              "resistances": "",
+              "requirements": "Clear: Protect the Ley Line Monolith until the 3m countdown ends; each defeat removes 5s.\nStar Challenge: Keep the Monolith at 35% HP or above.\nActive enemies: 3.",
+              "notes": "Not recommended: these heavy enemies resist interruption and crowd control. Taunts can help, but distracting them is difficult. Melee enemies move toward the Monolith while ranged enemies remain spread out at a distance.",
+              "mechanics": "",
+              "stageEffects": "",
+              "keyRecommendations": [
+                {
+                  "label": "Taunts"
+                },
+                {
+                  "label": "CC / Grouping",
+                  "avoid": true
+                }
+              ],
+              "notableCharacters": [
+                {
+                  "name": "Ganyu",
+                  "reason": "Taunt: her Elemental Skill leaves an Ice Lotus that attracts nearby opponents."
+                },
+                {
+                  "name": "Lynette",
+                  "reason": "Taunt: her Elemental Burst creates a Bogglecat Box that attracts nearby opponents."
+                },
+                {
+                  "name": "Ororon",
+                  "reason": "Taunt: his Elemental Burst creates a Supersonic Oculus that attracts nearby opponents."
+                },
+                {
+                  "name": "Alyosha",
+                  "reason": "Taunt: his Elemental Burst creates a Fulgurite Hunting Field that attracts nearby opponents."
+                }
+              ]
+            },
+            {
+              "name": "Defense Sequence - Volkodlak Lobber + Volkodlak Sharpshooter",
+              "enemyIds": [
+                "51310",
+                "51316",
+                "51314",
+                "51312",
+                "51328"
+              ],
+              "enemies": "",
+              "resistances": "",
+              "requirements": "Clear: Protect the Ley Line Monolith until the 4m 10s countdown ends; each defeat removes 5s.\nStar Challenge: Keep the Monolith at 35% HP or above.\nActive enemies: 5.",
+              "notes": "",
+              "mechanics": "",
+              "stageEffects": ""
+            },
+            {
+              "name": "High-Pressure Defense - Wooden Shield Hilichurl Guard + Pyro Hilichurl Shooter",
+              "enemyIds": [
+                "10103",
+                "10105",
+                "10110",
+                "10201",
+                "10109",
+                "10304",
+                "10107",
+                "10402",
+                "10104"
+              ],
+              "enemies": "",
+              "resistances": "Wooden Shieldwall Mitachurl: Physical 30%.\nGeo Samachurl: Geo 50%.\nHydro Hilichurl Rogue: Hydro 50%.",
+              "requirements": "Clear: Protect the Ley Line Monolith until the 4m countdown ends; each defeat removes 3s.\nStar Challenge: Keep the Monolith at 35% HP or above.\nActive enemies: 5.",
+              "notes": "",
+              "mechanics": "",
+              "stageEffects": ""
+            }
           ]
         },
         "5": {
+          "level": 85,
           "requirements": "",
           "notes": "",
-          "level": 85,
           "encounters": [
             {
               "name": "Normal - Ruin Guard + Ruin Grader",
@@ -371,9 +410,9 @@
                 "40101",
                 "40103"
               ],
-              "enemies": "",
+              "enemies": "Wave 1: 2 x Ruin Guard.\nWave 2: 2 x Ruin Grader.\nRepeat Waves 1-2.",
               "resistances": "Ruin Guard: Physical 70%.\nRuin Grader: Physical 70%.",
-              "requirements": "Clear: Defeat at least 5 opponents within 2m.\nStar Challenge: Defeat 7 opponents.",
+              "requirements": "Clear: Defeat at least 5 opponents within 2m.\nStar Challenge: Defeat 7 opponents.\nActive enemies: 2.",
               "notes": "",
               "mechanics": "",
               "stageEffects": ""
@@ -387,7 +426,7 @@
                 "108",
                 "110"
               ],
-              "enemies": "",
+              "enemies": "Wave 1: 6 x Rockfond Rifthound Whelp.\nWave 2: 6 x Rockfond Rifthound Whelp.\nWave 3: 1 x Large Cryo Slime + 4 x Cryo Slime.\nWave 4: 1 x Large Hydro Slime + 4 x Hydro Slime.\nWave 5: 2 x Large Hydro Slime + 2 x Cryo Slime.\nRepeat Waves 1-5.",
               "keyRecommendations": [
                 {
                   "label": "Healing"
@@ -410,7 +449,7 @@
               "enemies": "",
               "battleType": "Elite Assault",
               "resistances": "Kairagi: Fiery Might: Physical -20%.\nKairagi: Dancing Thunder: Physical -20%.\nNobushi: Hitsukeban: Physical -20%.\nNobushi: Kikouban: Physical -20%.",
-              "requirements": "Clear: Defeat at least 12 opponents within 2m.\nStar Challenge: Defeat 15 opponents.",
+              "requirements": "Clear: Defeat at least 12 opponents within 2m.\nStar Challenge: Defeat 15 opponents.\nActive enemies: 3.",
               "notes": "",
               "mechanics": "Kairagi: Fiery Might: When another Kairagi is defeated, the survivor can heal 50% of its maximum HP and become immune to Freeze and petrification. Defeat the pair close together in time.\nKairagi: Dancing Thunder: When another Kairagi is defeated, the survivor can heal 50% of its maximum HP and become immune to Freeze and petrification. Defeat the pair close together in time.",
               "stageEffects": "Desolation: A pursuing Dendro cluster damages characters or enemies it touches. It shrinks and loses damage while gaining speed."
@@ -418,9 +457,9 @@
           ]
         },
         "6": {
+          "level": 90,
           "requirements": "",
           "notes": "",
-          "level": 90,
           "encounters": [
             {
               "name": "Climactic Showdown - Chimeric Winged Lion",
@@ -448,9 +487,9 @@
       },
       "Hard": {
         "1": {
+          "level": 85,
           "requirements": "",
           "notes": "",
-          "level": 85,
           "encounters": [
             {
               "name": "Normal - Winged Dendroshroom + Grounded Hydroshroom",
@@ -465,7 +504,7 @@
                 "61204",
                 "60904"
               ],
-              "enemies": "18 enemies total.\nWave 1: 1 x Winged Dendroshroom + 1 x Grounded Hydroshroom + 2 x Floating Dendro Fungus + 2 x Whirling Pyro Fungus.\nWave 2: 1 x Winged Cryoshroom + 1 x Grounded Hydroshroom + 2 x Whirling Cryo Fungus + 2 x Floating Hydro Fungus.\nWave 3: 1 x Winged Dendroshroom + 1 x Winged Cryoshroom + 1 x Grounded Geoshroom + 1 x Grounded Hydroshroom + 2 x Whirling Electro Fungus.",
+              "enemies": "18 enemies total.\nWave 1: 1 x Winged Dendroshroom + 1 x Grounded Hydroshroom + 2 x Whirling Pyro Fungus + 2 x Floating Dendro Fungus.\nWave 2: 1 x Grounded Hydroshroom + 1 x Winged Cryoshroom + 2 x Whirling Cryo Fungus + 2 x Floating Hydro Fungus.\nWave 3: 1 x Grounded Hydroshroom + 1 x Winged Cryoshroom + 1 x Winged Dendroshroom + 1 x Grounded Geoshroom + 2 x Whirling Electro Fungus.",
               "resistances": "Winged Dendroshroom: Dendro 40%.\nWinged Cryoshroom: Cryo 30%; Dendro 30%.\nGrounded Geoshroom: Dendro 30%; Geo 30%.\nGrounded Hydroshroom: Hydro 30%; Dendro 30%.\nFloating Dendro Fungus: Dendro 25%.\nWhirling Pyro Fungus: Pyro 20%; Dendro 20%.\nWhirling Cryo Fungus: Cryo 20%; Dendro 20%.\nFloating Hydro Fungus: Hydro 20%; Dendro 20%.\nWhirling Electro Fungus: Electro 20%; Dendro 20%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.",
               "notes": "",
@@ -481,8 +520,14 @@
               "resistances": "Chimeric Skorp: Dendro 30%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.",
               "notes": "",
-              "mechanics": "",
-              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+              "mechanics": "Chimeric Skorp: Stellar Glimmer interrupts the culmination of its claw or tail attack, causing that attack to fail and generating 3 Dendro particles. Once an attack has failed this way, the Skorp cannot perform that attack again. This interruption does not change the damage it takes.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters.",
+              "keyRecommendations": [
+                {
+                  "label": "Stellar Glimmer",
+                  "icon": "stellarGlimmer"
+                }
+              ]
             },
             {
               "name": "Elite Assault - Ruin Grader + Ruin Destroyer",
@@ -496,16 +541,16 @@
               "battleType": "Elite Assault",
               "resistances": "Ruin Grader: Physical 70%.\nRuin Destroyer: Physical 30%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 25s.",
-              "notes": "",
+              "notes": "Run directly toward the Ruin Grader at the start so it does not distance itself.",
               "mechanics": "",
               "stageEffects": "Enemy En Garde: Nearby enemies gain 50% ATK and 30% Physical and elemental RES while inside the buff radius."
             }
           ]
         },
         "2": {
+          "level": 85,
           "requirements": "",
           "notes": "",
-          "level": 85,
           "encounters": [
             {
               "name": "Normal - Hydro Hilichurl Rogue + Secret Source Automaton: Hunter-Seeker",
@@ -553,9 +598,9 @@
           ]
         },
         "3": {
+          "level": 90,
           "requirements": "",
           "notes": "",
-          "level": 90,
           "encounters": [
             {
               "name": "Climactic Showdown - Jadeplume Terrorshroom",
@@ -572,63 +617,7 @@
           ]
         },
         "4": {
-          "requirements": "",
-          "notes": "",
           "level": 90,
-          "encounters": [
-            {
-              "name": "Defense Sequence - Force Recon Scout Landcruiser + Close Combat Storm Landcruiser",
-              "enemyIds": [
-                "30804",
-                "30801",
-                "30803",
-                "30802",
-                "30805"
-              ],
-              "enemies": "",
-              "resistances": "",
-              "requirements": "Clear: Protect the Ley Line Monolith until the 3m countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
-              "notes": "",
-              "mechanics": "",
-              "stageEffects": ""
-            },
-            {
-              "name": "Defense Sequence - Volkodlak Lobber + Volkodlak Sharpshooter",
-              "enemyIds": [
-                "51310",
-                "51316",
-                "51314",
-                "51312",
-                "51328"
-              ],
-              "enemies": "",
-              "resistances": "",
-              "requirements": "Clear: Protect the Ley Line Monolith until the 4m 10s countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
-              "notes": "",
-              "mechanics": "",
-              "stageEffects": ""
-            },
-            {
-              "name": "High-Pressure Defense - Wooden Shield Hilichurl Guard + Pyro Hilichurl Shooter",
-              "enemyIds": [
-                "10103",
-                "10105",
-                "10110",
-                "10201",
-                "10109",
-                "10304",
-                "10107",
-                "10402",
-                "10104"
-              ],
-              "enemies": "",
-              "resistances": "Wooden Shieldwall Mitachurl: Physical 30%.\nGeo Samachurl: Geo 50%.\nHydro Hilichurl Rogue: Hydro 50%.",
-              "requirements": "Clear: Protect the Ley Line Monolith until the 4m countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
-              "notes": "",
-              "mechanics": "",
-              "stageEffects": ""
-            }
-          ],
           "keyRecommendations": [
             {
               "label": "Taunts"
@@ -677,12 +666,95 @@
               "name": "Charlotte",
               "reason": "Freeze: this opening Cryo character can be paired with Aino to control freezable attackers."
             }
+          ],
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Defense Sequence - Force Recon Scout Landcruiser + Close Combat Storm Landcruiser",
+              "enemyIds": [
+                "30804",
+                "30801",
+                "30803",
+                "30802",
+                "30805"
+              ],
+              "enemies": "",
+              "resistances": "",
+              "requirements": "Clear: Protect the Ley Line Monolith until the 3m countdown ends; each defeat removes 5s.\nStar Challenge: Keep the Monolith at 35% HP or above.\nActive enemies: 3.",
+              "notes": "Not recommended: these heavy enemies resist interruption and crowd control. Taunts can help, but distracting them is difficult. Melee enemies move toward the Monolith while ranged enemies remain spread out at a distance.",
+              "mechanics": "",
+              "stageEffects": "",
+              "keyRecommendations": [
+                {
+                  "label": "Taunts"
+                },
+                {
+                  "label": "CC / Grouping",
+                  "avoid": true
+                }
+              ],
+              "notableCharacters": [
+                {
+                  "name": "Ganyu",
+                  "reason": "Taunt: her Elemental Skill leaves an Ice Lotus that attracts nearby opponents."
+                },
+                {
+                  "name": "Lynette",
+                  "reason": "Taunt: her Elemental Burst creates a Bogglecat Box that attracts nearby opponents."
+                },
+                {
+                  "name": "Ororon",
+                  "reason": "Taunt: his Elemental Burst creates a Supersonic Oculus that attracts nearby opponents."
+                },
+                {
+                  "name": "Alyosha",
+                  "reason": "Taunt: his Elemental Burst creates a Fulgurite Hunting Field that attracts nearby opponents."
+                }
+              ]
+            },
+            {
+              "name": "Defense Sequence - Volkodlak Lobber + Volkodlak Sharpshooter",
+              "enemyIds": [
+                "51310",
+                "51316",
+                "51314",
+                "51312",
+                "51328"
+              ],
+              "enemies": "",
+              "resistances": "",
+              "requirements": "Clear: Protect the Ley Line Monolith until the 4m 10s countdown ends; each defeat removes 5s.\nStar Challenge: Keep the Monolith at 35% HP or above.\nActive enemies: 5.",
+              "notes": "",
+              "mechanics": "",
+              "stageEffects": ""
+            },
+            {
+              "name": "High-Pressure Defense - Wooden Shield Hilichurl Guard + Pyro Hilichurl Shooter",
+              "enemyIds": [
+                "10103",
+                "10105",
+                "10110",
+                "10201",
+                "10109",
+                "10304",
+                "10107",
+                "10402",
+                "10104"
+              ],
+              "enemies": "",
+              "resistances": "Wooden Shieldwall Mitachurl: Physical 30%.\nGeo Samachurl: Geo 50%.\nHydro Hilichurl Rogue: Hydro 50%.",
+              "requirements": "Clear: Protect the Ley Line Monolith until the 4m countdown ends; each defeat removes 3s.\nStar Challenge: Keep the Monolith at 35% HP or above.\nActive enemies: 5.",
+              "notes": "",
+              "mechanics": "",
+              "stageEffects": ""
+            }
           ]
         },
         "5": {
+          "level": 90,
           "requirements": "",
           "notes": "",
-          "level": 90,
           "encounters": [
             {
               "name": "Normal - Ruin Guard + Ruin Grader",
@@ -690,9 +762,9 @@
                 "40101",
                 "40103"
               ],
-              "enemies": "",
+              "enemies": "Wave 1: 2 x Ruin Guard.\nWave 2: 2 x Ruin Grader.\nRepeat Waves 1-2.",
               "resistances": "Ruin Guard: Physical 70%.\nRuin Grader: Physical 70%.",
-              "requirements": "Clear: Defeat at least 5 opponents within 2m.\nStar Challenge: Defeat 7 opponents.",
+              "requirements": "Clear: Defeat at least 5 opponents within 2m.\nStar Challenge: Defeat 7 opponents.\nActive enemies: 2.",
               "notes": "",
               "mechanics": "",
               "stageEffects": ""
@@ -706,7 +778,7 @@
                 "108",
                 "110"
               ],
-              "enemies": "",
+              "enemies": "Wave 1: 6 x Rockfond Rifthound Whelp.\nWave 2: 6 x Rockfond Rifthound Whelp.\nWave 3: 1 x Large Cryo Slime + 4 x Cryo Slime.\nWave 4: 1 x Large Hydro Slime + 4 x Hydro Slime.\nWave 5: 2 x Large Hydro Slime + 2 x Cryo Slime.\nRepeat Waves 1-5.",
               "keyRecommendations": [
                 {
                   "label": "Healing"
@@ -729,7 +801,7 @@
               "enemies": "",
               "battleType": "Elite Assault",
               "resistances": "Kairagi: Fiery Might: Physical -20%.\nKairagi: Dancing Thunder: Physical -20%.\nNobushi: Hitsukeban: Physical -20%.\nNobushi: Kikouban: Physical -20%.",
-              "requirements": "Clear: Defeat at least 12 opponents within 2m.\nStar Challenge: Defeat 15 opponents.",
+              "requirements": "Clear: Defeat at least 12 opponents within 2m.\nStar Challenge: Defeat 15 opponents.\nActive enemies: 3.",
               "notes": "",
               "mechanics": "Kairagi: Fiery Might: When another Kairagi is defeated, the survivor can heal 50% of its maximum HP and become immune to Freeze and petrification. Defeat the pair close together in time.\nKairagi: Dancing Thunder: When another Kairagi is defeated, the survivor can heal 50% of its maximum HP and become immune to Freeze and petrification. Defeat the pair close together in time.",
               "stageEffects": "Desolation: A pursuing Dendro cluster damages characters or enemies it touches. It shrinks and loses damage while gaining speed."
@@ -737,9 +809,9 @@
           ]
         },
         "6": {
+          "level": 92,
           "requirements": "",
           "notes": "",
-          "level": 92,
           "encounters": [
             {
               "name": "Climactic Showdown - Chimeric Winged Lion",
@@ -765,9 +837,9 @@
           ]
         },
         "7": {
+          "level": 92,
           "requirements": "",
           "notes": "",
-          "level": 92,
           "encounters": [
             {
               "name": "Normal - Precursor's Secret Source Matrix of Overseer Network",
@@ -790,13 +862,24 @@
                 "10105",
                 "10208"
               ],
-              "enemies": "17 enemies total.\nWave 1: 8 x Electro Hilichurl Shooter.\nWave 2: 2 x Dendro Samachurl + 2 x Anemo Samachurl + 4 x Pyro Hilichurl Shooter.\nWave 3: 1 x Thunderhelm Lawachurl.",
+              "enemies": "17 enemies total.\nWave 1: 8 x Electro Hilichurl Shooter.\nWave 2: 4 x Pyro Hilichurl Shooter + 2 x Dendro Samachurl + 2 x Anemo Samachurl.\nWave 3: 1 x Thunderhelm Lawachurl.",
               "battleType": "Elite Assault",
               "resistances": "Thunderhelm Lawachurl: Physical 50%; Electro 70%.\nDendro Samachurl: Dendro 50%.\nAnemo Samachurl: Anemo 50%.",
-              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 15s.",
-              "notes": "",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.\nActive enemies: 4.",
+              "notes": "Rare and very difficult. Grouping is highly recommended: the ranged enemies are spread out and do not move; Venti is particularly useful. Approach the Lawachurl as it spawns to avoid drawing its opening leap into the damaging ring.",
               "mechanics": "",
-              "stageEffects": "Survival Pressure: After a delay, all party members continuously lose small amounts of HP.\nCrackling Cage: An expanding field at the arena edge deals Electro damage every 2s."
+              "stageEffects": "Survival Pressure: After a delay, all party members continuously lose small amounts of HP.\nCrackling Cage: A ring around the arena slowly closes inward and steadily damages the active character while they stand inside it. Enemies do not spawn inside the ring; the Lawachurl may enter it with an opening leap toward a distant character.",
+              "keyRecommendations": [
+                {
+                  "label": "CC / Grouping"
+                }
+              ],
+              "notableCharacters": [
+                {
+                  "name": "Venti",
+                  "reason": "Groups the widely spread, stationary ranged attackers."
+                }
+              ]
             },
             {
               "name": "Elite Assault - Xuanwen Beast + Black Serpent Knight: Rockbreaker Ax",
@@ -811,16 +894,16 @@
               "battleType": "Elite Assault",
               "resistances": "Black Serpent Knight: Rockbreaker Ax: Physical 30%; Geo 50%.\nBlack Serpent Knight: Rockbreaker Ax: During Rampage: Geo 100%, Physical 80%, other damage types 60%.\nShadowy Husk: Standard Bearer: Physical 30%; Pyro 30%.\nShadowy Husk: Line Breaker: Physical 30%; Hydro 30%.\nShadowy Husk: Defender: Physical 30%; Cryo 30%.\nXuanwen Beast: Hydro 50%; Anemo 50%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.",
-              "notes": "",
+              "notes": "Common Elite Assault choice.",
               "mechanics": "Black Serpent Knight: Rockbreaker Ax: A hit fully absorbed by a character Shield can trigger an 11s Rampage. Its directional Ward protects nearby Husks from frontal damage; attacks from behind bypass it.\nShadowy Husk: Standard Bearer: A hit fully absorbed by a character Shield can give nearby Husks Pyro Wards that decay over 15s.\nShadowy Husk: Line Breaker: A hit fully absorbed by a character Shield can trigger healing for it and nearby Husks.\nShadowy Husk: Defender: A hit fully absorbed by a character Shield can reinforce its frontal Ward and empower its attacks.\nXuanwen Beast: Freeze it, then remove Frozen using Superconduct, Swirl, Shatter, Melt or Crystallize to Paralyze it; the duration is unconfirmed.",
               "stageEffects": "Survival Pressure: After a delay, all party members continuously lose small amounts of HP.\nEnemy Stunt Double: Affected enemies periodically equalize their HP percentages to the highest affected enemy."
             }
           ]
         },
         "8": {
+          "level": 95,
           "requirements": "",
           "notes": "",
-          "level": 95,
           "encounters": [
             {
               "name": "Climactic Showdown - Perpetual Mechanical Array",
@@ -839,9 +922,9 @@
       },
       "Visionary": {
         "1": {
+          "level": 85,
           "requirements": "",
           "notes": "",
-          "level": 85,
           "encounters": [
             {
               "name": "Normal - Winged Dendroshroom + Grounded Hydroshroom",
@@ -856,7 +939,7 @@
                 "61204",
                 "60904"
               ],
-              "enemies": "18 enemies total.\nWave 1: 1 x Winged Dendroshroom + 1 x Grounded Hydroshroom + 2 x Floating Dendro Fungus + 2 x Whirling Pyro Fungus.\nWave 2: 1 x Winged Cryoshroom + 1 x Grounded Hydroshroom + 2 x Whirling Cryo Fungus + 2 x Floating Hydro Fungus.\nWave 3: 1 x Winged Dendroshroom + 1 x Winged Cryoshroom + 1 x Grounded Geoshroom + 1 x Grounded Hydroshroom + 2 x Whirling Electro Fungus.",
+              "enemies": "18 enemies total.\nWave 1: 1 x Winged Dendroshroom + 1 x Grounded Hydroshroom + 2 x Whirling Pyro Fungus + 2 x Floating Dendro Fungus.\nWave 2: 1 x Grounded Hydroshroom + 1 x Winged Cryoshroom + 2 x Whirling Cryo Fungus + 2 x Floating Hydro Fungus.\nWave 3: 1 x Grounded Hydroshroom + 1 x Winged Cryoshroom + 1 x Winged Dendroshroom + 1 x Grounded Geoshroom + 2 x Whirling Electro Fungus.",
               "resistances": "Winged Dendroshroom: Dendro 40%.\nWinged Cryoshroom: Cryo 30%; Dendro 30%.\nGrounded Geoshroom: Dendro 30%; Geo 30%.\nGrounded Hydroshroom: Hydro 30%; Dendro 30%.\nFloating Dendro Fungus: Dendro 25%.\nWhirling Pyro Fungus: Pyro 20%; Dendro 20%.\nWhirling Cryo Fungus: Cryo 20%; Dendro 20%.\nFloating Hydro Fungus: Hydro 20%; Dendro 20%.\nWhirling Electro Fungus: Electro 20%; Dendro 20%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.",
               "notes": "",
@@ -872,8 +955,14 @@
               "resistances": "Chimeric Skorp: Dendro 30%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.",
               "notes": "",
-              "mechanics": "",
-              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+              "mechanics": "Chimeric Skorp: Stellar Glimmer interrupts the culmination of its claw or tail attack, causing that attack to fail and generating 3 Dendro particles. Once an attack has failed this way, the Skorp cannot perform that attack again. This interruption does not change the damage it takes.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters.",
+              "keyRecommendations": [
+                {
+                  "label": "Stellar Glimmer",
+                  "icon": "stellarGlimmer"
+                }
+              ]
             },
             {
               "name": "Elite Assault - Ruin Grader + Ruin Destroyer",
@@ -887,16 +976,16 @@
               "battleType": "Elite Assault",
               "resistances": "Ruin Grader: Physical 70%.\nRuin Destroyer: Physical 30%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 25s.",
-              "notes": "",
+              "notes": "Run directly toward the Ruin Grader at the start so it does not distance itself.",
               "mechanics": "",
               "stageEffects": "Enemy En Garde: Nearby enemies gain 50% ATK and 30% Physical and elemental RES while inside the buff radius."
             }
           ]
         },
         "2": {
+          "level": 85,
           "requirements": "",
           "notes": "",
-          "level": 85,
           "encounters": [
             {
               "name": "Normal - Hydro Hilichurl Rogue + Secret Source Automaton: Hunter-Seeker",
@@ -944,9 +1033,9 @@
           ]
         },
         "3": {
+          "level": 90,
           "requirements": "",
           "notes": "",
-          "level": 90,
           "encounters": [
             {
               "name": "Climactic Showdown - Jadeplume Terrorshroom",
@@ -963,63 +1052,7 @@
           ]
         },
         "4": {
-          "requirements": "",
-          "notes": "",
           "level": 90,
-          "encounters": [
-            {
-              "name": "Defense Sequence - Force Recon Scout Landcruiser + Close Combat Storm Landcruiser",
-              "enemyIds": [
-                "30804",
-                "30801",
-                "30803",
-                "30802",
-                "30805"
-              ],
-              "enemies": "",
-              "resistances": "",
-              "requirements": "Clear: Protect the Ley Line Monolith until the 3m countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
-              "notes": "",
-              "mechanics": "",
-              "stageEffects": ""
-            },
-            {
-              "name": "Defense Sequence - Volkodlak Lobber + Volkodlak Sharpshooter",
-              "enemyIds": [
-                "51310",
-                "51316",
-                "51314",
-                "51312",
-                "51328"
-              ],
-              "enemies": "",
-              "resistances": "",
-              "requirements": "Clear: Protect the Ley Line Monolith until the 4m 10s countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
-              "notes": "",
-              "mechanics": "",
-              "stageEffects": ""
-            },
-            {
-              "name": "High-Pressure Defense - Wooden Shield Hilichurl Guard + Pyro Hilichurl Shooter",
-              "enemyIds": [
-                "10103",
-                "10105",
-                "10110",
-                "10201",
-                "10109",
-                "10304",
-                "10107",
-                "10402",
-                "10104"
-              ],
-              "enemies": "",
-              "resistances": "Wooden Shieldwall Mitachurl: Physical 30%.\nGeo Samachurl: Geo 50%.\nHydro Hilichurl Rogue: Hydro 50%.",
-              "requirements": "Clear: Protect the Ley Line Monolith until the 4m countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
-              "notes": "",
-              "mechanics": "",
-              "stageEffects": ""
-            }
-          ],
           "keyRecommendations": [
             {
               "label": "Taunts"
@@ -1068,12 +1101,95 @@
               "name": "Charlotte",
               "reason": "Freeze: this opening Cryo character can be paired with Aino to control freezable attackers."
             }
+          ],
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Defense Sequence - Force Recon Scout Landcruiser + Close Combat Storm Landcruiser",
+              "enemyIds": [
+                "30804",
+                "30801",
+                "30803",
+                "30802",
+                "30805"
+              ],
+              "enemies": "",
+              "resistances": "",
+              "requirements": "Clear: Protect the Ley Line Monolith until the 3m countdown ends; each defeat removes 5s.\nStar Challenge: Keep the Monolith at 35% HP or above.\nActive enemies: 3.",
+              "notes": "Not recommended: these heavy enemies resist interruption and crowd control. Taunts can help, but distracting them is difficult. Melee enemies move toward the Monolith while ranged enemies remain spread out at a distance.",
+              "mechanics": "",
+              "stageEffects": "",
+              "keyRecommendations": [
+                {
+                  "label": "Taunts"
+                },
+                {
+                  "label": "CC / Grouping",
+                  "avoid": true
+                }
+              ],
+              "notableCharacters": [
+                {
+                  "name": "Ganyu",
+                  "reason": "Taunt: her Elemental Skill leaves an Ice Lotus that attracts nearby opponents."
+                },
+                {
+                  "name": "Lynette",
+                  "reason": "Taunt: her Elemental Burst creates a Bogglecat Box that attracts nearby opponents."
+                },
+                {
+                  "name": "Ororon",
+                  "reason": "Taunt: his Elemental Burst creates a Supersonic Oculus that attracts nearby opponents."
+                },
+                {
+                  "name": "Alyosha",
+                  "reason": "Taunt: his Elemental Burst creates a Fulgurite Hunting Field that attracts nearby opponents."
+                }
+              ]
+            },
+            {
+              "name": "Defense Sequence - Volkodlak Lobber + Volkodlak Sharpshooter",
+              "enemyIds": [
+                "51310",
+                "51316",
+                "51314",
+                "51312",
+                "51328"
+              ],
+              "enemies": "",
+              "resistances": "",
+              "requirements": "Clear: Protect the Ley Line Monolith until the 4m 10s countdown ends; each defeat removes 5s.\nStar Challenge: Keep the Monolith at 35% HP or above.\nActive enemies: 5.",
+              "notes": "",
+              "mechanics": "",
+              "stageEffects": ""
+            },
+            {
+              "name": "High-Pressure Defense - Wooden Shield Hilichurl Guard + Pyro Hilichurl Shooter",
+              "enemyIds": [
+                "10103",
+                "10105",
+                "10110",
+                "10201",
+                "10109",
+                "10304",
+                "10107",
+                "10402",
+                "10104"
+              ],
+              "enemies": "",
+              "resistances": "Wooden Shieldwall Mitachurl: Physical 30%.\nGeo Samachurl: Geo 50%.\nHydro Hilichurl Rogue: Hydro 50%.",
+              "requirements": "Clear: Protect the Ley Line Monolith until the 4m countdown ends; each defeat removes 3s.\nStar Challenge: Keep the Monolith at 35% HP or above.\nActive enemies: 5.",
+              "notes": "",
+              "mechanics": "",
+              "stageEffects": ""
+            }
           ]
         },
         "5": {
+          "level": 90,
           "requirements": "",
           "notes": "",
-          "level": 90,
           "encounters": [
             {
               "name": "Normal - Ruin Guard + Ruin Grader",
@@ -1081,9 +1197,9 @@
                 "40101",
                 "40103"
               ],
-              "enemies": "",
+              "enemies": "Wave 1: 2 x Ruin Guard.\nWave 2: 2 x Ruin Grader.\nRepeat Waves 1-2.",
               "resistances": "Ruin Guard: Physical 70%.\nRuin Grader: Physical 70%.",
-              "requirements": "Clear: Defeat at least 5 opponents within 2m.\nStar Challenge: Defeat 7 opponents.",
+              "requirements": "Clear: Defeat at least 5 opponents within 2m.\nStar Challenge: Defeat 7 opponents.\nActive enemies: 2.",
               "notes": "",
               "mechanics": "",
               "stageEffects": ""
@@ -1097,7 +1213,7 @@
                 "108",
                 "110"
               ],
-              "enemies": "",
+              "enemies": "Wave 1: 6 x Rockfond Rifthound Whelp.\nWave 2: 6 x Rockfond Rifthound Whelp.\nWave 3: 1 x Large Cryo Slime + 4 x Cryo Slime.\nWave 4: 1 x Large Hydro Slime + 4 x Hydro Slime.\nWave 5: 2 x Large Hydro Slime + 2 x Cryo Slime.\nRepeat Waves 1-5.",
               "keyRecommendations": [
                 {
                   "label": "Healing"
@@ -1120,7 +1236,7 @@
               "enemies": "",
               "battleType": "Elite Assault",
               "resistances": "Kairagi: Fiery Might: Physical -20%.\nKairagi: Dancing Thunder: Physical -20%.\nNobushi: Hitsukeban: Physical -20%.\nNobushi: Kikouban: Physical -20%.",
-              "requirements": "Clear: Defeat at least 12 opponents within 2m.\nStar Challenge: Defeat 15 opponents.",
+              "requirements": "Clear: Defeat at least 12 opponents within 2m.\nStar Challenge: Defeat 15 opponents.\nActive enemies: 3.",
               "notes": "",
               "mechanics": "Kairagi: Fiery Might: When another Kairagi is defeated, the survivor can heal 50% of its maximum HP and become immune to Freeze and petrification. Defeat the pair close together in time.\nKairagi: Dancing Thunder: When another Kairagi is defeated, the survivor can heal 50% of its maximum HP and become immune to Freeze and petrification. Defeat the pair close together in time.",
               "stageEffects": "Desolation: A pursuing Dendro cluster damages characters or enemies it touches. It shrinks and loses damage while gaining speed."
@@ -1128,9 +1244,9 @@
           ]
         },
         "6": {
+          "level": 92,
           "requirements": "",
           "notes": "",
-          "level": 92,
           "encounters": [
             {
               "name": "Climactic Showdown - Chimeric Winged Lion",
@@ -1156,9 +1272,9 @@
           ]
         },
         "7": {
+          "level": 92,
           "requirements": "",
           "notes": "",
-          "level": 92,
           "encounters": [
             {
               "name": "Normal - Precursor's Secret Source Matrix of Overseer Network",
@@ -1181,13 +1297,24 @@
                 "10105",
                 "10208"
               ],
-              "enemies": "17 enemies total.\nWave 1: 8 x Electro Hilichurl Shooter.\nWave 2: 2 x Dendro Samachurl + 2 x Anemo Samachurl + 4 x Pyro Hilichurl Shooter.\nWave 3: 1 x Thunderhelm Lawachurl.",
+              "enemies": "17 enemies total.\nWave 1: 8 x Electro Hilichurl Shooter.\nWave 2: 4 x Pyro Hilichurl Shooter + 2 x Dendro Samachurl + 2 x Anemo Samachurl.\nWave 3: 1 x Thunderhelm Lawachurl.",
               "battleType": "Elite Assault",
               "resistances": "Thunderhelm Lawachurl: Physical 50%; Electro 70%.\nDendro Samachurl: Dendro 50%.\nAnemo Samachurl: Anemo 50%.",
-              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 15s.",
-              "notes": "",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.\nActive enemies: 4.",
+              "notes": "Rare and very difficult. Grouping is highly recommended: the ranged enemies are spread out and do not move; Venti is particularly useful. Approach the Lawachurl as it spawns to avoid drawing its opening leap into the damaging ring.",
               "mechanics": "",
-              "stageEffects": "Survival Pressure: After a delay, all party members continuously lose small amounts of HP.\nCrackling Cage: An expanding field at the arena edge deals Electro damage every 2s."
+              "stageEffects": "Survival Pressure: After a delay, all party members continuously lose small amounts of HP.\nCrackling Cage: A ring around the arena slowly closes inward and steadily damages the active character while they stand inside it. Enemies do not spawn inside the ring; the Lawachurl may enter it with an opening leap toward a distant character.",
+              "keyRecommendations": [
+                {
+                  "label": "CC / Grouping"
+                }
+              ],
+              "notableCharacters": [
+                {
+                  "name": "Venti",
+                  "reason": "Groups the widely spread, stationary ranged attackers."
+                }
+              ]
             },
             {
               "name": "Elite Assault - Xuanwen Beast + Black Serpent Knight: Rockbreaker Ax",
@@ -1202,16 +1329,16 @@
               "battleType": "Elite Assault",
               "resistances": "Black Serpent Knight: Rockbreaker Ax: Physical 30%; Geo 50%.\nBlack Serpent Knight: Rockbreaker Ax: During Rampage: Geo 100%, Physical 80%, other damage types 60%.\nShadowy Husk: Standard Bearer: Physical 30%; Pyro 30%.\nShadowy Husk: Line Breaker: Physical 30%; Hydro 30%.\nShadowy Husk: Defender: Physical 30%; Cryo 30%.\nXuanwen Beast: Hydro 50%; Anemo 50%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.",
-              "notes": "",
+              "notes": "Common Elite Assault choice.",
               "mechanics": "Black Serpent Knight: Rockbreaker Ax: A hit fully absorbed by a character Shield can trigger an 11s Rampage. Its directional Ward protects nearby Husks from frontal damage; attacks from behind bypass it.\nShadowy Husk: Standard Bearer: A hit fully absorbed by a character Shield can give nearby Husks Pyro Wards that decay over 15s.\nShadowy Husk: Line Breaker: A hit fully absorbed by a character Shield can trigger healing for it and nearby Husks.\nShadowy Husk: Defender: A hit fully absorbed by a character Shield can reinforce its frontal Ward and empower its attacks.\nXuanwen Beast: Freeze it, then remove Frozen using Superconduct, Swirl, Shatter, Melt or Crystallize to Paralyze it; the duration is unconfirmed.",
               "stageEffects": "Survival Pressure: After a delay, all party members continuously lose small amounts of HP.\nEnemy Stunt Double: Affected enemies periodically equalize their HP percentages to the highest affected enemy."
             }
           ]
         },
         "8": {
+          "level": 95,
           "requirements": "",
           "notes": "",
-          "level": 95,
           "encounters": [
             {
               "name": "Climactic Showdown - Wavebinder",
@@ -1231,9 +1358,9 @@
           ]
         },
         "9": {
+          "level": 95,
           "requirements": "",
           "notes": "",
-          "level": 95,
           "encounters": [
             {
               "name": "Normal - Cutting Edge All-Purpose Storm Landcruiser + Force Recon Scout Landcruiser",
@@ -1265,7 +1392,7 @@
                 "51370"
               ],
               "resistances": "Rugged Elder Leshy: Pyro -20%; Dendro 30%; Geo 30%.\nRugged Elder Leshy: While rooted: Pyro -220%.\nJuvenile Tree Segment: Pyro -20%; Dendro 20%; Geo 20%.",
-              "requirements": "Clear: Defeat 2 Bounties within 1m 50s.\nStar Challenge: Complete the main objective within 1m 15s.",
+              "requirements": "Clear: Defeat 2 Bounties within 1m 50s.\nStar Challenge: Complete the main objective within 1m 15s.\nActive enemies: 4.",
               "notes": "",
               "mechanics": "Rugged Elder Leshy: While rooted, it forms a Ward and attempts to heal. Stellar Glimmer interrupts this healing without requiring the Ward to be destroyed. The normal healing deadline is unconfirmed.",
               "stageEffects": ""
@@ -1287,7 +1414,7 @@
                 "40101"
               ],
               "resistances": "Ruin Grader: Physical 70%.\nRuin Guard: Physical 70%.\nRuin Scout: Physical 50%.\nRuin Destroyer: Physical 30%.\nRuin Defender: Physical 50%.\nRuin Cruiser: Physical 30%.",
-              "requirements": "Clear: Defeat 3 Bounties within 1m 40s.\nStar Challenge: Complete the main objective within 1m 5s.",
+              "requirements": "Clear: Defeat 3 Bounties within 1m 40s.\nStar Challenge: Complete the main objective within 1m 5s.\nActive enemies: 4.",
               "notes": "",
               "mechanics": "",
               "stageEffects": "Thrilling Duel: The active character deals 40% more damage inside an elite's Duel Zone and takes damage every 2s outside it."
@@ -1295,9 +1422,9 @@
           ]
         },
         "10": {
+          "level": 100,
           "requirements": "",
           "notes": "",
-          "level": 100,
           "encounters": [
             {
               "name": "Climactic Showdown - Perpetual Mechanical Array",
@@ -1316,9 +1443,9 @@
       },
       "Lunar": {
         "1": {
+          "level": 85,
           "requirements": "",
           "notes": "",
-          "level": 85,
           "encounters": [
             {
               "name": "Normal - Winged Dendroshroom + Grounded Hydroshroom",
@@ -1333,7 +1460,7 @@
                 "61204",
                 "60904"
               ],
-              "enemies": "18 enemies total.\nWave 1: 1 x Winged Dendroshroom + 1 x Grounded Hydroshroom + 2 x Floating Dendro Fungus + 2 x Whirling Pyro Fungus.\nWave 2: 1 x Winged Cryoshroom + 1 x Grounded Hydroshroom + 2 x Whirling Cryo Fungus + 2 x Floating Hydro Fungus.\nWave 3: 1 x Winged Dendroshroom + 1 x Winged Cryoshroom + 1 x Grounded Geoshroom + 1 x Grounded Hydroshroom + 2 x Whirling Electro Fungus.",
+              "enemies": "18 enemies total.\nWave 1: 1 x Winged Dendroshroom + 1 x Grounded Hydroshroom + 2 x Whirling Pyro Fungus + 2 x Floating Dendro Fungus.\nWave 2: 1 x Grounded Hydroshroom + 1 x Winged Cryoshroom + 2 x Whirling Cryo Fungus + 2 x Floating Hydro Fungus.\nWave 3: 1 x Grounded Hydroshroom + 1 x Winged Cryoshroom + 1 x Winged Dendroshroom + 1 x Grounded Geoshroom + 2 x Whirling Electro Fungus.",
               "resistances": "Winged Dendroshroom: Dendro 40%.\nWinged Cryoshroom: Cryo 30%; Dendro 30%.\nGrounded Geoshroom: Dendro 30%; Geo 30%.\nGrounded Hydroshroom: Hydro 30%; Dendro 30%.\nFloating Dendro Fungus: Dendro 25%.\nWhirling Pyro Fungus: Pyro 20%; Dendro 20%.\nWhirling Cryo Fungus: Cryo 20%; Dendro 20%.\nFloating Hydro Fungus: Hydro 20%; Dendro 20%.\nWhirling Electro Fungus: Electro 20%; Dendro 20%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.",
               "notes": "",
@@ -1349,8 +1476,14 @@
               "resistances": "Chimeric Skorp: Dendro 30%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.",
               "notes": "",
-              "mechanics": "",
-              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters."
+              "mechanics": "Chimeric Skorp: Stellar Glimmer interrupts the culmination of its claw or tail attack, causing that attack to fail and generating 3 Dendro particles. Once an attack has failed this way, the Skorp cannot perform that attack again. This interruption does not change the damage it takes.",
+              "stageEffects": "Treacherous Thunder: After a delay, thunder strikes characters.",
+              "keyRecommendations": [
+                {
+                  "label": "Stellar Glimmer",
+                  "icon": "stellarGlimmer"
+                }
+              ]
             },
             {
               "name": "Elite Assault - Ruin Grader + Ruin Destroyer",
@@ -1364,16 +1497,16 @@
               "battleType": "Elite Assault",
               "resistances": "Ruin Grader: Physical 70%.\nRuin Destroyer: Physical 30%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 25s.",
-              "notes": "",
+              "notes": "Run directly toward the Ruin Grader at the start so it does not distance itself.",
               "mechanics": "",
               "stageEffects": "Enemy En Garde: Nearby enemies gain 50% ATK and 30% Physical and elemental RES while inside the buff radius."
             }
           ]
         },
         "2": {
+          "level": 85,
           "requirements": "",
           "notes": "",
-          "level": 85,
           "encounters": [
             {
               "name": "Normal - Hydro Hilichurl Rogue + Secret Source Automaton: Hunter-Seeker",
@@ -1421,9 +1554,9 @@
           ]
         },
         "3": {
+          "level": 90,
           "requirements": "",
           "notes": "",
-          "level": 90,
           "encounters": [
             {
               "name": "Climactic Showdown - Jadeplume Terrorshroom",
@@ -1440,63 +1573,7 @@
           ]
         },
         "4": {
-          "requirements": "",
-          "notes": "",
           "level": 90,
-          "encounters": [
-            {
-              "name": "Defense Sequence - Force Recon Scout Landcruiser + Close Combat Storm Landcruiser",
-              "enemyIds": [
-                "30804",
-                "30801",
-                "30803",
-                "30802",
-                "30805"
-              ],
-              "enemies": "",
-              "resistances": "",
-              "requirements": "Clear: Protect the Ley Line Monolith until the 3m countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
-              "notes": "",
-              "mechanics": "",
-              "stageEffects": ""
-            },
-            {
-              "name": "Defense Sequence - Volkodlak Lobber + Volkodlak Sharpshooter",
-              "enemyIds": [
-                "51310",
-                "51316",
-                "51314",
-                "51312",
-                "51328"
-              ],
-              "enemies": "",
-              "resistances": "",
-              "requirements": "Clear: Protect the Ley Line Monolith until the 4m 10s countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
-              "notes": "",
-              "mechanics": "",
-              "stageEffects": ""
-            },
-            {
-              "name": "High-Pressure Defense - Wooden Shield Hilichurl Guard + Pyro Hilichurl Shooter",
-              "enemyIds": [
-                "10103",
-                "10105",
-                "10110",
-                "10201",
-                "10109",
-                "10304",
-                "10107",
-                "10402",
-                "10104"
-              ],
-              "enemies": "",
-              "resistances": "Wooden Shieldwall Mitachurl: Physical 30%.\nGeo Samachurl: Geo 50%.\nHydro Hilichurl Rogue: Hydro 50%.",
-              "requirements": "Clear: Protect the Ley Line Monolith until the 4m countdown ends. Defeats shorten the countdown.\nStar Challenge: Keep the Monolith at 35% HP or above.",
-              "notes": "",
-              "mechanics": "",
-              "stageEffects": ""
-            }
-          ],
           "keyRecommendations": [
             {
               "label": "Taunts"
@@ -1545,12 +1622,95 @@
               "name": "Charlotte",
               "reason": "Freeze: this opening Cryo character can be paired with Aino to control freezable attackers."
             }
+          ],
+          "requirements": "",
+          "notes": "",
+          "encounters": [
+            {
+              "name": "Defense Sequence - Force Recon Scout Landcruiser + Close Combat Storm Landcruiser",
+              "enemyIds": [
+                "30804",
+                "30801",
+                "30803",
+                "30802",
+                "30805"
+              ],
+              "enemies": "",
+              "resistances": "",
+              "requirements": "Clear: Protect the Ley Line Monolith until the 3m countdown ends; each defeat removes 5s.\nStar Challenge: Keep the Monolith at 35% HP or above.\nActive enemies: 3.",
+              "notes": "Not recommended: these heavy enemies resist interruption and crowd control. Taunts can help, but distracting them is difficult. Melee enemies move toward the Monolith while ranged enemies remain spread out at a distance.",
+              "mechanics": "",
+              "stageEffects": "",
+              "keyRecommendations": [
+                {
+                  "label": "Taunts"
+                },
+                {
+                  "label": "CC / Grouping",
+                  "avoid": true
+                }
+              ],
+              "notableCharacters": [
+                {
+                  "name": "Ganyu",
+                  "reason": "Taunt: her Elemental Skill leaves an Ice Lotus that attracts nearby opponents."
+                },
+                {
+                  "name": "Lynette",
+                  "reason": "Taunt: her Elemental Burst creates a Bogglecat Box that attracts nearby opponents."
+                },
+                {
+                  "name": "Ororon",
+                  "reason": "Taunt: his Elemental Burst creates a Supersonic Oculus that attracts nearby opponents."
+                },
+                {
+                  "name": "Alyosha",
+                  "reason": "Taunt: his Elemental Burst creates a Fulgurite Hunting Field that attracts nearby opponents."
+                }
+              ]
+            },
+            {
+              "name": "Defense Sequence - Volkodlak Lobber + Volkodlak Sharpshooter",
+              "enemyIds": [
+                "51310",
+                "51316",
+                "51314",
+                "51312",
+                "51328"
+              ],
+              "enemies": "",
+              "resistances": "",
+              "requirements": "Clear: Protect the Ley Line Monolith until the 4m 10s countdown ends; each defeat removes 5s.\nStar Challenge: Keep the Monolith at 35% HP or above.\nActive enemies: 5.",
+              "notes": "",
+              "mechanics": "",
+              "stageEffects": ""
+            },
+            {
+              "name": "High-Pressure Defense - Wooden Shield Hilichurl Guard + Pyro Hilichurl Shooter",
+              "enemyIds": [
+                "10103",
+                "10105",
+                "10110",
+                "10201",
+                "10109",
+                "10304",
+                "10107",
+                "10402",
+                "10104"
+              ],
+              "enemies": "",
+              "resistances": "Wooden Shieldwall Mitachurl: Physical 30%.\nGeo Samachurl: Geo 50%.\nHydro Hilichurl Rogue: Hydro 50%.",
+              "requirements": "Clear: Protect the Ley Line Monolith until the 4m countdown ends; each defeat removes 3s.\nStar Challenge: Keep the Monolith at 35% HP or above.\nActive enemies: 5.",
+              "notes": "",
+              "mechanics": "",
+              "stageEffects": ""
+            }
           ]
         },
         "5": {
+          "level": 90,
           "requirements": "",
           "notes": "",
-          "level": 90,
           "encounters": [
             {
               "name": "Normal - Ruin Guard + Ruin Grader",
@@ -1558,9 +1718,9 @@
                 "40101",
                 "40103"
               ],
-              "enemies": "",
+              "enemies": "Wave 1: 2 x Ruin Guard.\nWave 2: 2 x Ruin Grader.\nRepeat Waves 1-2.",
               "resistances": "Ruin Guard: Physical 70%.\nRuin Grader: Physical 70%.",
-              "requirements": "Clear: Defeat at least 5 opponents within 2m.\nStar Challenge: Defeat 7 opponents.",
+              "requirements": "Clear: Defeat at least 5 opponents within 2m.\nStar Challenge: Defeat 7 opponents.\nActive enemies: 2.",
               "notes": "",
               "mechanics": "",
               "stageEffects": ""
@@ -1574,7 +1734,7 @@
                 "108",
                 "110"
               ],
-              "enemies": "",
+              "enemies": "Wave 1: 6 x Rockfond Rifthound Whelp.\nWave 2: 6 x Rockfond Rifthound Whelp.\nWave 3: 1 x Large Cryo Slime + 4 x Cryo Slime.\nWave 4: 1 x Large Hydro Slime + 4 x Hydro Slime.\nWave 5: 2 x Large Hydro Slime + 2 x Cryo Slime.\nRepeat Waves 1-5.",
               "keyRecommendations": [
                 {
                   "label": "Healing"
@@ -1597,7 +1757,7 @@
               "enemies": "",
               "battleType": "Elite Assault",
               "resistances": "Kairagi: Fiery Might: Physical -20%.\nKairagi: Dancing Thunder: Physical -20%.\nNobushi: Hitsukeban: Physical -20%.\nNobushi: Kikouban: Physical -20%.",
-              "requirements": "Clear: Defeat at least 12 opponents within 2m.\nStar Challenge: Defeat 15 opponents.",
+              "requirements": "Clear: Defeat at least 12 opponents within 2m.\nStar Challenge: Defeat 15 opponents.\nActive enemies: 3.",
               "notes": "",
               "mechanics": "Kairagi: Fiery Might: When another Kairagi is defeated, the survivor can heal 50% of its maximum HP and become immune to Freeze and petrification. Defeat the pair close together in time.\nKairagi: Dancing Thunder: When another Kairagi is defeated, the survivor can heal 50% of its maximum HP and become immune to Freeze and petrification. Defeat the pair close together in time.",
               "stageEffects": "Desolation: A pursuing Dendro cluster damages characters or enemies it touches. It shrinks and loses damage while gaining speed."
@@ -1605,9 +1765,9 @@
           ]
         },
         "6": {
+          "level": 92,
           "requirements": "",
           "notes": "",
-          "level": 92,
           "encounters": [
             {
               "name": "Climactic Showdown - Chimeric Winged Lion",
@@ -1633,9 +1793,9 @@
           ]
         },
         "7": {
+          "level": 92,
           "requirements": "",
           "notes": "",
-          "level": 92,
           "encounters": [
             {
               "name": "Normal - Precursor's Secret Source Matrix of Overseer Network",
@@ -1658,13 +1818,24 @@
                 "10105",
                 "10208"
               ],
-              "enemies": "17 enemies total.\nWave 1: 8 x Electro Hilichurl Shooter.\nWave 2: 2 x Dendro Samachurl + 2 x Anemo Samachurl + 4 x Pyro Hilichurl Shooter.\nWave 3: 1 x Thunderhelm Lawachurl.",
+              "enemies": "17 enemies total.\nWave 1: 8 x Electro Hilichurl Shooter.\nWave 2: 4 x Pyro Hilichurl Shooter + 2 x Dendro Samachurl + 2 x Anemo Samachurl.\nWave 3: 1 x Thunderhelm Lawachurl.",
               "battleType": "Elite Assault",
               "resistances": "Thunderhelm Lawachurl: Physical 50%; Electro 70%.\nDendro Samachurl: Dendro 50%.\nAnemo Samachurl: Anemo 50%.",
-              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 15s.",
-              "notes": "",
+              "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.\nActive enemies: 4.",
+              "notes": "Rare and very difficult. Grouping is highly recommended: the ranged enemies are spread out and do not move; Venti is particularly useful. Approach the Lawachurl as it spawns to avoid drawing its opening leap into the damaging ring.",
               "mechanics": "",
-              "stageEffects": "Survival Pressure: After a delay, all party members continuously lose small amounts of HP.\nCrackling Cage: An expanding field at the arena edge deals Electro damage every 2s."
+              "stageEffects": "Survival Pressure: After a delay, all party members continuously lose small amounts of HP.\nCrackling Cage: A ring around the arena slowly closes inward and steadily damages the active character while they stand inside it. Enemies do not spawn inside the ring; the Lawachurl may enter it with an opening leap toward a distant character.",
+              "keyRecommendations": [
+                {
+                  "label": "CC / Grouping"
+                }
+              ],
+              "notableCharacters": [
+                {
+                  "name": "Venti",
+                  "reason": "Groups the widely spread, stationary ranged attackers."
+                }
+              ]
             },
             {
               "name": "Elite Assault - Xuanwen Beast + Black Serpent Knight: Rockbreaker Ax",
@@ -1679,16 +1850,16 @@
               "battleType": "Elite Assault",
               "resistances": "Black Serpent Knight: Rockbreaker Ax: Physical 30%; Geo 50%.\nBlack Serpent Knight: Rockbreaker Ax: During Rampage: Geo 100%, Physical 80%, other damage types 60%.\nShadowy Husk: Standard Bearer: Physical 30%; Pyro 30%.\nShadowy Husk: Line Breaker: Physical 30%; Hydro 30%.\nShadowy Husk: Defender: Physical 30%; Cryo 30%.\nXuanwen Beast: Hydro 50%; Anemo 50%.",
               "requirements": "Clear: Defeat all opponents.\nStar Challenge: Complete the main objective within 1m 20s.",
-              "notes": "",
+              "notes": "Common Elite Assault choice.",
               "mechanics": "Black Serpent Knight: Rockbreaker Ax: A hit fully absorbed by a character Shield can trigger an 11s Rampage. Its directional Ward protects nearby Husks from frontal damage; attacks from behind bypass it.\nShadowy Husk: Standard Bearer: A hit fully absorbed by a character Shield can give nearby Husks Pyro Wards that decay over 15s.\nShadowy Husk: Line Breaker: A hit fully absorbed by a character Shield can trigger healing for it and nearby Husks.\nShadowy Husk: Defender: A hit fully absorbed by a character Shield can reinforce its frontal Ward and empower its attacks.\nXuanwen Beast: Freeze it, then remove Frozen using Superconduct, Swirl, Shatter, Melt or Crystallize to Paralyze it; the duration is unconfirmed.",
               "stageEffects": "Survival Pressure: After a delay, all party members continuously lose small amounts of HP.\nEnemy Stunt Double: Affected enemies periodically equalize their HP percentages to the highest affected enemy."
             }
           ]
         },
         "8": {
+          "level": 95,
           "requirements": "",
           "notes": "",
-          "level": 95,
           "encounters": [
             {
               "name": "Climactic Showdown - Wavebinder",
@@ -1708,9 +1879,9 @@
           ]
         },
         "9": {
+          "level": 95,
           "requirements": "",
           "notes": "",
-          "level": 95,
           "encounters": [
             {
               "name": "Normal - Cutting Edge All-Purpose Storm Landcruiser + Force Recon Scout Landcruiser",
@@ -1742,7 +1913,7 @@
                 "51370"
               ],
               "resistances": "Rugged Elder Leshy: Pyro -20%; Dendro 30%; Geo 30%.\nRugged Elder Leshy: While rooted: Pyro -220%.\nJuvenile Tree Segment: Pyro -20%; Dendro 20%; Geo 20%.",
-              "requirements": "Clear: Defeat 2 Bounties within 1m 50s.\nStar Challenge: Complete the main objective within 1m 15s.",
+              "requirements": "Clear: Defeat 2 Bounties within 1m 50s.\nStar Challenge: Complete the main objective within 1m 15s.\nActive enemies: 4.",
               "notes": "",
               "mechanics": "Rugged Elder Leshy: While rooted, it forms a Ward and attempts to heal. Stellar Glimmer interrupts this healing without requiring the Ward to be destroyed. The normal healing deadline is unconfirmed.",
               "stageEffects": ""
@@ -1764,7 +1935,7 @@
                 "40101"
               ],
               "resistances": "Ruin Grader: Physical 70%.\nRuin Guard: Physical 70%.\nRuin Scout: Physical 50%.\nRuin Destroyer: Physical 30%.\nRuin Defender: Physical 50%.\nRuin Cruiser: Physical 30%.",
-              "requirements": "Clear: Defeat 3 Bounties within 1m 40s.\nStar Challenge: Complete the main objective within 1m 5s.",
+              "requirements": "Clear: Defeat 3 Bounties within 1m 40s.\nStar Challenge: Complete the main objective within 1m 5s.\nActive enemies: 4.",
               "notes": "",
               "mechanics": "",
               "stageEffects": "Thrilling Duel: The active character deals 40% more damage inside an elite's Duel Zone and takes damage every 2s outside it."
@@ -1772,9 +1943,9 @@
           ]
         },
         "10": {
+          "level": 100,
           "requirements": "",
           "notes": "",
-          "level": 100,
           "encounters": [
             {
               "name": "Climactic Showdown - Perpetual Mechanical Array",
@@ -1791,9 +1962,9 @@
           ]
         },
         "11": {
+          "level": 100,
           "requirements": "",
           "notes": "",
-          "level": 100,
           "encounters": [
             {
               "name": "Arcana Challenge - Eremite Stone Enchanter + Eremite Desert Clearwater",
@@ -1805,17 +1976,17 @@
               ],
               "enemies": "",
               "resistances": "Eremite Stone Enchanter: Physical -20%.\nEremite Stone Enchanter: Enhanced: Physical 30%, elemental damage types 60%. After summon defeat: Geo -50%.\nEremite Desert Clearwater: Physical -20%.\nEremite Scorching Loremaster: Physical -20%.\nEremite Scorching Loremaster: Enhanced: Physical 30%, elemental damage types 60%. After summon defeat: Pyro -50%.\nEremite Daythunder: Physical -20%.",
-              "requirements": "Clear: Keep at least one character alive until the 6m countdown ends. Defeats shorten the countdown.\nStar Challenge: Defeat 18 opponents.",
+              "requirements": "Clear: Keep at least one character alive until the 6m countdown ends; each defeat removes 15-18s depending on the enemy.\nStar Challenge: Defeat 18 opponents.\nActive enemies: 2.",
               "notes": "",
               "mechanics": "Eremite Stone Enchanter: Defeating its summoned Stone Drake ends the enhanced state, damages the summoner and Paralyzes it for 10s.\nEremite Scorching Loremaster: Defeating its summoned Pyro Scorpion ends the enhanced state, damages the summoner and Paralyzes it for 10s.",
-              "stageEffects": "Electro Discharge: Electro Bursts periodically damage the active character."
+              "stageEffects": "Electro Discharge: Electro Bursts periodically damage only the active character."
             }
           ]
         },
         "12": {
+          "level": 100,
           "requirements": "",
           "notes": "",
-          "level": 100,
           "encounters": [
             {
               "name": "Arcana Challenge - Ruin Grader + Ruin Guard",
@@ -1827,8 +1998,8 @@
               ],
               "enemies": "",
               "resistances": "Ruin Grader: Physical 70%.\nRuin Guard: Physical 70%.\nRuin Drake: Skywatch: Physical 50%.\nRuin Drake: Skywatch: Elemental absorption adds 40% RES to the absorbed element until it is Paralyzed.\nRuin Drake: Earthguard: Physical 50%.\nRuin Drake: Earthguard: Elemental absorption adds 40% RES to the absorbed element until it is Paralyzed.",
-              "requirements": "Clear: Keep at least one character alive until the 6m countdown ends. Defeats shorten the countdown.\nStar Challenge: Defeat 10 opponents.",
-              "notes": "",
+              "requirements": "Clear: Keep at least one character alive until the 6m countdown ends; each defeat removes 30s.\nStar Challenge: Defeat 10 opponents.\nActive enemies: 1.",
+              "notes": "Run toward the Ruin Grader. With Vesna, avoid dashing between enemies: her exploration dash can cancel her combat Skill.",
               "mechanics": "Ruin Drake: Skywatch: Hit the exposed head or chest weak point during the corresponding attack, or both wing weak points, to knock it down and Paralyze it. The paralysis duration is unconfirmed.\nRuin Drake: Earthguard: Hit its exposed head during its charge-up attack to Paralyze it. The paralysis duration is unconfirmed.",
               "stageEffects": "Cryo Discharge: Cryo Bursts periodically damage the active character."
             }
@@ -2786,6 +2957,15 @@
           "url": "https://genshin-impact.fandom.com/wiki/Imaginarium_Theater/Seasons/2025-02-01"
         }
       ]
+    }
+  ],
+  "userObservations": [
+    {
+      "recordedOn": "2027-01-01",
+      "source": "User run observations in conversation; Act 4 Landcruiser countdown explicitly clarified as 3:00.",
+      "scope": "Exact season/act/encounter. User timing corrections supersede prior Fandom values. Existing shared-mode mapping retained; this does not claim separate observations in each difficulty.",
+      "confirmed": "Act 1 lineups/times; Acts 2-3 times; Act 4 active counts/reductions; Act 5 cycles and active counts; Act 6 times; Lunar I range/active target; Act 7 Matrix and Husks targets, shooter 80s correction and cap; Lunar II cap/reduction; Act 8 clear; Act 9 Leshy/Ruin targets and caps; Act 10 times.",
+      "retainedOutsidePublic": "User described alternating Kairagi/Nobushi variant limits but explicitly requested only 3 active in the public description. Exact 15-18s mapping per Eremite is not supplied. Act 9 Landcruiser entry was left blank."
     }
   ]
 }

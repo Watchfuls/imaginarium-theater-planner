@@ -32,11 +32,11 @@ test('Hard final boss uses same-act Hard history rather than Visionary Act 10 ti
   assert.deepEqual(data.Visionary[8].encounters[0].enemyIds,['51346']);assert.match(data.Visionary[8].encounters[0].requirements,/1m 50s/);
   assert.match(data.Visionary[10].encounters[0].requirements,/1m 20s/);
 });
-test('Lunar challenges retain their own hazards and objectives without inventing spawn details',()=>{
+test('Lunar challenges retain their own hazards and user-observed active counts',()=>{
   const one=data.Lunar[11].encounters[0],two=data.Lunar[12].encounters[0];
   assert.match(one.requirements,/6m/);assert.match(one.requirements,/18 opponents/);assert.match(one.stageEffects,/Electro Bursts/);
   assert.match(two.requirements,/10 opponents/);assert.match(two.stageEffects,/Cryo Bursts/);
-  assert.equal(one.enemies,'');assert.equal(two.enemies,'');
+  assert.match(one.requirements,/Active enemies: 2/);assert.match(two.requirements,/Active enemies: 1/);assert.match(one.requirements,/15-18s/);assert.match(two.requirements,/30s/);
 });
 test('public Season 31 has registered exact enemy IDs and excludes research payloads',()=>{
   assert.ok(expandActDetails(raw).seasons['29']);assert.ok(expandActDetails(raw).seasons['30']);
@@ -58,4 +58,14 @@ test('Act 4 names eligible taunts, grouping options and the Aino Cryo Freeze pai
    assert.ok(lineups.current.elements.includes(character.element)||lineups.current.specialGuests.includes(name),name+' is ineligible');
   }
  }
+});
+
+
+test('user observations supersede the shooter timer and preserve repeating quota cycles',()=>{
+ const shooters=data.Lunar[7].encounters.find(e=>/Electro Hilichurl Shooter/.test(e.name));assert.match(shooters.requirements,/1m 20s/);assert.match(shooters.requirements,/Active enemies: 4/);
+ const ruin=data.Lunar[5].encounters.find(e=>/Ruin Guard/.test(e.name));assert.match(ruin.enemies,/Wave 1: 2 x Ruin Guard/);assert.match(ruin.enemies,/Repeat Waves 1-2/);
+ const whelps=data.Lunar[5].encounters.find(e=>/Rifthound/.test(e.name));assert.match(whelps.enemies,/Repeat Waves 1-5/);assert.match(whelps.enemies,/Wave 5: 2 x Large Hydro Slime \+ 2 x Cryo Slime/);
+ const kairagi=data.Lunar[5].encounters.find(e=>/Kairagi/.test(e.name));assert.equal(kairagi.enemies,'');assert.match(kairagi.requirements,/Active enemies: 3/);
+ const land=data.Lunar[4].encounters.find(e=>/Landcruiser/.test(e.name));assert.match(land.requirements,/3m countdown/);assert.match(land.requirements,/each defeat removes 5s/);assert.match(land.requirements,/Active enemies: 3/);
+ const skorp=data.Lunar[1].encounters.find(e=>/Skorp/.test(e.name));assert.match(skorp.mechanics,/3 Dendro particles/);assert.match(skorp.mechanics,/cannot perform that attack again/);
 });

@@ -116,5 +116,5 @@ export function PlannerEncounterPicker({season,difficulty,act,value,onChange,own
       <button type="button" className="planner-encounter-option" aria-pressed={!selected} onClick={()=>select('')}>No Preference</button>
       {choices.map((choice,index)=><button type="button" className="planner-encounter-option" key={choice.name} aria-pressed={choice.name===value} onClick={()=>select(choice.name)}><span className="planner-encounter-option-label">Choice {index+1}{isEliteAssault(choice)&&<span className="act-elite-badge">Elite Assault</span>}</span>{portraits(choice)}<span className="planner-encounter-description">{choice.name}</span><Recommendations ownership={ownership} choice={choice}/></button>)}
     </div>
-  </details><Recommendations ownership={ownership} compact choice={stage??{}}/></div>;
+  </details><Recommendations ownership={ownership} compact choice={selected?{...stage,...selected,keyRecommendations:selected.keyRecommendations??stage?.keyRecommendations,notableCharacters:selected.notableCharacters??stage?.notableCharacters}:stage??{}}/></div>;
 }
