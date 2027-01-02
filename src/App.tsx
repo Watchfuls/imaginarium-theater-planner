@@ -40,7 +40,8 @@ import {currentSeason,seasonStatus} from './seasonTiming';
 import {changeTravelerElement, type TravelerElement} from './travelerSelection';
 const PlannerKeyRecommendations=React.lazy(()=>import('./PlannerEncounterPicker').then(module=>({default:module.PlannerKeyRecommendations})));
 const PlannerEncounterPicker=React.lazy(()=>import('./PlannerEncounterPicker').then(module=>({default:module.PlannerEncounterPicker})));
-const ActDetails=React.lazy(()=>import('./ActDetails').then(module=>({default:module.ActDetails})));
+const loadActDetails=()=>import('./ActDetails').then(module=>({default:module.ActDetails}));
+const ActDetails=React.lazy(loadActDetails);
 const isRecord=(value:unknown):value is Record<string,unknown>=>!!value&&typeof value==='object'&&!Array.isArray(value);
 const isStringArray=(value:unknown):value is string[]=>Array.isArray(value)&&value.every(item=>typeof item==='string');
 const validSetup=(value:unknown)=>isRecord(value)&&typeof value.difficulty==='string'&&Object.hasOwn(difficulties,value.difficulty)&&isStringArray(value.elements)&&isStringArray(value.opening)&&isStringArray(value.guests)&&(value.customSeasonSelected===undefined||typeof value.customSeasonSelected==='boolean')&&(value.privateSeasonSelected===undefined||typeof value.privateSeasonSelected==='boolean');
@@ -73,7 +74,17 @@ useEffect(()=>{
   window.addEventListener('focus',refresh);
   return ()=>{window.clearInterval(interval);window.removeEventListener('focus',refresh);};
 },[]);
-const [step,setStep]=useState(1);
+const [step,setStep]=useState(()=>stored<number>('itp-section-v1',1,value=>typeof value==='number'&&Number.isInteger(value)&&value>=1&&value<=6));
+useEffect(()=>{saveText('itp-section-v1',JSON.stringify(step));},[step]);
+useEffect(()=>{
+  const preload=()=>{void loadActDetails().catch(()=>{/* Opening the tab can retry a failed background request. */});};
+  if(window.requestIdleCallback){
+    const idle=window.requestIdleCallback(preload,{timeout:2000});
+    return ()=>window.cancelIdleCallback(idle);
+  }
+  const timer=window.setTimeout(preload,1000);
+  return ()=>window.clearTimeout(timer);
+},[]);
 const [strategyData,setStrategyData]=useState<StrategyData>(()=>import.meta.env.DEV?stored('itp-strategy-editor-draft-v1',publishedStrategy,isStrategyData):publishedStrategy);
 const [strategyDraftStatus,setStrategyDraftStatus]=useState('');
 const changeStrategyData=(next:StrategyData)=>{if(!import.meta.env.DEV||!isStrategyData(next))return;setStrategyData(next);setStrategyDraftStatus(saveText('itp-strategy-editor-draft-v1',JSON.stringify(next))?'Draft saved in this browser. Export strategy JSON to update the published guidance.':'Browser saving unavailable. Export strategy JSON to keep this draft.');};
